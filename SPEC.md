@@ -138,6 +138,20 @@ monetizing. Clone sparsely (see script docstring); the full repo is large.
    HANDOFF movement table), and the MEI `<title>` is rewritten from
    them; never parse kern headers for identity.
 
+13. **Verovio 6.2's `redoLayout()` ignores new spacing options.** It lays
+   the score out again with the spacing it was loaded with, so the spacing
+   slider snapped back on release. 6.5 applies them (ids stay the same). The
+   app now runs 6.5.0; the pipeline stays on pip 6.2.1, and both read every
+   bundle alike (checked 2026-12-22: each chord of all 355 chorales finds its
+   note, in order, at four spacings; timemaps of all 28 solo movements equal
+   the stored parts).
+
+14. **Blanks need about 37 px and often do not have it**: half the gaps
+   between chords are narrower at medium spacing, nine in ten at tight.
+   `BlankRows` in the engine drops crowded blanks to lower rows without
+   overlaps or crossed lines. Only where notes are under about 10 px apart
+   can it fail.
+
 ## Milestone 1 — full corpus build
 
 Loop `build_chorale.py` over 1..371 and emit a verification report (per
@@ -184,6 +198,17 @@ Replace pre-rendered SVGs with client-side Verovio (WASM) — this converts the
 discrete spacing levels into a true continuous slider and shrinks the payload
 by ~500 KB per chorale. Target stack per prior projects: PWA, offline-first;
 the whole corpus as JSON should be a few MB.
+
+## Status (2026-12-22): the app is on the Pats stack
+
+`index.html` was ported to C# and Blazor; README.md has the layout. What the
+sections below say of `index.html`, `vendor/`, `sw.js` and the smoke test
+describes the app before that. Behaviour, saved progress and storage keys are
+the same, and playback was compared with the old code note for note over the
+whole corpus. `Figure` in the engine is now the one that MUST match
+`canon_fig()`. Changes: the spacing slider works, crowded blanks go to lower
+rows, taps go to the nearest blank, and the staff shrinks on short screens so
+that the blanks show.
 
 ## Status (2026-07-04, Claude Code session)
 
@@ -249,10 +274,8 @@ Milestones 1-3 are built; see git history for details.
     pipeline/build_corpus.py    Milestone 1 runner: parallel build, invariant
                                 checks, report.json/md, alternatives.json
     pipeline/build_site.py      package chorales/NNN.json.gz + index.json
-    index.html                  the app (loader + picker; single source)
+    src/, tests/, stack/        the app (see README.md)
     chorales/                   published bundles + manifest (committed)
-    vendor/                     verovio-toolkit-wasm.js (npm 6.2.0)
-    sw.js, manifest.webmanifest, icon-*.png   PWA shell
     reports/milestone1.md       verification report + triage
     data/game_data.json         riem 1 prototype-session reference output
     data/analysis_001.txt       reference copy of the When-in-Rome source

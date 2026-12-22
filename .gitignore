@@ -3,3 +3,6 @@ __pycache__/
 When-in-Rome/
 build/
 .DS_Store
+bin/
+obj/
+/publish/

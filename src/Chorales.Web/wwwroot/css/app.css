@@ -1,0 +1,116 @@
+:root{
+  --paper:#F6F1E4; --paper-deep:#EFE7D3; --ink:#211C14; --ink-soft:#5C5342;
+  --rule:#C9BC9E; --red:#A93226; --green:#3E6B4A; --amber:rgba(196,148,42,.28);
+  --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;
+  --sans:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+#app{display:contents}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);
+     display:flex;flex-direction:column;overflow:hidden;
+     user-select:none;-webkit-user-select:none}
+
+header{padding:8px 16px 6px;border-bottom:1px solid var(--rule);flex:none}
+#pickwrap{position:relative;display:flex;align-items:baseline;min-width:0}
+#pickwrap::after{content:'▾';font-size:11px;color:var(--ink-soft);
+                 margin-left:6px;pointer-events:none}
+#pick{font-family:var(--serif);font-size:15px;font-weight:600;font-style:italic;
+      letter-spacing:.01em;color:var(--ink);background:transparent;border:none;
+      appearance:none;-webkit-appearance:none;padding:0;flex:0 1 auto;min-width:0;
+      max-width:calc(100vw - 60px);text-overflow:ellipsis;white-space:nowrap;
+      overflow:hidden;cursor:pointer}
+.meta{display:flex;gap:14px;margin-top:2px;font-family:var(--sans);font-size:10.5px;
+      text-transform:uppercase;letter-spacing:.12em;color:var(--ink-soft);align-items:center}
+.meta b{color:var(--ink)}
+#resetbtn{cursor:pointer;color:var(--ink-soft);text-decoration:underline;
+          background:none;border:none;font:inherit;letter-spacing:inherit;
+          text-transform:inherit;padding:0}
+#spacing{margin-left:auto;display:flex;align-items:center;gap:5px}
+#space{width:70px;accent-color:var(--ink);height:14px}
+
+/* ---- scroll region: staff + blanks ---- */
+#scroller{flex:1 1 auto;min-height:0;overflow:auto;touch-action:pan-x pan-y;position:relative;
+          background:linear-gradient(var(--paper) 0%, var(--paper-deep) 100%)}
+/* --staff: the height of the staff; --across and --down: how much a gesture has stretched it so far. Set by score.js. */
+#content{--staff:300px;--across:1;--down:1;position:relative;min-width:100%;
+         height:calc(8px + var(--staff)*var(--down) + 200px);max-height:max(100%, calc(8px + var(--staff)*var(--down) + 200px))}
+#staff{padding:8px 24px 0}
+#staff svg{height:var(--staff);width:auto;display:block}
+#staff svg *{color:var(--ink)}
+#loadmsg,.loading{position:absolute;top:40%;left:0;right:0;padding:0 24px;text-align:center;
+         font-family:var(--sans);font-size:12px;color:var(--ink-soft);
+         letter-spacing:.08em;text-transform:uppercase}
+
+#cursor{position:absolute;top:0;width:2px;height:calc(14px + var(--staff)*var(--down));background:var(--amber);
+        box-shadow:0 0 0 6px var(--amber);pointer-events:none;display:none}
+
+/* ---- solo (listen-and-read) ---- */
+#scroller.solo #content{height:auto;max-height:none;min-height:100%}
+#scroller.solo #staff{padding:10px 10px 60px}
+#scroller.solo #staff svg{width:100%;height:auto;max-width:1100px;margin:0 auto}
+/* Verovio strokes use currentColor but glyphs (noteheads) are filled with
+   no fill set, so they default to black: highlight needs fill as well */
+#staff svg g.playing,#staff svg g.playing *{color:var(--red);fill:var(--red)}
+
+/* ---- blanks ----
+   Each stands at its note (--x along the staff). Crowded ones drop to a lower row (--row), 46px apart as in BlankRows.cs,
+   and may move aside a little (--shift); a tick runs down to them from the first row's level. */
+#blanks{position:absolute;left:24px;top:calc(14px + var(--staff)*var(--down))}
+.blank{position:absolute;top:0;left:calc(var(--x)*var(--across)*1px);cursor:pointer}
+.blank .tick{position:absolute;left:0;width:1px;height:calc(8px + var(--row)*46px);background:var(--rule)}
+.blank .what{position:absolute;top:calc(8px + var(--row)*46px);left:0;
+      transform:translateX(calc(-50% + var(--shift)*1px));transition:top .15s,transform .15s}
+.blank .box{min-width:34px;padding:2px 5px;height:32px;display:flex;align-items:center;
+      justify-content:center;border-bottom:1.5px solid var(--rule);font-size:17px;
+      color:var(--ink);white-space:nowrap}
+.blank .mb{font-family:var(--sans);font-size:8.5px;line-height:10px;color:var(--ink-soft);margin-top:1px;
+      letter-spacing:.05em;text-align:center;white-space:nowrap}
+.blank.ok .box{border-bottom-color:var(--green);color:var(--green)}
+.blank.bad .box{border-bottom-color:var(--red);color:var(--red)}
+.blank.revealed .box{font-style:italic}
+.blank.sel .box{border-bottom-color:var(--ink);background:var(--amber)}
+.blank.sel .tick{background:var(--ink)}
+.blank.droning .box{background:var(--amber)}
+
+/* stacked theory typography */
+.rn{display:inline-flex;align-items:baseline;line-height:1}
+.rn .num{font-size:1em;letter-spacing:.02em}
+.rn .qual{font-size:.72em;transform:translateY(-.45em)}
+.rn .figs{display:inline-flex;flex-direction:column;justify-content:center;
+          font-size:.58em;line-height:1.05;margin-left:1.5px;transform:translateY(-.1em)}
+.rn .sec{font-size:.85em;margin-left:1px}
+.rn .keych{font-size:.8em;margin-right:3px;color:var(--ink-soft)}
+
+/* ---- palette ---- */
+#palette{flex:none;border-top:1px solid var(--rule);background:var(--paper);
+         padding:8px 10px calc(10px + env(safe-area-inset-bottom));font-family:var(--sans)}
+#preview{display:flex;align-items:center;gap:12px;margin-bottom:8px;min-height:34px}
+#ptoken{font-family:var(--serif);font-size:26px;min-width:70px}
+#pmsg{font-size:11px;color:var(--ink-soft);letter-spacing:.04em}
+#pmsg.bad{color:var(--red)} #pmsg.ok{color:var(--green)}
+.prow{display:flex;gap:5px;margin-bottom:5px;flex-wrap:wrap}
+.prow button{flex:1;min-width:34px;height:38px;border:1px solid var(--rule);border-radius:4px;
+      background:transparent;color:var(--ink);font-family:var(--serif);font-size:16px;
+      cursor:pointer}
+.prow button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.prow button.util{font-family:var(--sans);font-size:11px;letter-spacing:.08em;
+      text-transform:uppercase}
+.prow button.go{background:var(--green);border-color:var(--green);color:#fff}
+.prow button:disabled{opacity:.35;cursor:default}
+#dronebtn.droning{background:var(--amber)}
+
+/* ---- transport ---- */
+#transport{display:flex;align-items:center;gap:10px;margin-top:6px;
+           font-family:var(--sans);font-size:10.5px;color:var(--ink-soft);
+           text-transform:uppercase;letter-spacing:.12em}
+#playbtn{width:40px;height:26px;border:1px solid var(--rule);border-radius:4px;
+         background:transparent;color:var(--ink);font-size:12px;cursor:pointer;
+         line-height:1}
+#playbtn.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#tempo{flex:1;min-width:60px;max-width:220px;accent-color:var(--ink);height:18px}
+#transport b{color:var(--ink)}
+
+#blazor-error-ui{display:none;position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:var(--red);color:#fff;
+                 font-family:var(--sans);font-size:13px}
+#blazor-error-ui a{color:#fff}

@@ -1,0 +1,99 @@
+@* The keys for naming a chord. *@
+<div id="palette">
+    <div id="preview">
+        <span id="ptoken"><Numeral Figure="Entry.Figure" Key="@Entry.Key" /></span>
+        <span id="pmsg" class="@MessageKind">@Message</span>
+    </div>
+    <div class="prow">
+        @foreach (var n in new[] { "I", "II", "III", "IV", "V", "VI", "VII" })
+        {
+            <button class="@On(Entry.Numeral == n)" @onclick="() => Set(Entry with { Numeral = n })">@n</button>
+        }
+    </div>
+    <div class="prow">
+        <button class="util @On(Entry.Quality == "M")" @onclick="@(() => Quality("M"))">Maj</button>
+        <button class="util @On(Entry.Quality == "m")" @onclick="@(() => Quality("m"))">min</button>
+        <button class="@On(Entry.Quality == "o")" @onclick="@(() => Quality("o"))">°</button>
+        <button class="@On(Entry.Quality == "%")" @onclick="@(() => Quality("%"))">ø</button>
+        <button class="@On(Entry.Quality == "+")" @onclick="@(() => Quality("+"))">+</button>
+        <button class="util" @onclick="() => { keys = !keys; secondaries = false; }">Key:</button>
+        <button class="util" @onclick="() => { secondaries = !secondaries; keys = false; }">/x</button>
+    </div>
+    <div class="prow">
+        @foreach (var (figures, label) in Inversions)
+        {
+            <button class="@On(Entry.Inversion == figures)" @onclick="() => Set(Entry with { Inversion = figures })">@label</button>
+        }
+        <button class="util" @onclick="() => more = !more">…</button>
+    </div>
+    @if (more)
+    {
+        <div class="prow">
+            <button class="@On(Entry.Accidental == "b")" @onclick="@(() => Accidental("b"))">♭</button>
+            <button class="@On(Entry.Accidental == "#")" @onclick="@(() => Accidental("#"))">♯</button>
+            <button class="@On(Entry.Major)" @onclick="() => Set(Entry with { Major = !Entry.Major })">Δ</button>
+            <button class="@On(Entry.Numeral == "N")" @onclick="@(() => Set(Entry.WithNamed("N")))">N</button>
+            <button class="@On(Entry.Numeral == "It")" @onclick="@(() => Set(Entry.WithNamed("It")))">It6</button>
+            <button class="@On(Entry.Numeral == "Ger")" @onclick="@(() => Set(Entry.WithNamed("Ger")))">Ger<small>6·5</small></button>
+            <button class="@On(Entry.Numeral == "Fr")" @onclick="@(() => Set(Entry.WithNamed("Fr")))">Fr<small>4·3</small></button>
+        </div>
+    }
+    @if (secondaries)
+    {
+        <div class="prow">
+            @foreach (var of in new[] { "ii", "iii", "IV", "V", "vi", "vii" })
+            {
+                <button class="@On(Entry.Of == of)" @onclick="() => { secondaries = false; Set(Entry with { Of = of }); }">/@of</button>
+            }
+            <button class="util" @onclick="@(() => { secondaries = false; Set(Entry with { Of = "" }); })">none</button>
+        </div>
+    }
+    @if (keys)
+    {
+        <div class="prow">
+            @foreach (var key in Keys)
+            {
+                <button class="@On(Entry.Key == key)" @onclick="() => { keys = false; Set(Entry with { Key = key }); }">@Library.KeySign(key)</button>
+            }
+            <button class="util" @onclick="@(() => { keys = false; Set(Entry with { Key = "" }); })">none</button>
+        </div>
+    }
+    <div class="prow">
+        <button class="util" @onclick="() => Set(new())">Clear</button>
+        <button id="dronebtn" class="util @(holding ? "droning" : "")" @onpointerdown="() => Hold(true)" @onpointerup="() => Hold(false)"
+                @onpointercancel="() => Hold(false)" @onpointerleave="() => Hold(false)">◉ hold to hear</button>
+        <button id="enterbtn" class="go util" @onclick="Entered">Enter</button>
+    </div>
+</div>
+
+@code {
+    private static readonly (string Figures, string Label)[] Inversions =
+        [("", "5/3"), ("6", "6"), ("64", "6·4"), ("7", "7"), ("65", "6·5"), ("43", "4·3"), ("42", "4·2")];
+
+    [Parameter, EditorRequired] public Entry Entry { get; set; } = new();
+    [Parameter] public EventCallback<Entry> EntryChanged { get; set; }
+    [Parameter] public IReadOnlyList<string> Keys { get; set; } = [];
+    [Parameter] public string Message { get; set; } = "";
+    /// <summary>"ok", "bad" or "".</summary>
+    [Parameter] public string MessageKind { get; set; } = "";
+    [Parameter] public EventCallback Entered { get; set; }
+    /// <summary>True while the chord should sound.</summary>
+    [Parameter] public EventCallback<bool> Held { get; set; }
+
+    private bool more, secondaries, keys, holding;
+
+    private static string On(bool on) => on ? "on" : "";
+
+    private Task Set(Entry entry) => EntryChanged.InvokeAsync(entry);
+
+    private Task Quality(string quality) => Set(Entry with { Quality = quality, Major = false });
+
+    private Task Accidental(string sign) => Set(Entry with { Accidental = Entry.Accidental == sign ? "" : sign });
+
+    private async Task Hold(bool on)
+    {
+        if (holding == on) return;
+        holding = on;
+        await Held.InvokeAsync(on);
+    }
+}

@@ -1,0 +1,21 @@
+@* A figure set as theory is written: raised quality, stacked inversion. *@
+@if (Figure is { } f)
+{
+    <span class="rn">
+        @if (!string.IsNullOrEmpty(Key)) {<span class="keych">@Library.KeySign(Key):</span>}
+        <span class="num">@(f.Accidental switch { "b" => "♭", "#" => "♯", _ => "" })@f.Numeral</span>
+        @if (f.Quality != "") {<span class="qual">@(f.Quality == "o" ? "°" : f.Quality)</span>}
+        @if (f.Major) {<span class="qual">Δ</span>}
+        @if (f.Inversion != "") {<span class="figs">@foreach (var digit in f.Inversion) {<span>@digit</span>}</span>}
+        @if (f.Of != "") {<span class="sec">@f.Of</span>}
+    </span>
+}
+else
+{
+    @:&nbsp;
+}
+
+@code {
+    [Parameter] public Figure? Figure { get; set; }
+    [Parameter] public string? Key { get; set; }
+}

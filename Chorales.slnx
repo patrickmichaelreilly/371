@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/stack/">
+    <Project Path="stack/src/Pats.Shell/Pats.Shell.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Chorales.Engine/Chorales.Engine.csproj" />
+    <Project Path="src/Chorales.Web/Chorales.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Chorales.Engine.Tests/Chorales.Engine.Tests.csproj" />
+  </Folder>
+</Solution>

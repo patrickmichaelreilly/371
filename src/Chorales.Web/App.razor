@@ -1,0 +1,362 @@
+@using System.Globalization
+@inject HttpClient Http
+
+<header>
+    <div id="pickwrap">
+        <select id="pick" aria-label="choose chorale or movement" value="@chosen" @onchange="e => OpenAsync((string)e.Value!)">
+            @foreach (var c in chorales)
+            {
+                <option value="@c.Riem">@(done.Contains(c.Riem) ? "✓ " : "")@c.Riem · @c.Title</option>
+            }
+            @foreach (var (set, name) in new[] { ("violin", "Violin — Sonatas & Partitas"), ("cello", "Cello Suites") })
+            {
+                @if (solos.Any(s => s.Set == set))
+                {
+                    <optgroup label="@name">
+                        @foreach (var s in solos.Where(s => s.Set == set))
+                        {
+                            <option value="@(SoloMark + s.Id)">BWV @s.Bwv · @s.Movement</option>
+                        }
+                    </optgroup>
+                }
+            }
+        </select>
+    </div>
+    <div class="meta">
+        <span>Key <b>@Library.KeyName(solo is null ? game?.Chorale.Events[0].Key : solo.Key)</b></span>
+        @if (solo is null)
+        {
+            <span>Progress <b id="mprog">@(game?.Answered ?? 0)/@(game?.Blanks.Count ?? 0)</b></span>
+            <span><button id="resetbtn" @onclick="Reset">reset</button></span>
+        }
+        <label id="spacing">Spacing
+            <input id="space" type="range" min="0" max="100" value="@spacing" @oninput="Respace" @onchange="@(() => BrowserStorage.Save("space", Text(spacing)))" />
+        </label>
+    </div>
+    <div id="transport">
+        <button id="playbtn" class="@(playing ? "on" : "")" aria-label="play or stop" @onclick="PlayOrStop">@(playing ? "■" : "▶")</button>
+        <input id="tempo" type="range" min="40" max="120" step="1" aria-label="tempo" value="@tempo" @oninput="ChangeTempo" />
+        <span>Tempo <b>@tempo</b> qpm</span>
+    </div>
+</header>
+
+<div id="scroller" class="@(solo is null ? "" : "solo")" data-zoom="@Text(zoom)">
+    <div id="content">
+        @* Filled by score.js. *@
+        <div id="staff"></div>
+        @if (problem is not null || game is null && solo is null)
+        {
+            <div id="loadmsg">@(problem ?? "Loading…")</div>
+        }
+        <div id="cursor"></div>
+        @if (game is not null)
+        {
+            <div id="blanks" @key="game">
+                @for (var i = 0; i < game.Blanks.Count; i++)
+                {
+                    var chord = game.Chorale.Events[i];
+                    var (shown, place) = (game.Blanks[i], i < places.Length ? places[i] : default);
+                    <div class="blank @Kind(i)" style="--x:@Text(i < notes.Length ? notes[i] : 0);--row:@place.Row;--shift:@Text(place.Shift)">
+                        <div class="tick"></div>
+                        <div class="what">
+                            <div class="box"><Numeral Figure="shown.Figure" Key="@shown.Key" /></div>
+                            <div class="mb">m@(chord.Measure)·@Text(chord.Beat).Replace(".5", "½")</div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+</div>
+
+@if (solo is null)
+{
+    <Palette @bind-Entry="entry" Keys="@(game?.Keys ?? [])" Message="@message" MessageKind="@messageKind" Entered="AnswerAsync" Held="Sound" />
+}
+
+@code {
+    private const string SoloMark = "s:";
+
+    private List<ChoraleEntry> chorales = [];
+    private List<SoloEntry> solos = [];
+    private readonly HashSet<int> done = [];
+    private string chosen = "";
+
+    /// <summary>What is open: a chorale to name the chords of, or a solo movement to read.</summary>
+    private Game? game;
+    private Solo? solo;
+    private Performance? performance;
+    private string? problem;
+    /// <summary>Counts openings, so that a slow one gives way to a later one.</summary>
+    private int opening;
+
+    private int selected = -1, sounding = -1;
+    private Entry entry = new();
+    private string message = "Select a chord slot to begin.", messageKind = "";
+
+    private double spacing = 50, zoom = 1;
+    /// <summary>The spacing the chorale on the page was drawn with.</summary>
+    private double drawn = 50;
+    private int respacing;
+    private bool sliding;
+    private double[] notes = [];
+    private Place[] places = [];
+    /// <summary>Set when what stands in the blanks has changed, so that they must be arranged again once drawn.</summary>
+    private bool rearrange;
+
+    private bool playing;
+    private double tempo = 72, soloFrom;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (double.TryParse(BrowserStorage.Load("space"), CultureInfo.InvariantCulture, out var kept)) spacing = Math.Clamp(kept, 0, 100);
+        var engraver = Task.WhenAll(Page.LoadAsync(), Player.LoadAsync());
+        try { chorales = Library.Read<List<ChoraleEntry>>(await Http.GetByteArrayAsync("chorales/index.json")); }
+        catch (Exception e) when (e is HttpRequestException or JsonException)
+        {
+            problem = "The list of chorales could not be loaded.";
+            return;
+        }
+        try { solos = Library.Read<List<SoloEntry>>(await Http.GetByteArrayAsync("solo/index.json")); }
+        catch (Exception e) when (e is HttpRequestException or JsonException) { }   // the chorales still work without them
+        done.UnionWith(chorales.Where(c => Game.CountAnswered(BrowserStorage.Load(ProgressOf(c.Riem))) >= c.Events).Select(c => c.Riem));
+
+        await engraver;
+        Page.Listen(On<int>(Select), On<int>(i => Sound(i)), () => On<bool>(_ => Sound(-1))(true), On<string>(PlayFrom), On<double>(Zoom), () => On<bool>(_ => Arrange())(true));
+        var last = BrowserStorage.Load("lastsel") ?? BrowserStorage.Load("riem") ?? "";
+        var known = chorales.Any(c => c.Riem.ToString() == last) || solos.Any(s => SoloMark + s.Id == last);
+        await OpenAsync(known ? last : chorales[0].Riem.ToString());
+    }
+
+    /// <summary>Runs a call from JavaScript as an event of this component.</summary>
+    private Action<T> On<T>(Action<T> act) => value => InvokeAsync(() => { act(value); StateHasChanged(); });
+
+    private static string ProgressOf(int riem) => $"prog:{riem}";
+
+    private static string Text(double number) => number.ToString(CultureInfo.InvariantCulture);
+
+    /* ---------- opening ---------- */
+
+    private async Task OpenAsync(string what)
+    {
+        var mine = ++opening;
+        respacing++;
+        sliding = false;
+        Stop();
+        chosen = what;
+        problem = null;
+        var isSolo = what.StartsWith(SoloMark, StringComparison.Ordinal);
+        try
+        {
+            if (isSolo)
+            {
+                var opened = Library.Read<Solo>(await Http.GetByteArrayAsync($"solo/{what[SoloMark.Length..]}.json.gz"));
+                if (mine != opening) return;
+                Open(opened);
+            }
+            else
+            {
+                var opened = Library.Read<Chorale>(await Http.GetByteArrayAsync($"chorales/{int.Parse(what):000}.json.gz"));
+                if (mine != opening) return;
+                Open(opened);
+                BrowserStorage.Save("riem", what);
+            }
+            BrowserStorage.Save("lastsel", what);
+        }
+        catch (Exception e) when (e is HttpRequestException or JsonException or System.Runtime.InteropServices.JavaScript.JSException)
+        {
+            if (mine != opening) return;
+            (game, solo, performance) = (null, null, null);
+            problem = "This one could not be opened. If you are offline, choose one you have opened before.";
+        }
+    }
+
+    private void Open(Chorale chorale)
+    {
+        (solo, game, performance) = (null, new Game(chorale), Performance.Of(chorale));
+        game.Restore(BrowserStorage.Load(ProgressOf(chorale.Riemenschneider)));
+        zoom = SavedZoom();
+        entry = new();
+        selected = -1;
+        StateHasChanged();   // the staff changes from pages to one line before it is measured
+        Page.Align([.. Onsets.Choose(chorale.Events, Page.OpenChorale(chorale.Musicxml, Spacing.At(spacing))).Select(id => id ?? "")]);
+        drawn = spacing;
+        Arrange();
+        if (game.Next() is { } first) Select(first);
+        else Say("Chorale complete.", "ok");
+    }
+
+    private void Open(Solo movement)
+    {
+        (solo, game, performance) = (movement, null, null);
+        zoom = SavedZoom();
+        soloFrom = 0;
+        selected = -1;
+        StateHasChanged();
+        performance = Performance.Of(Page.OpenSolo(movement.Mei, Spacing.At(spacing), zoom));
+    }
+
+    private void Reset()
+    {
+        if (game is not { } finished) return;
+        BrowserStorage.Save(ProgressOf(finished.Chorale.Riemenschneider), "");
+        done.Remove(finished.Chorale.Riemenschneider);
+        Stop();
+        Open(finished.Chorale);
+    }
+
+    /* ---------- size and spacing ---------- */
+
+    private string ZoomKey => solo is null ? "zoom:chorale" : "zoom:solo";
+
+    private double SavedZoom() =>
+        double.TryParse(BrowserStorage.Load(ZoomKey), CultureInfo.InvariantCulture, out var kept) ? Math.Clamp(kept, 0.5, 3) : 1;
+
+    private void Zoom(double to)
+    {
+        zoom = to;
+        BrowserStorage.Save(ZoomKey, Text(zoom));
+        if (solo is not null) Page.Repage(Spacing.At(spacing), zoom);
+        else Arrange();
+    }
+
+    /// <summary>Follows the slider: the staff only stretches while it moves, and is drawn once it pauses.</summary>
+    private async Task Respace(ChangeEventArgs e)
+    {
+        spacing = double.Parse((string)e.Value!, CultureInfo.InvariantCulture);
+        var mine = ++respacing;
+        sliding = true;
+        if (game is not null) Page.Widen(Spacing.WidthAt(spacing) / Spacing.WidthAt(drawn));
+        await Task.Delay(100);
+        if (mine != respacing) return;
+        sliding = false;
+        if (game is not null)
+        {
+            Page.Respace(Spacing.At(spacing));
+            drawn = spacing;
+        }
+        Arrange();
+    }
+
+    /// <summary>Nothing here changes while the slider moves, and leaving the page alone keeps it smooth.</summary>
+    protected override bool ShouldRender() => !sliding;
+
+    /// <summary>Sizes the staff to the room there is and sets the blanks under it.</summary>
+    private void Arrange()
+    {
+        if (solo is not null) Page.Repage(Spacing.At(spacing), zoom);
+        if (game is null) return;
+        var (window, score) = Page.Room;
+        notes = Page.SetHeight(StaffHeight.For(window, score, zoom));
+        SetRows();
+    }
+
+    private void SetRows() => places = BlankRows.Arrange(notes, Page.BlankWidths());
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        if (!rearrange || game is null) return;
+        rearrange = false;
+        SetRows();
+        StateHasChanged();
+    }
+
+    /* ---------- answering ---------- */
+
+    private string Kind(int i) => string.Join(' ',
+        game!.Blanks[i].Mark switch { Mark.Right => "ok", Mark.Wrong => "bad", Mark.Revealed => "bad revealed", _ => "" },
+        i == selected ? "sel" : "", i == sounding ? "droning" : "");
+
+    private void Say(string text, string kind = "") => (message, messageKind) = (text, kind);
+
+    private void Select(int chord)
+    {
+        if (game is null || chord >= game.Blanks.Count) return;
+        selected = chord;
+        entry = new();
+        var e = game.Chorale.Events[chord];
+        Say($"m{e.Measure} beat {Text(e.Beat)} — enter the numeral" + (game.KeyChange(chord) is null ? "" : "  (a key change happens near here…)"));
+        Page.Point(chord);
+        Page.Centre(chord);
+    }
+
+    private async Task AnswerAsync()
+    {
+        if (game is not { } mine) return;
+        if (selected < 0) { Say("Select a slot first."); return; }
+        if (entry.Figure is not { } figure) { Say("Pick a numeral."); return; }
+        var chord = selected;
+        var e = mine.Chorale.Events[chord];
+        var verdict = mine.Answer(chord, figure, entry.Key);
+        rearrange = true;
+        BrowserStorage.Save(ProgressOf(mine.Chorale.Riemenschneider), mine.Save());
+        if (mine.Finished) done.Add(mine.Chorale.Riemenschneider);
+        switch (verdict)
+        {
+            case Verdict.TryAgain:
+                Say("Not quite — one more try. Hold to hear it again.", "bad");
+                return;
+            case Verdict.Right:
+                Say("Correct.", "ok");
+                break;
+            default:
+                Say($"Answer: {e.Figure}" + (mine.KeyChange(chord) is { } key ? $" (in {Library.KeySign(key)})" : ""), "bad");
+                break;
+        }
+        await Task.Delay(verdict == Verdict.Right ? 350 : 1100);
+        if (game != mine || selected != chord) return;   // moved on meanwhile
+        if (mine.Next(chord) is { } next) Select(next);
+        else
+        {
+            selected = -1;
+            if (!playing) Page.Point(-1);
+            Say("Chorale complete.", "ok");
+        }
+    }
+
+    /* ---------- sound ---------- */
+
+    /// <summary>Holds the chord in the palette's keeping: the selected one.</summary>
+    private void Sound(bool on) => Sound(on ? selected : -1);
+
+    /// <summary>Holds a chord as Bach voiced it, or lets go with -1.</summary>
+    private void Sound(int chord)
+    {
+        sounding = chord;
+        if (chord >= 0 && game is not null) Player.StartChord([.. game.Chorale.Events[chord].Midi]);
+        else Player.StopChord();
+    }
+
+    private void PlayOrStop()
+    {
+        if (playing) Stop();
+        else if (performance is not null) Play(solo is not null ? soloFrom : selected >= 0 ? performance.TimeOf(selected) : 0);
+    }
+
+    private void PlayFrom(string note)
+    {
+        if (solo is null || performance?.Sounds.FirstOrDefault(s => s.Id == note) is not { } sound) return;
+        soloFrom = sound.Start;
+        Play(soloFrom);
+    }
+
+    private void Play(double from)
+    {
+        playing = true;
+        Player.Play(performance!, from, tempo, () => On<bool>(_ => Stop())(true));
+    }
+
+    private void Stop()
+    {
+        if (!playing) return;
+        playing = false;
+        Player.Stop();
+        Page.Point(selected);
+    }
+
+    private void ChangeTempo(ChangeEventArgs e)
+    {
+        tempo = double.Parse((string)e.Value!, CultureInfo.InvariantCulture);
+        if (playing) Player.SetTempo(tempo);
+    }
+}
