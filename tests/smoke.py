@@ -126,14 +126,14 @@ async def drawer(b):
     await p.fill('#sought input','uber'); await p.wait_for_timeout(250); ok('search ignores accents',await p.locator('.piece').count()>0,await p.locator('.piece').all_inner_texts()); await p.screenshot(path=f'{O}/search.png')
     await p.fill('#sought input','zzz'); await p.wait_for_timeout(200); ok('says when nothing fits',await p.locator('.none').count()==1)
     await p.get_by_role('tab',name='Violin').tap(); await p.wait_for_timeout(300); await p.screenshot(path=f'{O}/violin.png')
-    ids=await p.evaluate("[...document.querySelectorAll('.piece')].map(x=>x.dataset.piece)"); ok('all the violin movements',len(ids)==32,len(ids))
+    ids=await p.evaluate("[...document.querySelectorAll('.piece')].map(x=>x.dataset.piece)"); ok('all the violin movements',len(ids)==32,len(ids)); await p.get_by_role('tab',name='Cello').tap(); await p.wait_for_timeout(200); ids+=await p.evaluate("[...document.querySelectorAll('.piece')].map(x=>x.dataset.piece)"); ok('all the cello movements',len(ids)==74,len(ids)-32)
     await p.touchscreen.tap(380,400); await p.wait_for_timeout(500); ok('a tap beside it shuts it',not await p.evaluate("document.querySelector('#contents').classList.contains('open')"))
     await p.tap('#pick'); await p.wait_for_timeout(300); await p.keyboard.press('Escape'); await p.wait_for_timeout(300); ok('Escape shuts it',await p.evaluate("document.querySelector('#contents').inert"))
     for i in ids:
         await pick(p,i)
         await p.wait_for_function("i=>{const t=document.querySelector('#pick').innerText;return t.startsWith('BWV '+i.slice(5,9))&&document.querySelectorAll('#staff g.note').length>0}",arg=i,timeout=20000)
-        if i in('s:bwv1004-5','s:bwv1006-1','s:bwv1001-1','s:bwv1003-3'): await p.wait_for_timeout(400); await p.screenshot(path=f'{O}/{i[2:]}.png')
-    ok('every violin movement opens',await p.locator('#loadmsg').count()==0)
+        if i in('s:bwv1004-5','s:bwv1006-1','s:bwv1001-1','s:bwv1003-3','s:bwv1008-4','s:bwv1010-4','s:bwv1011-2','s:bwv1012-2'): await p.wait_for_timeout(400); await p.screenshot(path=f'{O}/{i[2:]}.png')
+    ok('every solo movement opens',await p.locator('#loadmsg').count()==0)
     await pick(p,'s:bwv1001-1'); await p.wait_for_timeout(1200); await p.tap('#playbtn'); await p.wait_for_timeout(900); ok('plays',await p.locator('g.playing').count()>0); await p.tap('#playbtn')
     ok('no errors',not e,e); await c.close()
 async def offline(b):

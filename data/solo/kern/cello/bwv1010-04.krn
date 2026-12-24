@@ -1,249 +1,280 @@
 !!!COM: Bach, Johann Sebastian
-!!!CDT: 1685///-1750///
-!!!CNT@EN: German
-!!!OTL: Sarabande from Cello Suite No. 4 in E-flat Major, BWV 1010
-!!!OPR: Cello Suite No. 4 in E-flat Major, BWV 1010
-!!!OMD: Sarabande
-!!!OMV: 4
-!!!ODT: 1723///
+!!!OPR: Suite for solo cello in E-flat major
+!!!OTL: Movement 4: Sarabande
 !!!SCT: BWV 1010
-!!!SCA: Thematisch-systematisches Verzeichnis der musikalischen Werke Johann Sebastian Bach: Bach-Werke-Verzeichnis (Schmieder)
 **kern
-*Icello
-*>[A,A,B,B]
-*>norep[A,B]
-*>A
+*I"Violoncello
 *clefF4
 *k[b-e-a-]
 *M3/4
-*MM104
-=1-
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
 *^
-(4B-/	2.E-\
-4c/)	.
-4d-/	.
-=2	=2
-(8.d-/L	8AA-\ 8E-\
-.	8r
-16B-/Jk	.
-*v	*v
-(B-q/)
+4B-	2.E-
+4cT	.
+[4d-X	.
+=	=
+*	*^
+8.d-L]	4E-	4AA-\
+16B-Jk	.	.
+*v	*v	*v
+[4c
+16cLL]
+(16B-
+16A-
+16GJJ)
+=
 *^
-([4c\)	2r
-16c\LL]	.
-16B-\	.
-16A-\	.
-16G\JJ)	.
-=3	=3
-(4F/	2.BB-\
-4G/)	.
-4A-/	.
-=4	=4
-(8.A-/L	8EE-\ 8BB-\
-.	8r
-16F/Jk	.
-8.G/L)	2r
-16B-/Jk	.
-4E-\	.
-=5	=5
-(8.E-/L	8BB-\
-.	8r
-16C/Jk	.
-(8.D/L)	2r
-16F/Jk)	.
-4A-\	.
-=6	=6
-(8.A-/L	8EE-\ 8BB-\
-.	8r
-16F/Jk	.
-(8.G/L)	2r
-16B-/Jk)	.
-4d-\	.
-=7	=7
-(8.d-/L	4En\
-16B-/Jk	.
-(8.c\L)	2r
-16en\Jk)	.
-4g\	.
-=8	=8
-4B-/	4F\
-2r	(8.An\L
-.	16G\Jk)
-.	(8.F\L
-.	16E-\Jk)
-=9	=9
-4D\	(8.B-/L
-.	16d/Jk
-(8.f\L)	2r
-16A-\Jk)	.
-4B-\	.
-=10	=10
-4E-\	(8.B-/L
-.	16d/Jk
-(8.g\L)	2r
-16An\Jk)	.
-4B-\	.
-=11	=11
-8B-/L	8F\
-16An/L	8r
-16G/JJ	.
-8F/L	2r
-8E-/J	.
-E-q/	.
-(8D/L	.
-16E-/L	.
-16C/JJ)	.
+4F	2.BB-
+4Gt	.
+[4A-	.
+=	=
+*	*^
+8.A-L]	4BB-	4EE-\
+16FJk	.	.
+*v	*v	*v
+8.GL
+16B-Jk
+[4E-
+=
+*^
+8.E-L]	8BB-
 *v	*v
-=12
-2.BB-/
-=13:|!|:
+16CJk
+8.DL
+16FJk
+[4A-
+!!linebreak:original
+=
+*^
+*	*^
+8.A-L]	8.BB-	8.EE-\
+*v	*v	*v
+16FK
+8.G
+16B-Jk
+[4d-X
+=
+*^
+8.d-L]	8.En
+*v	*v
+16B-K
+8.c
+16enJk
+4g
+=
+*^
+(4B-	4F
+*v	*v
+8.AntL)
+16GK
+8.F
+16E-Jk
+=
+*^
+8.B-L	4D
+16dK	.
+*v	*v
+8.f
+16AnJk
+[4B-
+=
+*^
+8.B-L]	4E-
+16dK	.
+*v	*v
+8.g
+16AnJk
+[4B-
+!!linebreak:original
+=
+*^
+8B-L]	4F
+16AnL	.
+16GJJ	.
+*v	*v
+8FL
+8E-J
+8DL
+16E-L
+16CJJ
+=
+2.BB-T
+=:|!|:
 *>B
 *^
-(4F/	2.BB-\
-4G/)	.
-4A-/	.
-=14	=14
-(8.A-/L	8.BBn\
-16F/Jk	16r
-2r	([4G\)
-.	16G\LL]
-.	16F\
-.	16E-\
-.	16D\JJ)
-=15	=15
-4G/ 4e-/	8C\
-.	8r
-4F/ 4d/	8AA-\
-.	8r
-4F#/ 4c/	8AAn\
-.	8r
-=16	=16
-(8.c/L	8GG\ 8D\
-.	8r
-16An/Jk	.
-(8.Bn\L)	2r
-16d\Jk)	.
-(8.G\L	.
-16Fn\Jk)	.
+4F	2BB-
+4Gt	.
 *v	*v
-=17
-(4BB-/ 4En/
-4AA-/) 4F/
-4GG/ 4G/
-=18
+[4A-X
+=
 *^
-(8.A-/L	8FF\ 8C\
-.	8r
-16F/Jk	.
-2r	(8.D\L)
-.	16Bn\Jk)
-.	4E-\ [4c\
-=19	=19
-(8.c/L]	4F\
-16d/Jk)	.
-(4.d/	2G\
-8c/)	.
+8.A-L]	8.BBn
 *v	*v
-=20
-(8.c\L
-16G\Jk)
-(8.E-\L
-16G\Jk)
-8.C/L
-16BB-/Jk
-=21
+16FJk
+[4G
+16GLL]
+(16F
+16E-
+16DJJ)
+=
 *^
-4F/ (4c/	8AAn\
-.	8r
-4d\)	2r
-4e-\	.
-=22	=22
-(8.e-/L	8BB-\ 8F\
-.	8r
-16c/Jk	.
-(8.d\L)	2r
-16f\Jk)	.
-4A-\	.
-=23	=23
-8.BB-/ (8.A-/L	2r
-16F/Jk)	.
-(8.G/L	.
-16B-/Jk)	.
-4AAn/ 4E-/	8CC\
-.	8r
-*v	*v
-=24
-(8.BB-/ 8.E-/L
-16C/Jk)
-(8.D\L
-16F\Jk)
-8.BB-/L
-16AA-/Jk
-=25
-8.GG\ (8.E-\L
-16G\Jk)
-(8.B-\L
-16D\Jk)
-4E-\
-=26
-8.AA-\ (8.E-\L
-16G\Jk)
-(8.c\L
-16D\Jk)
-4E-\
-=27
-8.BB-\ (8.E-\L
-16A-\Jk)
-(8.G\L
-16F\Jk)
-8E-\L
-16F\L
-16D\JJ
-=28
+*	*^
+4e-	4C	4G/
+4d	4AA-	4F/
+[4c	4AAn	4F#X/
+!!linebreak:original
+=	=	=
+8.cL]	8.GG	8.D/
+*v	*v	*v
+16AnJk
+8.BnL
+16dJk
+8.GL
+16FJk
+=
 *^
-(8E-/L	8C\
-16G/L	8r
-16B-/JJ	.
-(8e-\L)	2r
-16B-\L	.
-16G\JJ)	.
-4E-\	.
-*v	*v
-=29
-(8.E-/L
-16G-/Jk
-8.c/L)
-16F/Jk
-4e-\
-=30
+4En	4BB-
+4F	4AA-
+4G	4GG
+=	=
+*	*^
+8.A-L	8.FF	8.C/
+*v	*v	*v
+16FK
+8.D
+16BnJk
 *^
-(8e-/L	8AA-\ 8F\
-16d/L	8r
-16c/JJ	.
-8.d\L)	2r
-16f\Jk	.
-4B-\	.
+[4c	4E-
+=	=
+8.cL]	4F
+16dJk	.
+4.dt	2G
+8c	.
 *v	*v
-=31
-8GG\ 8E-\ 8B-\L
-16A-\L
-16G\JJ
-8F\L
-8E-\J
-(8BB-/L
-16E-/L
-16D/JJ)
-=32
-(16EE-/LL
-16GG/
-16BB-/
-16D/JJ)
-(16E-\LL
-16G\
-16B-\
-16d\JJ)
-4e-\
-==:|!
+=
+8.cL
+16GJk
+8.E-L
+16GJk
+8.CL
+16BB-XJk
+!!linebreak:original
+=
+*^
+*	*^
+4c	4AAn	4F/
+*v	*v	*v
+4d
+[4e-
+=
+*^
+*	*^
+8.e-L]	4BB-	4F/
+16cK	.	.
+*v	*v	*v
+8.d
+16fJk
+[4A-
+=
+*^
+8.A-L]	4EE- 4BB-
+16FK	.
+*v	*v
+8.G
+16B-Jk
+*^
+[4E-	4CC 4AAn
+=	=
+8.E-L]	8BB-
+*v	*v
+16CJk
+8.DL
+16FJk
+8.BB-L
+16AA-XJk
+=
+*^
+8.E-L	4GG
+16GK	.
+*v	*v
+8.B-
+16DJk
+[4E-
+!!linebreak:original
+=
+*^
+8.E-L]	4AA-
+16GK	.
+*v	*v
+8.c
+16DJk
+[4E-
+=
+*^
+8.E-L]	4BB-
+16A-K	.
+*v	*v
+8.G
+16FJk
+(8E-L
+16FL
+16DJJ)
+=
+*^
+8E-L	4C
+(16GL	.
+16B-JJ)	.
+*v	*v
+8e-L
+(16B-L
+16GJJ)
+[4E-
+=
+*^
+8.E-L]	4AAn
+16G-XK	.
+*v	*v
+8.c
+16FJk
+[4e-
+=
+*^
+*	*^
+8e-L]	8F	8AA-X\
+*v	*v	*v
+16dL
+16cJJ
+8.dL
+16fJk
+[4B-
+!!linebreak:original
+=
+*^
+*	*^
+8B-L]	8E-	8GG\
+*v	*v	*v
+16A-L
+16GJJ
+*^
+8FL	8AA-
+*v	*v
+8E-J
+8BB-L
+16E-L
+16DJJ
+=
+(16EE-LL
+16GG
+16BB-
+16DJJ)
+(16E-LL
+16G
+16B-
+16dJJ)
+4e-
+=:|!
 *-
-!!!ENC: Craig Stuart Sapp
-!!!END: 2004/12/29/
+!!!system-decoration: {(s1

@@ -13,8 +13,15 @@ were settled by the Neue Bach-Ausgabe. Ten corrections to the new scores are
 listed in `violin_kern.py`; those to KernScores files are below. The sections
 after this one describe the state of 2026-11-02.
 
-Still missing: cello suites 2, 3 and 6, and five movements of suite 5.
-DCMLab/bach_solo has them all, under CC BY-NC-SA 4.0, as MuseScore files.
+**Update 2026-12-24: the cello Suites are complete (42/42), all from
+DCMLab/bach_solo** (CC BY-NC-SA 4.0), exported from its MuseScore files with
+MuseScore 3.6.2, kept in `data/solo/musicxml/cello/` and turned into kern by
+`pipeline/cello_kern.py`. The 16 KernScores files were replaced as well:
+against the new scores and the independent MIDI files at jsbach.net they had
+bars missing (1007-3) and dozens of other differences, most in suite 4. They
+are in the history up to commit 2fddb2b. The two new witnesses agree but for
+about 60 spots, each settled by the Neue Bach-Ausgabe: 25 corrections,
+listed in the script. Suite 5 is in sounding pitch, as decided on 2026-11-02.
 
 **Status: PARTIAL SET.** 28 of ~75 movement files obtained. KernScores
 (kern.humdrum.org) returned 503 site-wide for the whole domain during P0 —

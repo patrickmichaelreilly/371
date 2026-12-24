@@ -1,0 +1,629 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Suite for solo cello in C major
+!!!OTL: Movement 7: Gigue
+!!!SCT: BWV 1009
+**kern
+*I"Violoncello
+*clefF4
+*k[]
+*M3/8
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+8G
+=
+8cL
+(16CL
+16D
+16E
+16FJJ)
+=
+(8GL
+8A
+8BJ)
+=
+(8cL
+8G)
+8eJ
+=
+(8cL
+8G)
+8eJ
+=
+(16dLL
+16c
+16d
+16eJ)
+8fJ
+=
+(8BL
+8c)
+8EJ
+=
+(8GGL
+8D)
+8cJ
+=
+(8BL
+8G)
+8dJ
+!!linebreak:original
+=
+8dL
+(8F#X
+8GJ)
+=
+8EL
+(16eL
+16d
+16c
+16BJJ)
+=
+8cL
+(16AAL
+16BB
+16C
+16DJJ)
+=
+(8EL
+8AA)
+8cJ
+=
+8cL
+(8E
+8F#XJ)
+=
+8DL
+(16dL
+16c
+16B
+16AJJ)
+=
+8BL
+(16GGL
+16AA
+16BB
+16CJJ)
+=
+(8DL
+8GG)
+8BJ
+=
+8BL
+(8D
+8EJ)
+!!linebreak:original
+=
+8CL
+(16cL
+16B
+16A
+16GJJ)
+=
+8F#XL
+(16AL
+16G
+16F#
+16EJJ)
+=
+4D
+8D
+=
+(16CLL
+16D)
+(16BB
+16D)
+(16AA
+16DJJ)
+=
+(16BBLL
+16D)
+(16AA
+16D)
+(16BB
+16DJJ)
+=
+(16CLL
+16D)
+(16BB
+16D)
+(16AA
+16DJJ)
+=
+(16BBLL
+16D)
+(16AA
+16D)
+(16GG
+16DJJ)
+!!linebreak:original
+=
+(16FLL
+16GG)
+(16E
+16GG)
+(16D
+16GGJJ)
+=
+(16ELL
+16GG)
+(16D
+16GG)
+(16E
+16GGJJ)
+=
+(16FLL
+16GG)
+(16E
+16GG)
+(16D
+16GGJJ)
+=
+(16ELL
+16GG)
+(16F#X
+16GG)
+(16G
+16GGJJ)
+=
+(16F#XLL
+16GG)
+(16G
+16GG)
+(16A
+16GGJJ)
+=
+(16GLL
+16GG)
+(16A
+16GG)
+(16B
+16GGJJ)
+=
+(16ALL
+16GG)
+(16B
+16GG)
+(16c
+16GGJJ)
+=
+4D
+8A
+!!linebreak:original
+=
+*^
+(16cLL	8DL
+16dJ)	.
+8e-X	8D
+8dJ	8DJ
+=	=
+8c'L	8DL
+8B-X'	8D
+8A'J	8DJ
+=	=
+(8f#XL	4D
+8g)	.
+8AJ	8D
+=	=
+(8f#XL	4D
+8g)	.
+8AJ	8D
+=	=
+(16cLL	8DL
+16dJ)	.
+8e-X	8D
+8dJ	8DJ
+=	=
+8c'L	8DL
+8B-X'	8D
+8A'J	8DJ
+=	=
+(8c#XL	4D
+8d)	.
+8AJ	8D
+=	=
+(8c#XL	4D
+8d)	.
+*v	*v
+8DJ
+=
+(16GGLL
+16BBJ
+8D)
+8EJ
+!!linebreak:original
+=
+(16AALL
+16CJ
+8E)
+8F#XJ
+=
+16BBLL
+16D
+(16G
+16E)
+(16Fn
+16DJJ)
+=
+(16CLL
+16E
+16A
+16B
+16c)
+16AJJ
+=
+16dLL
+(16A
+16F#X
+16E
+16D
+16CJJ)
+=
+(16BBLL
+16D
+16G)
+16BB
+16AA
+16F#XJJ
+=
+8GL
+8D
+8BBJ
+=
+4GG
+=:|!|:
+*>B
+(16dLL
+16cJJ)
+!!linebreak:original
+=
+(16BLL
+16c)
+(16A
+16B)
+(16G
+16AJJ)
+=
+(16FLL
+16G)
+(16E
+16F)
+(16D
+16EJJ)
+=
+16CLL
+(16G
+16A
+16B
+16c
+16dJJ)
+=
+8eL
+8CC
+8eJ
+=
+16FLL
+(16A
+16B
+16c
+16d
+16cJJ)
+=
+16DLL
+(16F#X
+16G#X
+16A
+16B
+16AJJ)
+!!linebreak:original
+=
+(16G#XLL
+16F#X)
+(16G#
+16A)
+(16B
+16G#JJ)
+=
+4Et
+8B
+=
+8cL
+(8E
+8FJ)
+=
+8DL
+(16dL
+16c
+16B
+16AJJ)
+=
+8BL
+(16GGL
+16AA
+16BB
+16CJJ)
+=
+(8DL
+8GG)
+8B-XJ
+=
+8B-XL
+(8D
+8EJ)
+=
+8CL
+(16cL
+16B-X
+16A
+16GJJ)
+!!pagebreak:original
+=
+8AL
+(16FFL
+16GG
+16AA
+16BB-XJJ)
+=
+(8CL
+8FF)
+8AJ
+=
+8FL
+(8C#X
+8DJ)
+=
+8B-XL
+(8G#X
+8AJ)
+=
+(16dLL
+16eJ
+8f)
+8G#XJ
+=
+4D
+8f
+=
+8eL
+(16dL
+16c
+16B
+16AJJ)
+=
+(16BLL
+16d)
+(16c
+16A)
+(16B
+16G#XJJ)
+=
+8AL
+8E
+8CJ
+!!linebreak:original
+=
+4AA
+8c
+=
+*^
+16F#XLL	8c
+16EJ	.
+*v	*v
+(8F#
+8DJ)
+=
+16DDLL
+16AAJ
+8D
+*^
+8F#XJ	8c
+=	=
+16GLL	8B
+16F#XJ	.
+*v	*v
+(8G
+8DJ)
+=
+16ELL
+16Fn
+16G
+16A
+16B-X
+16GJJ
+=
+(16ALL
+16G
+16F
+16E)
+16F
+16dJJ
+=
+(16cLL
+16B
+16A
+16G)
+16c
+16EJJ
+=
+16GGLL
+(16F
+16E
+16D)
+16E
+16CJJ
+!!linebreak:original
+=
+4G
+8G
+=
+(16FLL
+16GG)
+(16E
+16GG)
+(16D
+16GGJJ)
+=
+(16ELL
+16GG)
+(16D
+16GG)
+(16E
+16GGJJ)
+=
+(16FLL
+16GG)
+(16E
+16GG)
+(16D
+16GGJJ)
+=
+(16ELL
+16GG)
+(16F#X
+16GG)
+(16G
+16GGJJ)
+=
+*^
+(16F#XLL	8GG
+16A)	.
+*v	*v
+(16D
+16A)
+(16E
+16AJJ)
+=
+(16F#XLL
+16A)
+(16G
+16A)
+(16E
+16AJJ)
+!!linebreak:original
+=
+*^
+(16F#XLL	8GG
+16c)	.
+*v	*v
+(16D
+16c)
+(16E
+16cJJ)
+=
+(16F#XLL
+16c)
+(16E
+16c)
+(16D
+16cJJ)
+=
+(16BLL
+16D)
+(16A
+16D)
+(16B
+16DJJ)
+=
+(16cLL
+16D)
+(16B
+16D)
+(16A
+16DJJ)
+=
+(16BLL
+16D)
+(16d
+16DJ)
+8fJ
+=
+4GG
+8D
+=
+*^
+(16FLL	8GGL
+16GJ)	.
+8A-X	8GG
+8GJ	8GGJ
+=	=
+8F'L	8GGL
+8E-X'	8GG
+8D'J	8GGJ
+!!linebreak:original
+=	=
+(8BL	4GG
+8c)	.
+8DJ	8GG
+=	=
+(8BL	4GG
+8c)	.
+8DJ	8GG
+=	=
+(16FLL	8GGL
+16GJ)	.
+8A-X	8GG
+8GJ	8GGJ
+=	=
+8F'L	8GGL
+8E-X'	8GG
+8D'J	8GGJ
+=	=
+(8F#XL	4GG
+8G)	.
+8DJ	8GG
+=	=
+8F#XL	8GG
+*v	*v
+(16GL
+16Fn
+16E
+16DJJ)
+=
+(16CLL
+16EJ
+8G)
+8AJ
+=
+(16DLL
+16FJ
+8A)
+8BJ
+=
+16ELL
+16G
+16c
+16A
+16B-X
+16GJJ
+!!linebreak:original
+=
+(16ALL
+16F
+16D)
+16F
+16E
+16DJJ
+=
+16GLL
+(16D
+16BB
+16AA
+16GG
+16FFJJ)
+=
+(16EELL
+16GG
+16C)
+16EE
+16DD
+16BBJJ
+=
+8CL
+8E
+8GJ
+=
+4CC 4GG 4E 4c
+=:|!
+*-
+!!!system-decoration: {(s1

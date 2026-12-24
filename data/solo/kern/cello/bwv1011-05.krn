@@ -1,0 +1,388 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Suite for solo cello in C minor
+!!!OTL: Movement 5: Gavotte I
+!!!SCT: BWV 1011
+**kern
+*I"Violoncello
+*clefF4
+*k[b-e-a-]
+*M2/2
+*met(c|)
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+*^
+*	*^
+4G	4E-	4C\
+*v	*v	*v
+4c
+=
+*^
+4A-	4F
+*v	*v
+8B-L
+8GJ
+*^
+4A-	4D
+*v	*v
+8B-L
+8FJ
+=
+4G
+(8E-L
+8BBnJ)
+4C
+(8A-XL
+8E-J)
+=
+4F
+(8DL
+8AAnJ)
+(8BBnL
+8DJ)
+4G
+=
+*^
+*	*^
+4E-T	4CC	4GG/
+*v	*v	*v
+(8DL
+8CJ)
+(8GL
+8E-)
+(8c
+8GJ)
+!!linebreak:original
+=
+(8A-L
+8F)
+(8B-
+8EnJ)
+(8A-L
+8F)
+(8B-
+8DJ)
+=
+(8GL
+8E-X)
+(8A-
+8DJ)
+(8GL
+8E-)
+(8B-
+8GJ)
+=
+(8cL
+8A-X)
+(8d-X
+8GJ)
+(8cL
+8A-)
+(8e-
+8AnJ)
+!!linebreak:original
+=
+(8dnL
+8B-)
+(8e-
+8dJ)
+(8cL
+8B-)
+(8An
+8GJ)
+=
+*^
+*	*^
+4An	4C	4G/
+*v	*v	*v
+(8B-L
+8GJ)
+*^
+4A	4E-
+*v	*v
+(8cL
+8AJ)
+=
+*^
+4B-	4D
+*v	*v
+(8cL
+8AnJ)
+*^
+*	*^
+4B-	4C	4G/
+*v	*v	*v
+(8e-L
+8cJ)
+=
+*^
+4d	4r
+*	*^
+4G	4BB-	4D/
+(8B-L	4C	4G/
+8AnJ)	.	.
+*	*v	*v
+(8GL	8D
+*v	*v
+8F#XJ)
+=
+*^
+*	*^
+2G	2GG	2D/
+=:|!|:	=:|!|:	=:|!|:
+*>B	*>B	*>B
+4B-	4GG	4D/
+*v	*v	*v
+4G
+!!linebreak:original
+=
+*^
+*	*^
+4En	4CC	4GG/
+*v	*v	*v
+(8FL
+8DJ)
+*^
+4E	4BB-
+*v	*v
+(8cL
+8EJ)
+=
+*^
+4F	4AA-
+*v	*v
+(8GL
+8EnJ)
+4F
+(8cL
+8FJ)
+=
+*^
+4G	4En
+*v	*v
+(8A-XL
+8FJ)
+*^
+*	*^
+4G	4C	4E/
+*v	*v	*v
+(8cL
+8GJ)
+=
+*^
+(8B-L	4F
+8A-	.
+*v	*v
+8G
+8FJ)
+(8A-XL
+8G
+8F
+8E-XJ)
+=
+(8DL
+8AA-)
+(8E-
+8CJ)
+(8DL
+8AA-)
+(8B-
+8DJ)
+!!linebreak:original
+=
+(8E-L
+8GG)
+(8F
+8DJ)
+(8E-L
+8GG)
+(8B-
+8E-J)
+=
+(8FL
+8BB-)
+(8G
+8E-J)
+(8FL
+8BB-)
+(8B-
+8FJ)
+=
+(8A-L
+8G
+8F
+8E-J)
+*^
+*	*^
+4A-	4C	4E-/
+4G	4BB-	4E-/
+*	*v	*v
+=	=
+(8FL	4AA-
+8E-	.
+*v	*v
+8F
+8DJ)
+*^
+*	*^
+4c	4AA-	4E-/
+4B-	4GG	4E-/
+=	=	=
+(8E-L	4AA-	4FF\
+8D	.	.
+*v	*v	*v
+8E-
+8CJ)
+*^
+*	*^
+4D	4FF	4AA-/
+*	*v	*v
+4A-	4D
+!!linebreak:original
+=	=
+(8A-L	8E-
+*v	*v
+8F)
+(8G
+8E-J)
+*^
+(8GL	8BB-
+*v	*v
+8F)
+(8E-
+8DJ)
+=
+*^
+*	*^
+2E-	2EE-	2BB-/
+4G	4EE-	4BB-/
+*	*v	*v
+4E-	4r
+=	=
+4B-	4D
+*v	*v
+(8cL
+8AnJ)
+*^
+4B-	4r
+(8cL	4En
+8GJ)	.
+=	=
+8B-L	4F
+8An	.
+*v	*v
+8G
+8FJ
+(8AL
+8G)
+(8Bn
+8AnJ)
+!!linebreak:original
+=
+*^
+(8cL	4F#X
+8Bn)	.
+*v	*v
+(8d
+8BJ)
+8cL
+(8E-X
+8D
+8CnJ)
+=
+(8GGL
+8D)
+(8c
+8BnJ)
+(8e-L
+8G)
+(8A-X
+8FJ)
+=
+(8dL
+8F)
+(8G
+8E-J)
+(8cL
+8E-)
+(8F
+8DJ)
+=
+*^
+*	*^
+(8cL	2D	2GG\
+8Bn	.	.
+8An	.	.
+8GJ)	.	.
+*v	*v	*v
+(8cL
+8E-)
+(8F
+8DJ)
+!!linebreak:original
+=
+(8B-XL
+8D)
+(8E-
+8CJ)
+(8A-XL
+8C)
+(8D
+8BBnJ)
+=
+*^
+*	*^
+*	*	*^
+(8GL	8D	8BBn/	8FF\
+*v	*v	*v	*v
+8F)
+(8E-
+8DJ)
+*^
+4C	4EE-
+*v	*v
+(8E-L
+8CJ)
+=
+*^
+*	*^
+4D	4FF	4C\
+*v	*v	*v
+8E-L
+8CJ
+*^
+4D	4AA-
+*v	*v
+(8FL
+8DJ)
+=
+*^
+4E-	4GG
+*v	*v
+(8FL
+8DJ)
+*^
+*	*^
+4E-	4FF	4C\
+*v	*v	*v
+8A-L
+8FJ
+=
+*^
+4G	4r
+4C	4EE-
+*	*^
+(8E-L	8FF	8C/
+*v	*v	*v
+8D)
+(8GG
+8BBnJ)
+!!linebreak:original
+=
+*^
+2C;	2CC
+*v	*v
+=:|!
+*-
+!!!system-decoration: {(s1

@@ -1,0 +1,254 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Suite for solo cello in D minor
+!!!OTL: Movement 4: Sarabande
+!!!SCT: BWV 1008
+**kern
+*I"Violoncello
+*clefF4
+*k[b-]
+*M3/4
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+*^
+8.DL	4D
+16EJk	.
+4.Et	2AA
+16DLL	.
+16EJJ	.
+=	=
+*	*^
+4.F	4.AA	4.DD\
+*v	*v	*v
+8EL
+8D
+8CJ
+=
+8BB-L
+8G
+8FT
+(16EL
+16FJJ
+16GLL
+16A
+16B-
+16DJJ)
+=
+4.C#Xt
+8BBnL
+8AA
+8GGJ
+=
+*^
+*	*^
+8.DL	4AA	4FF\
+16EJk	.	.
+*	*v	*v
+4.Et	2AA
+16DLL	.
+16EJJ	.
+=	=
+*	*^
+4.F	4.AA	4.DD\
+*v	*v	*v
+8DL
+8E
+8FJ
+!!linebreak:original
+=
+8GL
+(16B-L
+16AJJ)
+(16cLL
+16B-)
+(16A
+16GJJ)
+8dL
+8FJ
+=
+*^
+*	*^
+4.Et	4.GG	4.CC\
+*v	*v	*v
+8DL
+8C
+8BB-J
+=
+*^
+8FL	4AA
+(16GL	.
+16AJJ)	.
+*	*^
+4.A	4.D	4.BB-\
+*v	*v	*v
+(16GLL
+16FJJ)
+=
+*^
+8GL	4BB-
+(16AL	.
+16B-JJ)	.
+*	*^
+4.B-	2F	2GG\
+(16cLL	.	.
+16dJJ)	.	.
+*v	*v	*v
+=
+8EL
+8F
+8CC
+8GG
+8F
+8EJ
+=
+4F
+2FF
+!!linebreak:original
+=:|!|:
+*>B
+*^
+4A	8FL
+.	8E-XJ
+4.At	4.E-
+*v	*v
+8B-
+=
+*^
+8cL	4D
+(16B-L	.
+16AJJ)	.
+*v	*v
+8.F#XtL
+16E-XJk
+8DL
+8CJ
+=
+8BB-L
+8G
+8AA
+8F#X
+8e-X
+8dJ
+=
+*^
+*	*^
+4.B-T	4.D	4.GG\
+*v	*v	*v
+8AL
+8G
+8FnJ
+=
+8EL
+(8BB-
+8AA)
+8F
+8G
+8AJ
+!!linebreak:original
+=
+8DL
+(8AA-X
+8GG)
+8E-X
+8F
+8GJ
+=
+8C#XL
+8B-J
+8AL
+(16GL
+16FJJ)
+8EnL
+(16FL
+16DJJ)
+=
+8C#XL
+(16EL
+16AJJ)
+8.AAL
+16GJk
+8FL
+8EJ
+=
+*^
+8DL	4BB-
+(16EL	.
+16FJJ)	.
+4.F	2GG
+(16ELL	.
+16DJJ)	.
+=	=
+8EL	4GG
+(16FL	.
+16GJJ)	.
+*	*^
+4.G	4.BB-	4.CC#X\
+*v	*v	*v
+(16ALL
+16B-JJ)
+!!linebreak:original
+=
+*^
+*	*^
+*	*	*^
+8AL	8FF	8D/	8AA\
+*	*v	*v	*v
+(16c#XL	8r
+16dJJ)	.
+8DL	8r
+(16EL	8GG
+32FL	.
+32GJJJ)	.
+8FTL	4AA
+(16EL	.
+16DJJ)	.
+*v	*v
+=
+4D
+16DDLL
+(16AA
+16BBn
+16C#XJJ
+16DLL
+16E
+16F
+16GJJ)
+=
+*^
+(16ALL	4F
+16Bn	.
+16c	.
+16BJJ)	.
+4.c	4.F#X
+*v	*v
+(16BLL
+16AJJ)
+=
+*^
+*	*^
+(16BnLL	4GG	4D\
+16c#X	.	.
+16d	.	.
+16c#JJ)	.	.
+*	*v	*v
+4.d	4.G#X
+*v	*v
+(16eLL
+16fJJ)
+!!linebreak:original
+=
+(16dLL
+16c#X
+16d)
+16FJJ
+8AAL
+8E
+8d
+8c#J
+=
+4d
+2DD
+=:|!
+*-
+!!!system-decoration: {(s1

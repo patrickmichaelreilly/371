@@ -268,7 +268,7 @@ Milestones 1-3 are built; see git history for details.
   listen-and-read library of the violin Sonatas & Partitas and cello
   Suites — engraved score, playback with a moving highlight, no analysis
   game (`events` is always `[]`; the analysis UI is hidden). Violin
-  complete since 2026-12-23, cello partial (docs/solo/INVENTORY.md). `pipeline/build_solo.py` builds
+  complete since 2026-12-23, cello since 2026-12-24 (docs/solo/INVENTORY.md). `pipeline/build_solo.py` builds
   `solo/<id>.json.gz` with MEI straight from the pinned Python Verovio's
   Humdrum import — music21 is NOT used for solo (its kern→MusicXML route
   drops slurs and truncates at mid-file spine splits); `parts[].notes`

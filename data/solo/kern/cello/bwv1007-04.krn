@@ -1,189 +1,193 @@
 !!!COM: Bach, Johann Sebastian
-!!!CDT: 1685///-1750///
-!!!CNT@EN: German
-!!!OTL: Sarabande from Cello Suite No. 1 in G Major, BWV 1007
-!!!OPR: Cello Suite No. 1 in G Major, BWV 1007
-!!!OMD: Sarabande
-!!!OMV: 4
-!!!ODT: 1720///
+!!!OPR: Suite for solo cello in G major
+!!!OTL: Movement 4: Sarabande
 !!!SCT: BWV 1007
-!!!SCA: Thematisch-systematisches Verzeichnis der musikalischen Werke Johann Sebastian Bach: Bach-Werke-Verzeichnis (Schmieder)
 **kern
-*Icello
-*>[A,A,B,B]
-*>norep[A,B]
-*>A
+*I"Violoncello
 *clefF4
 *k[f#]
 *M3/4
-*MM92
-=1-
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
 *^
-4r	(GGq/
-*v	*v
-4D\) 4B\
-GGq/
+*	*^
+4B	4D	4GG\
+(4.c	2E	2GG\
+8B)	.	.
+*v	*v	*v
+=
+(16F#LL
+16A
+16B
+16cJJ)
 *^
-(4.c/	4E\
-.	4r
-8B/)	.
-*v	*v
-=2
-(16F#\LL
-16A\
-16B\
-16c\JJ)
-(GGq/
-4D\) 4B\
-8A\L
-&(8G\J&)
-=3
-(8d\L
-8Fn\J)
-([8.E/L
-64E/LLL]
-64D/
-64C/
-64BB/JJJJ
-8C\L)
-8E\J
-=4
-(16F#\LL
-16c\
-16B\
-16G\JJ)
-(DDq/ AAq/
-(4F#\)
-8E\L
-8D\J)
-=5
-(16A\LL
-16F#\
-16D\
-16C\JJ)
-(8.BB/L
-16GG/Jk)
-(16BB\LL
-16D\
-16G\
-16A\JJ)
-=6
-(16B\LL
-16G\
-16E\
-16D\JJ)
-8.C#/L
-(32AA/LL
-32BB/JJJ)
-(16C#\LL
-16D\
-16E\
-16F#\JJ)
-=7
-(16G\LL
-16c#\
-16d\
-16c#\JJ
-16d\LL)
-(16A\
-16G\
-16F#\JJ)
-(16E\LL
-16G\
-16F#\)
-16D\JJ
-=8
-(16AA/LL
-16D/
-16E/
-16C#/JJ)
-4D\
-4DD/
-=9:|!|:
+*	*^
+4Bt	4D	4GG\
+*v	*v	*v
+(8AL
+8GJ)
+=
+(8dL
+8FnJ)
+(8.EL
+32DLL
+32C
+32BBJJJ
+8CL)
+8EJ
+=
+16F#XLL
+(16c
+16B)
+16GJJ
+4F#t
+(8EL
+8DJ)
+=
+16ALL
+(16F#
+16D
+16CJJ)
+8.BBtL
+16GGJk
+(16BBLL
+16D
+16G)
+16AJJ
+=
+16BLL
+(16G
+16E)
+16DJJ
+8.C#XtL
+(32AALL
+32BBJJJ
+16C#LL)
+16D
+16E
+16F#JJ
+!!linebreak:original
+=
+16GLL
+(16c#X
+16d
+16c#JJ
+16dLL)
+16A
+16G
+16F#JJ
+(16ELL
+16G)
+(16F#
+16DJJ)
+=
+16AALL
+16D
+16E
+16C#XJJ
+4D
+4DD
+=:|!|:
 *>B
-8DD\ 8AA\ 8F#\L
-16E\L
-16D\JJ
-(DDq/ AAq/
-4.F#\) 4.c\
-16B\LL
-&(16A\JJ&)
-=10
-16GG\ 16D\ (16B\LL
-16F#\
-16G\
-16E\JJ)
-(8.AA/ 8.D#/L
-16E/Jk)
-(16F#\LL
-16G\
-16A\
-16B\JJ)
-=11
-(16D#\LL
-16A\
-16B\
-16c\JJ)
-8B\L
-(16A\L
-16G\JJ)
-(16F#\LL
-16E\
-16A\
-16F#\JJ)
-=12
-(16G\LL
-16E\)
-(16F#\
-16D#\JJ)
-4E\
-4EE/
-=13
-8.BB\ (8.Dn\L
-32E\LL
-32Fn\JJJ)
-(CCq/ GGq/
-8.E\L)
-16F#\Jk
-(16G#\LL
-16A\
-16B\
-16c\JJ)
-=14
-16GG#\LL
-(16d\
-16c\
-16B\JJ)
-AAq/ Eq/
-(8.c\L
-16B\Jk)
-(16A\LL
-16Gn\
-16F#\
-16E\JJ)
-=15
 *^
-16r	[4D/
-(16BB\LL	.
-16C\	.
-16AA\JJ	.
-16BB\)	16D/LL]
-8.r	(16E/
-.	16F#/
-.	16G/JJ)
-(16A\LL	4r
-16c\	.
-16B\	.
-16G\JJ)	.
+*	*^
+8F#L	4AA	4DD\
+16EL	.	.
+16DJJ	.	.
+*	*	*^
+4.F#	4.AA	4.DD\	4.c/
+*v	*v	*v	*v
+16BLL
+16AJJ
+=
+*^
+*	*^
+16BLL	16D	16GG\
+*v	*v	*v
+(16F#
+16G
+16EJJ)
+*^
+8.D#XtL	8.AA
 *v	*v
-=16
-(16D\LL
-16G\)
-(16A\
-16F#\JJ)
-4G\
-4GG/
-==:|!
+16EJk
+16F#LL
+16G
+16A
+16BJJ
+!!linebreak:original
+=
+16D#XLL
+(16A
+16B
+16cJJ)
+8BtL
+(16AL
+16GJJ)
+(16F#LL
+16E)
+(16A
+16F#JJ)
+=
+(16GLL
+16E)
+(16F#
+16D#XJJ)
+4E
+4EE
+=
+*^
+(8.DnL	8.BB
+*v	*v
+32ELL
+32FnJJJ)
+*^
+*	*^
+8.EL	8CC	8GG/
+*v	*v	*v
+16F#XJk
+(16GLL
+16A
+16B
+16cJJ)
+!!linebreak:original
+=
+16GG#XLL
+(16d
+16c
+16BJJ)
+*^
+*	*^
+8.cL	8.E	8.AA\
+*v	*v	*v
+16BJk
+16ALL
+16Gn
+16F#
+16EJJ
+=
+*^
+[4D	16r
+.	16BBLL
+.	16C
+.	16AAJJ
+16DLL]	16BB
+*v	*v
+16E
+16F#
+16GJJ
+(16ALL
+16c)
+(16B
+16GJJ)
+=
+16DLL
+(16G
+16A)
+16F#JJ
+4G
+4GG
+=:|!
 *-
-!!!ENC: Craig Stuart Sapp
-!!!END: 2004/12/01/

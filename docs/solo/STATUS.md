@@ -1,5 +1,91 @@
 # Solo works — status log
 
+## Cello complete — 2026-12-24 (Claude session)
+Done: all 42 cello movements from DCMLab/bach_solo (INVENTORY.md). The gate
+passes in full, without `--allow-partial`.
+Gate output (raw, `check_solo.py`):
+```
+== check_solo.py phase>=1
+ok   chorale bundles, chorales/index.json, build_chorale.py, build_corpus.py unchanged
+ok   74 kern files under data/solo/kern/
+     bwv1001-1      pages=2  timemap=532
+     bwv1001-2      pages=3  timemap=1625
+     bwv1001-3      pages=2  timemap=508
+     bwv1001-4      pages=2  timemap=812
+     bwv1002-1      pages=2  timemap=538
+     bwv1002-2      pages=1  timemap=380
+     bwv1002-3      pages=2  timemap=476
+     bwv1002-4      pages=2  timemap=955
+     bwv1002-5      pages=1  timemap=268
+     bwv1002-6      pages=1  timemap=299
+     bwv1002-7      pages=2  timemap=536
+     bwv1002-8      pages=2  timemap=554
+     bwv1003-1      pages=2  timemap=553
+     bwv1003-2      pages=5  timemap=2370
+     bwv1003-3      pages=1  timemap=431
+     bwv1003-4      pages=2  timemap=1021
+     bwv1004-1      pages=2  timemap=547
+     bwv1004-2      pages=1  timemap=434
+     bwv1004-3      pages=1  timemap=309
+     bwv1004-4      pages=2  timemap=910
+     bwv1004-5      pages=6  timemap=3139
+     bwv1005-1      pages=1  timemap=567
+     bwv1005-2      pages=7  timemap=3054
+     bwv1005-3      pages=1  timemap=415
+     bwv1005-4      pages=3  timemap=1196
+     bwv1006-1      pages=4  timemap=1635
+     bwv1006-2      pages=1  timemap=289
+     bwv1006-3      pages=2  timemap=765
+     bwv1006-4      pages=1  timemap=214
+     bwv1006-5      pages=1  timemap=184
+     bwv1006-6      pages=1  timemap=275
+     bwv1006-7      pages=1  timemap=333
+     bwv1007-1      pages=2  timemap=705
+     bwv1007-2      pages=1  timemap=473
+     bwv1007-3      pages=1  timemap=409
+     bwv1007-4      pages=1  timemap=154
+     bwv1007-5      pages=1  timemap=136
+     bwv1007-6      pages=1  timemap=126
+     bwv1007-7      pages=1  timemap=213
+     bwv1008-1      pages=2  timemap=655
+     bwv1008-2      pages=1  timemap=374
+     bwv1008-3      pages=1  timemap=374
+     bwv1008-4      pages=1  timemap=204
+     bwv1008-5      pages=1  timemap=140
+     bwv1008-6      pages=1  timemap=118
+     bwv1008-7      pages=1  timemap=407
+     bwv1009-1      pages=2  timemap=1013
+     bwv1009-2      pages=2  timemap=486
+     bwv1009-3      pages=2  timemap=495
+     bwv1009-4      pages=1  timemap=217
+     bwv1009-5      pages=1  timemap=191
+     bwv1009-6      pages=1  timemap=159
+     bwv1009-7      pages=1  timemap=524
+     bwv1010-1      pages=2  timemap=830
+     bwv1010-2      pages=1  timemap=535
+     bwv1010-3      pages=2  timemap=471
+     bwv1010-4      pages=1  timemap=216
+     bwv1010-5      pages=1  timemap=408
+     bwv1010-6      pages=1  timemap=69
+     bwv1010-7      pages=2  timemap=488
+     bwv1011-1      pages=3  timemap=1384
+     bwv1011-2      pages=1  timemap=417
+     bwv1011-3      pages=1  timemap=269
+     bwv1011-4      pages=1  timemap=108
+     bwv1011-5      pages=1  timemap=308
+     bwv1011-6      pages=1  timemap=245
+     bwv1011-7      pages=1  timemap=222
+     bwv1012-1      pages=4  timemap=1350
+     bwv1012-2      pages=2  timemap=545
+     bwv1012-3      pages=2  timemap=639
+     bwv1012-4      pages=1  timemap=302
+     bwv1012-5      pages=1  timemap=260
+     bwv1012-6      pages=1  timemap=213
+     bwv1012-7      pages=2  timemap=655
+ok   74 solo bundles valid
+== PASS  (0 failures, 0 warnings)
+```
+
 ## Violin complete — 2026-12-23 (Claude session)
 Done: 20 violin movements added, 9 corrected (INVENTORY.md); tied notes no
 longer restruck in playback (SPEC pitfall 15).

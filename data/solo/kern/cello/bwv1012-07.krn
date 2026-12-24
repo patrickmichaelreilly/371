@@ -1,0 +1,749 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Suite for solo cello in D major
+!!!OTL: Movement 7: Gigue
+!!!SCT: BWV 1012
+**kern
+*I"Violoncello
+*clefC4
+*k[f#c#]
+*M6/8
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+8a
+=
+*^
+4.d	4.F#
+8eL	8A
+*v	*v
+8f#
+8gJ
+=
+*^
+*	*^
+8f#L	8D	8A/
+*v	*v	*v
+8d
+8aJ
+(16aLL
+16g
+16f#
+16gJ)
+8aJ
+=
+*^
+8dL	8F#
+*v	*v
+8A
+8dJ
+*^
+8eL	8A
+*v	*v
+8f#
+8gJ
+=
+8f#L
+8d
+8AJ
+4D
+8a
+=
+(8f#L
+8A)
+8aJ
+(8eL
+8A)
+8gJ
+!!linebreak:original
+=
+(8dL
+8A)
+8f#J
+(8eL
+8A)
+8gJ
+=
+(8f#L
+8A)
+8aJ
+(8eL
+8A)
+8gJ
+=
+(8dL
+8A)
+8f#J
+(8eL
+8A)
+8eJ
+=
+*^
+*	*^
+8f#L	8D	8c#/
+*v	*v	*v
+8e
+8f#J
+*clefF4
+(16BLL
+16c#J
+8d)
+8BJ
+=
+(16G#XLL
+16F#
+16G#
+16AJ)
+8BJ
+8EL
+16DL
+16C#
+16D
+16BBJJ
+!!linebreak:original
+=
+*^
+*	*^
+*	*	*^
+8eL	8C#	8B/	8E\
+*v	*v	*v	*v
+8d
+8eJ
+16ALL
+16B
+16c#
+16B
+16A
+16GnJJ
+=
+16F#LL
+16E
+16F#
+16G
+16A
+16F#JJ
+*^
+16DLL	16C#
+*v	*v
+16F#
+16G#X
+16A
+16B
+16c#JJ
+=
+*^
+*	*^
+8dL	8BB	8F#/
+*v	*v	*v
+8c#
+8dJ
+(16f#LL
+16g#XJ
+8a)
+8f#J
+!!linebreak:original
+=
+*^
+*	*^
+8dL	8AA	8F#/
+*v	*v	*v
+8c#
+8dJ
+(16BLL
+16c#
+16d)
+(16B
+16c#
+16dJJ)
+=
+(16GG#XLL
+16BB
+16E
+16G#X
+16B
+16dJJ)
+(16bLL
+16a
+16g#X
+16a
+16b
+16eJJ)
+=
+*^
+*	*^
+*	*	*^
+8dL	8EE	8G#X/	8BB\
+*v	*v	*v	*v
+8c#
+8dJ
+*^
+4d	4E
+8e	8D
+=	=
+*	*^
+4.A	4.C#	4.E/
+*	*v	*v
+8BL	8E
+*v	*v
+8c#
+8dJ
+!!linebreak:original
+=
+8AAL 8E 8c#
+8A
+8eJ
+16eLL
+16d
+16c#
+16dJ
+8eJ
+=
+8C#L 8E 8A
+8E
+8AJ
+8EL 8B
+8c#
+8dJ
+=
+8c#L
+8A
+8EJ
+4AA
+*clefC4
+8A
+=
+*^
+*	*^
+8eL	8dL	8G#X\
+*	*v	*v
+8e	8d
+8eJ	8dJ
+*v	*v
+(16BLL
+16A
+16B
+16c#J)
+8dJ
+!!linebreak:original
+=
+*^
+*	*^
+8g#XL	8dL	8E\
+*	*v	*v
+8g#	8d
+8g#J	8dJ
+*v	*v
+(16ELL
+16D
+16E
+16F#J)
+8G#XJ
+=
+(16G#XLL
+16F#
+16G#
+16AJ)
+8BJ
+(16BLL
+16A
+16B
+16c#J)
+8dJ
+=
+*^
+16bLL	8dL
+16g#X	.
+16b	8d
+16g#	.
+16b	8dJ
+16g#JJ	.
+4.e	(16dLL
+.	16B
+.	16d
+.	16B
+.	16d
+.	16BJJ)
+!!linebreak:original
+=	=
+16aLL	8c#L
+16e	.
+16a	8c#
+16e	.
+16a	8c#J
+16eJJ	.
+8eL	16c#LL
+.	16A
+8e	16c#
+.	16A
+8eJ	16c#
+.	16AJJ
+*clefF4	*
+=	=
+8AL	16F#LL
+.	16D
+8A	16F#
+.	16D
+8AJ	16F#
+.	16DJJ
+8DL	16BBLL
+.	16GG#X
+8D	16BB
+.	16GG#
+8DJ	16BB
+.	16GG#JJ
+*v	*v
+=
+16CC#LL
+(16e
+16d
+16c#
+16B
+16AJJ)
+16ELL
+(16d
+16c#
+16B
+16A
+16G#XJJ)
+!!linebreak:original
+=
+16AALL
+16E
+16A
+16c#
+16e
+16g#XJJ
+4a
+=:|!|:
+*>B
+8e
+=
+*^
+4.e	4.A
+*v	*v
+(16qqe/LL
+16qqf#/JJ
+8g'L)
+8f#'
+8e'J
+=
+(8eL
+8A#X)
+8gJ
+8eL
+(16A#L
+16B
+16c#
+16BJJ
+=
+16c#LL
+16d
+16c#
+16d
+16e
+16f#JJ
+8gL)
+8f#
+8eJ
+!!pagebreak:original
+=
+8dL
+8B
+8F#J
+4BB
+8d
+=
+(16gLL
+16f#
+16e
+16d
+16cn
+16BJJ)
+(8cL
+8E)
+8gJ
+=
+(16f#LL
+16e
+16d
+16c#X
+16B
+16A#XJJ)
+(8BL
+8D)
+8f#J
+=
+8GGL
+(16bL
+16a
+16g
+16f#JJ)
+(16eLL
+16d
+16c#)
+(16d
+16e
+16dJJ)
+!!linebreak:original
+=
+(16c#LL
+16B
+16A#X
+16B
+16c#
+16A#JJ)
+4F#
+*clefC4
+8f#
+=
+(8dL
+8F#)
+8f#J
+(8c#L
+8F#)
+8eJ
+=
+(8BL
+8F#)
+8dJ
+(8c#L
+8F#)
+8eJ
+=
+(8dL
+8F#)
+8f#J
+(8c#L
+8F#)
+8eJ
+=
+(8BL
+8F#)
+8dJ
+(8c#L
+8F#)
+8f#J
+!!linebreak:original
+=
+(16gLL
+16f#
+16e
+16f#J)
+8gJ
+8a#XL
+8b
+8eJ
+=
+(16f#LL
+16e
+16d
+16eJ)
+8f#J
+8a#XL
+8b
+8dJ
+=
+(16c#LL
+16d
+16e
+16f#
+16g)
+16BJJ
+8F#L
+8B
+8A#XJ
+=
+8BL
+(16F#L
+16E
+16D
+16C#JJ)
+8BBL
+8d
+8AAnJ
+!!linebreak:original
+=
+8GG#XL
+8d
+8FF#J
+8EEL
+(16eL
+16d
+16c#
+16BJJ)
+=
+8c#L
+(16AL
+16B
+16c#
+16dJJ)
+(16eLL
+16f#
+16g#X
+16a
+16b)
+16dJJ
+=
+(8E#XL
+8c#)
+8bJ
+8C#L
+(16bL
+16a
+16b
+16g#XJJ)
+!!linebreak:original
+=
+(16aLL
+16f#
+16c#
+16B
+16A
+16G#XJJ)
+*clefF4
+(16F#LL
+16G#X
+16A
+16B
+16c#
+16dJJ)
+=
+(16eLL
+16f#J
+8gn)
+8C#J
+8AAL
+(16aL
+16g
+16f#
+16eJJ)
+=
+8f#L
+(16DL
+16Cn
+16BB
+16AAJJ)
+16GGLL
+(16D
+16E
+16F#
+16G
+16AJJ)
+!!linebreak:original
+=
+16BLL
+*clefC4
+(16d
+16e
+16f#
+16g
+16aJJ)
+(16bLL
+16cc#X
+16dd
+16cc#
+16b
+16aJJ)
+=
+(16gLL
+16f#
+16e
+16d
+16c#
+16BJJ)
+4AT
+*clefF4
+8A
+=
+4.d
+(16F#LL
+16E
+16F#
+16GJ)
+8AJ
+=
+4.A
+(16DLL
+16C#
+16D
+16EJ)
+8F#J
+!!linebreak:original
+=
+(16F#LL
+16E
+16F#
+16GJ)
+8AJ
+8AL
+(16BL
+16A
+16G
+16AJJ)
+=
+16F#LL
+(16AA
+16BB
+16C#
+16D
+16EJJ)
+(16F#LL
+16G
+16A
+16B
+16cn
+16dJJ)
+=
+*^
+*	*^
+8BL	8GG	8D/
+*v	*v	*v
+8A
+8BJ
+(16ELL
+16F#J
+8G)
+8EJ
+=
+(16C#LL
+16BB
+16C#
+16DJ)
+8EJ
+8AAL
+16GGL
+16FF#
+16GG
+16EEJJ
+!!linebreak:original
+=
+8FF#L
+(16AL
+16G
+16F#
+16EJJ)
+(16DLL
+16E
+16F#
+16E
+16D
+16C#JJ)
+=
+(16BBLL
+16AA
+16BB
+16C#
+16D
+16BBJJ)
+*^
+(16GGLL	16FF#
+*v	*v
+16BB
+16C#
+16D
+16E
+16F#JJ)
+=
+*^
+*	*^
+8GL	8EE	8BB/
+*v	*v	*v
+8F#
+8GJ
+(16BLL
+16c#J
+8d)
+8BJ
+=
+*^
+*	*^
+8GL	8DD	8BB/
+*v	*v	*v
+8F#
+8GJ
+(16ELL
+16F#
+16G)
+(16E
+16F#
+16GJJ)
+!!linebreak:original
+=
+(16CC#LL
+16EE
+16AA
+16C#
+16E
+16GJJ)
+(16eLL
+16d
+16c#
+16d
+16e
+16c#JJ)
+=
+(16gLL
+16f#
+16e
+16f#
+16g
+16eJJ)
+(16cc#LL
+16b
+16a
+16b
+16cc#
+16aJJ)
+=
+*^
+16ddLL	8f#L
+16a	.
+16dd	8f#
+16a	.
+16dd	8f#J
+16aJJ	.
+8aL	16f#LL
+.	16d
+8a	16f#
+.	16d
+8aJ	16f#
+.	16dJJ
+!!pagebreak:original
+=	=
+8dL	16BLL
+.	16G
+8d	16B
+.	16G
+8dJ	16B
+.	16GJJ
+8GL	16ELL
+.	16C#
+8G	16E
+.	16C#
+8GJ	16E
+.	16C#JJ
+*v	*v
+=
+16FF#LL
+(16a
+16g
+16f#
+16e
+16dJJ)
+16ALL
+(16g
+16f#
+16e
+16d
+16c#JJ)
+=
+16dLL
+16A
+16F#
+16D
+16AA
+16FF#JJ
+4DD
+=:|!
+*-
+!!!system-decoration: {(s1

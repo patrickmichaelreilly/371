@@ -14,10 +14,9 @@ There is also a **listen-and-read library** of Bach's solo works — the
 violin Sonatas & Partitas (BWV 1001–1006) and the cello Suites
 (BWV 1007–1012) — in the same app: tap the title to open the contents, then
 Violin or Cello, to see the engraved score and play it back with a moving
-highlight (no analysis game). The violin works are complete (32
-movements). The cello set is partial, 16 movements, because KernScores was
-unreachable; what is missing is in `docs/solo/INVENTORY.md`. Bundles are
-built by `pipeline/build_solo.py` and gated by `pipeline/check_solo.py`.
+highlight (no analysis game). Both sets are complete: 32 violin
+movements and 42 for cello. Where each comes from is in
+`docs/solo/INVENTORY.md`. Bundles are built by `pipeline/build_solo.py` and gated by `pipeline/check_solo.py`.
 
 ## Layout
 
@@ -71,7 +70,12 @@ Sixteen chorales are built by `pipeline/build_repaired.py`, which mends scores l
 
 Analyses from [When in Rome](https://github.com/MarkGotham/When-in-Rome)
 (Gotham et al.), CC BY-SA 4.0. Chorale scores from the music21 corpus.
-Solo works (violin Sonatas & Partitas, cello Suites): scores from
+The cello Suites are from
+[DCMLab/bach_solo](https://github.com/DCMLab/bach_solo) (Hentschel et al.),
+CC BY-NC-SA 4.0, corrected in `pipeline/cello_kern.py`. The files made from
+them, `solo/bwv1007-*` to `bwv1012-*` and `data/solo/*/cello/`, are under
+that same licence: not for commercial use.
+Violin Sonatas & Partitas: scores from
 [KernScores](https://kern.humdrum.org) (Craig Sapp / CCARH), Humdrum
 `**kern` format; 20 of the violin movements from the public domain scores
 of the [Bach Violin Dataset](https://github.com/salu133445/bach-violin-dataset)

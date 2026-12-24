@@ -1,0 +1,267 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Suite for solo cello in C major
+!!!OTL: Movement 4: Sarabande
+!!!SCT: BWV 1009
+**kern
+*I"Violoncello
+*clefF4
+*k[]
+*M3/4
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+*^
+*	*^
+*	*	*^
+4c	4E	4GG\	4CC\
+*	*v	*v	*v
+8.cL	4D
+16AJk	.
+*v	*v
+4B
+=
+*^
+*	*^
+*	*	*^
+4B-X	4E	4GG\	4CC\
+*	*v	*v	*v
+8.B-L	4F
+16GJk	.
+*v	*v
+4A
+=
+*^
+8DL	8BB
+*v	*v
+(16EL
+16FJJ)
+*^
+*	*^
+8.FL	8CC	8GG/
+*v	*v	*v
+16DJk
+8EL
+8FJ
+=
+(16CLL
+16BB
+16C)
+16AAJJ
+8BBL
+8DJ
+8GGL
+8FFJ
+=
+*^
+4G	4EE 4C
+8.GL	4AA
+16EJk	.
+*v	*v
+16F#XLL
+(16D
+16F#
+16AJJ)
+!!linebreak:original
+=
+*^
+*	*^
+*	*	*^
+4c	4F#X	4AA\	4DD\
+*	*	*v	*v
+8.cL	4D	4GG\
+16AJk	.	.
+*v	*v	*v
+(16cLL
+16B
+16A
+16GJJ)
+=
+*^
+*	*^
+8AL	8C#X	8G\
+*v	*v	*v
+(16B-XL
+16cJJ)
+*^
+8B-L	8D
+*v	*v
+(16AL
+16cJJ)
+8e-XL
+8F#XJ
+=
+4G
+*^
+2G	2GG
+=:|!|:	=:|!|:
+*>B	*>B
+*	*^
+8DL	4GG	4B/
+(16FL	.	.
+16EJJ)	.	.
+8.FL	4GG	4B/
+16EJk	.	.
+*v	*v	*v
+(16DLL
+16C
+16BB
+16AAJJ)
+!!linebreak:original
+=
+*^
+*	*^
+8DL	4GG#X	4B/
+(16FL	.	.
+16EJJ)	.	.
+8.FL	4GG#	4B/
+16EJk	.	.
+*v	*v	*v
+(16DLL
+16C
+16D
+16BBJJ)
+=
+(16CLL
+16E
+16G#X
+16BJJ)
+(8.AL
+32BLL
+32cJJJ)
+8DL
+8BJ
+=
+(8AL
+8F#XJ)
+(16ALL
+16G#X
+16F#
+16EJJ)
+8DTL
+16C#XL
+16DJJ
+=
+8C#XL
+8A
+8e
+(16gnL
+16fnJJ)
+8gL
+8eJ
+!!linebreak:original
+=
+8c#X
+4B-X
+16ALL
+16G
+16F
+16E
+16G
+16C#XJJ
+=
+8DL
+8f
+8G
+8eJ
+(16ALL
+16Bn
+16d
+16c#XJJ)
+=
+4d
+*^
+*	*^
+*	*	*^
+2d	2F	2AA/	2DD\
+*	*v	*v	*v
+=	=
+8.F#XL	4CC 4AA
+(32GLL	.
+32AJJJ)	.
+*v	*v
+(16GLL
+16F#
+16E
+16F#JJ)
+(16GLL
+16E
+16F#
+16AJJ)
+!!linebreak:original
+=
+*^
+8.cL	4AA 4F#X
+(32dLL	.
+32eJJJ)	.
+*v	*v
+(16dLL
+16c
+16B
+16cJJ)
+(16dLL
+16B
+16c
+16eJJ)
+=
+8dL
+8BBJ
+8CL
+8AJ
+*^
+8BL	4D
+8cJ	.
+=	=
+*	*^
+8cL	4D	4GG\
+8B	.	.
+*v	*v	*v
+8A
+8BJ
+8GL
+8AAJ
+=
+8BB-XL
+(16EL
+16FJJ)
+*^
+(16GLL	4AA
+16F	.
+16E	.
+16GJJ)	.
+*v	*v
+8FL
+8BBnJ
+!!linebreak:original
+=
+8CL
+(16F#XL
+16GJJ)
+*^
+(16ALL	4BB
+16G	.
+16F#	.
+16AJJ)	.
+*v	*v
+16GLL
+(16d
+16G
+16FnJJ)
+=
+8EL
+8C
+8FF
+8DJ
+8GGL
+(16CL
+16BBJJ)
+=
+4C
+*^
+*	*^
+*	*	*^
+2c	2E	2GG/	2CC\
+*v	*v	*v	*v
+=:|!
+*-
+!!!system-decoration: {(s1

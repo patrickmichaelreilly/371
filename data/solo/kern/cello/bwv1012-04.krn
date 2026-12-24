@@ -1,0 +1,325 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Suite for solo cello in D major
+!!!OTL: Movement 4: Sarabande
+!!!SCT: BWV 1012
+**kern
+*I"Violoncello
+*clefF4
+*k[f#c#]
+*M3/2
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+*^
+*	*^
+2f#	2A	2D\
+*	*v	*v
+2.f#	2.A
+*v	*v
+4g
+=
+*^
+*	*^
+*	*	*^
+4e	2B	2GG\	2G\
+4c#	.	.	.
+*	*v	*v	*v
+2.d	2.F#
+*v	*v
+4b
+=
+*^
+*	*^
+*	*	*^
+4a	2d	2AA\	2F#\
+4f#	.	.	.
+*	*	*v	*v
+2.g	2.c#	2.E\
+*v	*v	*v
+4a
+=
+*^
+*	*^
+(4g	2A	2D\
+4f#)	.	.
+*v	*v	*v
+(4g
+4e)
+2f#
+=
+*^
+*	*^
+*	*	*^
+2f#	2B	2BB\	2D\
+*	*v	*v	*v
+2.g#X	2.d
+*v	*v
+4a
+=
+*^
+*	*^
+*	*	*^
+4b	4d	2E\	2GG#X\
+4c#	4ryy@	.	.
+*	*v	*v	*v
+2.d	2.E
+*v	*v
+4e
+!!linebreak:original
+=
+*^
+*	*^
+(4d	2E	2AA\
+4c#)	.	.
+*	*v	*v
+(4c#	2D
+4B)	.
+(4B	2E
+4d)	.
+=	=
+*	*^
+(4d	2E	2AA\
+4c#)	.	.
+*v	*v	*v
+1c#
+=:|!|:
+*>B
+*^
+*	*^
+*	*	*^
+2e	2c#	2AA\	2E\
+2.e	2.c#	2.GG\	2.E\
+*v	*v	*v	*v
+4e
+=
+*^
+*	*^
+4e	4A	4F#\
+*v	*v	*v
+4c#
+4d#X
+(8AL
+8BJ)
+4cn
+4E
+*clefC4
+=
+*^
+*	*^
+4f#	4cn	4D#X\
+*v	*v	*v
+4A
+4B
+(8f#L
+8gJ)
+4a
+4D#
+!!linebreak:original
+=
+*^
+*	*^
+4a	2B	2E\
+4f#	.	.
+*	*v	*v
+2.g	2.B
+*v	*v
+4g
+=
+*^
+2.A	4g
+.	4f#
+.	2ccn
+4d	.
+*v	*v
+4e
+4G
+=
+4F#
+4e
+4d
+4ccn
+*^
+*	*^
+2b	2d	2G\
+*clefF4	*	*
+=	=	=
+4d	2G	2BB\
+4e	.	.
+4e	2G	2Cn\
+4f#	.	.
+4f#	2cn	2D\
+4g	.	.
+!!linebreak:original
+=	=	=
+*	*	*^
+2g	4c	2D\	2GG\
+.	4A	.	.
+*	*v	*v	*v
+2.g	2.B
+*v	*v
+4b
+=
+*^
+*	*^
+(4b	4G	4d/
+*	*v	*v
+4g)	4B
+(4g	4B
+*v	*v
+4e)
+(4e
+4c#X)
+=
+(4c#
+4A)
+(4A
+4G)
+(4G
+4a)
+=
+*^
+*	*^
+(4a	4F#	4d/
+*	*v	*v
+4f#)	4A
+(4f#	4A
+*v	*v
+4d)
+(4d
+4B)
+!!linebreak:original
+=
+(4B
+4G)
+(4G
+4F#)
+(4F#
+4g)
+=
+*^
+*	*^
+4g	(4E	4c#/
+*	*v	*v
+4d	4F#)
+4d	(4F#
+4c#	4E)
+4c#	(4E
+4B	4D)
+=	=
+*	*^
+4g	(4D	4B/
+*	*v	*v
+4c#	4E)
+4c#	(4E
+4B	4D)
+4B	(4D
+*^	*^
+4A	4C#)	4ryy@	4E\
+*	*	*v	*v
+=	=	=
+4A	4E	4C#\
+*v	*v	*v
+4g
+*^
+*	*^
+4g	2A	2D\
+4f#	.	.
+*	*	*^
+4f#	4B	4D\	4BB\
+*v	*v	*v	*v
+4g#X
+!!linebreak:original
+=
+*^
+*	*^
+*	*	*^
+4g#X	4c#	4E\	4AA\
+*v	*v	*v	*v
+4a
+*^
+2.a	2.c#
+4c#	4Gn
+=	=
+*^	*^
+(4a	4F#	4d/	4AA\
+*	*v	*v	*v
+4f#)	4A
+(4f#	4A
+4d)	4F#
+(4d	4F#
+4c#)	4E
+=	=
+*^	*^
+(4c#	4E	4a/	4AA\
+*v	*v	*v	*v
+4G)
+*^
+2.c#	(4G
+.	4E)
+.	4E
+4d	4Fn
+=	=
+*^	*^
+(4a	4Fn	4d/	4AA\
+*	*v	*v	*v
+4fn)	4A
+(4f	4A
+4d)	4F
+(4d	4F
+4c#)	4E
+!!linebreak:original
+=	=
+*	*^
+(4c#	4E	4AA\
+*v	*v	*v
+8dL)
+8eJ
+*^
+*	*^
+*	*	*^
+2.e	2.c#	2.AA#X\	2.F#\
+*v	*v	*v	*v
+4d
+=
+*^
+*	*^
+4d	4F#	4BB\
+*	*v	*v
+8eL	4r
+16f#L	.
+16gJJ	.
+4g	2r
+4f#	.
+*	*^
+4f#	4D	4cn\
+*	*v	*v
+4e	4r
+=	=
+*^	*^
+(4e	4G	4B/	4GG\
+*	*v	*v	*v
+4f#)	4A
+(4f#	4A
+4e)	4G
+(4e	4G
+4d)	4F#
+=	=
+*	*^
+2d	2GG	(4F#/
+.	.	4E/)
+2d	2AA	4E/
+.	.	4G/
+2c#	2r	4G/
+.	.	4F#/
+!!linebreak:original
+=	=	=
+*	*	*^
+4c#	2DD	2F#/	2AA\
+4d	.	.	.
+*	*v	*v	*v
+1d	1F#
+*v	*v
+=:|!
+*-
+!!!system-decoration: {(s1

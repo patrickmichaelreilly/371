@@ -1,0 +1,625 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Suite for solo cello in D major
+!!!OTL: Movement 2: Allemande
+!!!SCT: BWV 1012
+**kern
+*I"Violoncello
+*clefC4
+*k[f#c#]
+*M4/4
+*met(c)
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+16f#
+=
+*^
+*	*^
+[4f#	4D	4A/
+*v	*v	*v
+32f#LLL]
+(32e
+32g
+32f#
+32e
+32d
+64eL
+64c#J
+32dJJJ)
+*^
+8dL	4E
+(16.c#L	.
+64dLL	.
+64eJJJJ)	.
+*v	*v
+(32dLLL
+32c#
+32B
+32A
+64BL
+64c#
+64B
+64c#J
+32B
+64c#tL
+64dJJJJ)
+!!linebreak:original
+=
+*^
+8.dL	8.F#
+*v	*v
+[16aJk
+*^
+32aLLL]	16B
+(32g	.
+*v	*v
+32f#
+32e
+64dL
+64c#
+64d
+64e
+64f#
+64e
+64g
+64f#JJJJ)
+*^
+*	*^
+(16.gLL	8E	8B/
+96f#LL	.	.
+96e	.	.
+96f#J	.	.
+*v	*v	*v
+32g
+32f#
+32g
+32bJJ)
+*^
+(8.gT	4A
+32f#LL	.
+32gJJJ)	.
+!!linebreak:original
+=	=
+*	*^
+8f#L	8D	8A/
+*v	*v	*v
+16eL
+32f#L
+32dJJJ
+*^
+8.f#L	8.ddL
+16f#Jk	16ddJk
+*v	*v
+(32G#XLLL
+32e
+32b
+32dd
+32cc#
+32b)
+(64a#XL
+64b
+64dd
+64cc#JJJ)
+8cc#
+16.A#XL
+32eJJk
+!!linebreak:original
+=
+(16BLL
+32eL
+32g
+32f#
+32e
+32d
+64eL
+64c#JJJJ)
+(16.dLL
+64BLL
+64c#J
+32d
+32e
+32f#
+64aL
+64g#XJJJJ)
+*^
+*	*^
+16.F#LL	16c#	16a/
+*v	*v	*v
+(32G#XL
+32A
+32B
+32c#
+32AJJJ)
+16.D#XtLL
+(32aL
+32b
+32a
+32g#
+32aJJJ)
+!!linebreak:original
+=
+*^
+*	*^
+16aLL	8E	8B/
+16g#X	.	.
+*v	*v	*v
+16f#
+16eJJ
+*^
+8.c#L	8.eL
+16c#Jk	16eJk
+*	*^
+16eLL	16F#	16c#/
+*v	*v	*v
+(32f#L
+32g#
+32a
+32g#
+32a
+32f#JJJ)
+16.dTLL
+(32c#L
+32B
+32d
+32f#
+32aJJJ)
+!!linebreak:original
+=
+*^
+*	*^
+(32g#XLLL	16E	16d/
+32a	.	.
+*v	*v	*v
+32b
+32a
+32g#
+32f#
+32e
+64f#L
+64dJJJJ)
+16.c#LL
+(32BL
+32A
+32G#X
+32A
+32c#JJJ)
+*^
+*	*^
+16.f#LL	16D	16c#\
+*v	*v	*v
+(32eL
+32d
+32c#
+32d
+32f#JJJ)
+(32bLLL
+32g#
+32a
+32f#
+32e
+32c#
+32d
+32BJJJ)
+!!linebreak:original
+*clefF4
+=
+(32ALLL
+32F#
+32G#X
+32BJ
+16.e)
+32DJJk
+16.C#LL
+(32eL
+32d
+32c#
+32B
+32AJJJ)
+32DLLL
+(32f#
+32e
+32d
+32c#
+32G#
+32A
+32dJJJ)
+*^
+8.BL	4E
+16AJk	.
+!!linebreak:original
+=	=
+16.ALL	16A
+*v	*v
+(32BL
+32c#
+32d
+32e
+32gJJJ)
+(32f#LLL
+32e
+32d
+32c#
+32d
+32B
+32a
+32g#XJJJ)
+16.aLL
+32eK
+16c#
+32BL
+32AJJJ
+8.A
+=:|!|:
+*>B
+16e
+!!pagebreak:original
+=
+*^
+*	*^
+*	*	*^
+[8eL	8AA	8c#/	8E/
+*v	*v	*v	*v
+32eLL]
+(32g
+32f#
+32eJJJ
+32dLLL
+32c#
+32B
+32c#
+32d
+32c#
+32B
+64c#L
+64AJJJJ)
+*^
+*	*^
+*	*	*^
+8.aL	8.GG	8.c#/	8.E/
+*v	*v	*v	*v
+32gLL
+32f#JJJ
+(32eLLL
+32d
+32c#
+32B
+32A
+32G
+32F#
+32GJJJ)
+!!linebreak:original
+=
+16.F#LL
+(96ALL
+96B
+96c#J
+32d
+32B
+32G
+32F#JJJ)
+16ELL
+(32gL
+32f#
+32g
+32e
+32c#
+32AJJJ)
+16DLL
+(32AL
+32B
+32c#
+32d
+32e
+64f#L
+64gJJJJ)
+16.f#LL
+(64DLL
+64EJ
+32F#
+32D
+32E
+32F#JJJ)
+!!linebreak:original
+=
+8.CCnL
+16AJk
+(32BLLL
+32A
+32B
+32cn
+32B
+32c
+32.cT
+128BLL
+128cJJJJJ)
+*^
+*	*^
+8.BBL	8.G	8.d/
+*v	*v	*v
+16BBJk
+(32CnLLL
+32BB
+32C
+32D
+32C
+32D
+32.D
+192CLL
+192D
+192EJJJJJ)
+!!linebreak:original
+=
+8AAL
+16.GG#XL
+*clefC4
+32f#JJk
+(32f#LLL
+32e#X
+32g#X
+32f#
+32a
+32g#
+32b
+32dJJJ)
+16E#XLL
+(32c#L
+32b
+32a
+32bJ
+16g#JJ)
+*^
+*	*^
+16.aLL	16.F#	16.c#/
+*v	*v	*v
+(32g#L
+32f#
+32en
+32d
+64eL
+64c#JJJJ)
+!!linebreak:original
+*clefF4
+=
+*^
+*	*^
+16.dLL	16.BB	16.F#/
+*v	*v	*v
+(32c#L
+32B
+32A
+32Gn
+64AL
+64F#JJJJ)
+16.GLL
+(96DLL
+96E
+96F#J
+32G
+32A
+32B
+64c#L
+64dJJJJ)
+16dKL
+8E#Xt
+32F#LL
+32G#XJJJ
+(32C#KLL
+16BB
+32DK
+16C#
+32DL
+32BBJJJ)
+!!linebreak:original
+=
+32AALLL
+*clefC4
+(32f#
+32g#X
+32a)
+(32B
+32a
+32g#
+32bJJJ)
+*^
+8f#L	8c#
+*v	*v
+16.e#XL
+32f#JJk
+16.f#LL
+32c#L
+(32f#
+32g#
+32a
+32g#JJJ)
+(32aLLL
+32b
+32ccn
+32a
+32d#X
+32en
+32d#
+32eJJJ)
+!!linebreak:original
+=
+*^
+*	*^
+16.d#XLL	16.BB	16.F#\
+*v	*v	*v
+(96ALL
+96B
+96cnJJ)
+16.c
+(96ALL
+96B
+96cJJJJ)
+(16cLL
+32BL
+32a
+32.gnT
+64f#L
+64g
+64aJ
+32f#JJJ)
+*^
+*	*^
+8.gL	8.E	8.B\
+*v	*v	*v
+(32aLL
+32bJJJ)
+(32aLLL
+32g
+32f#
+32e
+32dn
+32c#X
+32e
+32dJJJ)
+!!linebreak:original
+=
+16dLL
+*clefF4
+(32BBL
+32C#
+32D
+32E
+32F#
+32DJJJ)
+(32G#XLLL
+32B
+32E
+32F#
+32G#
+32A
+32B
+32c#JJJ)
+(32dLLL
+32c#
+32B
+32c#
+32d
+32B
+32c#
+32AJJJ)
+16.aLL
+(32GnL
+32A
+32G
+32F#
+32GJJJ)
+!!pagebreak:original
+=
+16.F#LL
+(32aL
+32g
+32f#
+32e
+32dJJJ)
+(32cnLLL
+32B
+32c
+32a)
+(32c
+32B
+32c
+32AJJJ)
+(32D#XLLL
+32F#
+32B
+32d#X
+32f#
+32a
+32g
+32f#JJJ)
+16gLL
+(32EL
+32F#
+32G
+32A
+32B
+32dnJJJ)
+!!linebreak:original
+=
+(32c#XLLL
+32e
+32A
+32c#
+32e
+32g
+32f#
+32eJJJ)
+16f#LL
+(32DL
+32E
+32F#
+32G
+32A
+32CnJJJ)
+16.GGLL
+(32f#L
+32b
+32a
+32g
+32f#JJJ)
+(32eLLL
+32c#X
+32d
+32B
+32A
+32F#
+32G
+32EJJJ)
+!!linebreak:original
+=
+(32DLLL
+32BB
+32C#
+32E
+32A
+32c#
+32e
+32g#XJJJ)
+16aLL
+32FF#L
+(32A
+32Gn
+32F#
+32E
+32DJJJ)
+32GGLLL
+(32B
+32A
+32G
+32F#
+32C#
+32D
+32GJJJ)
+*^
+8.EL	4AA
+16DJk	.
+*v	*v
+!!linebreak:original
+=
+16.DLL
+(32EL
+32F#
+32G
+32A
+32cnJJJ)
+(32BLLL
+32A
+32G
+32F#
+32G
+32E
+32d
+32c#XJJJ)
+16.dLL
+32AK
+16F#t
+32EL
+32DJJJ
+8.DD
+=:|!
+*-
+!!!system-decoration: {(s1

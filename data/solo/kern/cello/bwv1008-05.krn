@@ -1,0 +1,185 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Suite for solo cello in D minor
+!!!OTL: Movement 5: Menuet I
+!!!SCT: BWV 1008
+**kern
+*I"Violoncello
+*clefF4
+*k[b-]
+*M3/4
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+*^
+*	*^
+2A	2D	2F/
+*v	*v	*v
+4B-
+=
+*^
+*	*^
+8B-L	8C	8E/
+*v	*v	*v
+8A
+8B-
+8GJ
+4A
+=
+*^
+4D	4BB-
+*v	*v
+4G
+8FL
+8EJ
+=
+*^
+(8FL	8AA
+*v	*v
+8E
+8D)
+8C#X
+8BBn
+8AAJ
+=
+*^
+*	*^
+2A	2D	2F/
+*v	*v	*v
+4B-
+=
+*^
+8B-L	8E
+*v	*v
+8A
+8B-
+8GJ
+4c
+=
+*^
+4A	4F
+*	*^
+4d	4F	4BB-\
+4e	4G	4GG\
+=	=	=
+2.c#X	2.AA	2.E\
+*	*v	*v
+!!linebreak:original
+=:|!|:	=:|!|:
+*>B	*>B
+2e	2A
+*v	*v
+(8dL
+16eL
+16fJJ)
+=
+*^
+(8eL	8G
+*v	*v
+8d
+8c#X)
+8e
+8A
+8GJ
+=
+*^
+4A	2F
+4d	.
+4c#X	4E
+=	=
+(8gL	8D
+*v	*v
+8f
+8e)
+8f
+8d
+8cnJ
+=
+*^
+2B-	4G
+.	4F
+4c	4E
+=	=
+8AL	8F
+*v	*v
+8G
+8A
+8FJ
+*^
+*	*^
+4d	4BB-	4E/
+!!linebreak:original
+=	=	=
+4c	4AA	4F/
+*v	*v	*v
+8B-L
+8A
+8G
+8AJ
+=
+(8FL
+8E
+8F)
+8A
+8G
+8B-J
+=
+*^
+2At	2F#X
+4B-	4r
+=	=
+8cL	8E-X
+*v	*v
+8B-
+8c
+8AJ
+4F#Xt
+=
+*^
+*	*^
+4d	4BB-	4G/
+4c	4C	4G/
+*	*v	*v
+8B-L	4D
+8AJ	.
+=	=
+*	*^
+(8cL	8GG	8D/
+*v	*v	*v
+8B-
+8A)
+8B-
+8G
+8B-J
+=
+*^
+(4d	4G
+*v	*v
+4c#X)
+*^
+4d	4F
+!!linebreak:original
+=	=
+8GL	8C#X
+*v	*v
+8F
+8G
+8EJ
+*^
+4F	4D
+*v	*v
+=
+8GGL
+8GJ
+*^
+4.Et	4.AA
+*v	*v
+8D
+=
+*^
+*	*^
+2.D;	2.AA	2.DD\
+*v	*v	*v
+=:|!
+*-
+!!!system-decoration: {(s1

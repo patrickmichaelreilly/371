@@ -203,12 +203,15 @@ def build_one(kern: Path, out_dir: Path, split: bool):
         name = label.group(1).strip()
     parts = [{"name": name, "notes": notes}]
 
-    # What violin_kern.py wrote has no encoder record; every KernScores file has one.
+    # What violin_kern.py and cello_kern.py wrote has no encoder record; every KernScores file has one.
     if "!!!ENC:" in kern_text:
         source = (f"KernScores, Craig Sapp / CCARH "
                   f"(users/craig/classical/bach/{setname}/{kern.name}); bytes "
                   f"via automata/ana-music mirror, Wayback-verified; see "
                   f"docs/solo/INVENTORY.md")
+    elif setname == "cello":
+        source = (f"DCMLab/bach_solo, CC BY-NC-SA 4.0, corrected in "
+                  f"pipeline/cello_kern.py; see docs/solo/INVENTORY.md")
     else:
         source = (f"Bach Violin Dataset (public domain score), "
                   f"data/solo/musicxml/bwv{bwv}.mxl via pipeline/violin_kern.py; "

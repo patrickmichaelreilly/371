@@ -58,6 +58,7 @@
                     }
                 }
             }
+            <p class="credit">@Credits[set]</p>
         </div>
     }
 </div>
@@ -65,6 +66,14 @@
 @code {
     private const string Main = "chorales";
     private static readonly (string Id, string Name)[] Sets = [(Main, "Chorales"), ("violin", "Violin"), ("cello", "Cello")];
+
+    /// <summary>Whose work each set is, as their licences ask.</summary>
+    private static readonly Dictionary<string, string> Credits = new()
+    {
+        [Main] = "Analyses: When in Rome (Gotham et al.), CC BY-SA 4.0. Scores: music21; 170 DCML.",
+        ["violin"] = "Scores: KernScores (Craig Sapp, CCARH) and the Bach Violin Dataset (Dong et al.), corrected.",
+        ["cello"] = "Scores: Digital and Cognitive Musicology Lab, Bach solo pieces, CC BY-NC-SA 4.0, corrected.",
+    };
 
     [Parameter] public bool Open { get; set; }
     [Parameter] public EventCallback<bool> OpenChanged { get; set; }
