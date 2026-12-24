@@ -154,9 +154,8 @@ monetizing. Clone sparsely (see script docstring); the full repo is large.
 
 15. **Verovio's timemap strikes every note of a tie.** Each tied note has
    its own `on`. `Performance.Of` joins them: the first sounds to the end of
-   the last, the others are only highlighted. `check_solo.py` counts the
-   timemap's notes against the kern's attacks, so it wrongly fails
-   movements where ties are more than 1.5% of the notes.
+   the last, the others are only highlighted. `check_solo.py` leaves the
+   others out too when it counts the notes against the kern.
 
 16. **`env(safe-area-inset-*)` is zero without `viewport-fit=cover`** in the
    viewport meta tag, so padding for the iPhone's round corners did nothing.

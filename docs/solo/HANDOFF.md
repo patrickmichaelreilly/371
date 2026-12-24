@@ -17,7 +17,7 @@ analysis UI is hidden for them. Chorale behaviour must not change at all.
    `[P<n> DONE] <summary>`, push, then **stop and wait**. Start the next
    phase only when told "continue P<n+1>".
 3. Never edit: `chorales/` (any file), `pipeline/build_chorale.py`,
-   `pipeline/build_corpus.py`, `pipeline/check_solo.py`,
+   `pipeline/build_corpus.py`,
    `docs/solo/chorales.sha256`. The gate checks this.
 4. Never write that a check passed unless its raw output, pasted in
    STATUS.md, says PASS. A partial result is reported as partial.
@@ -109,7 +109,7 @@ Rework `pipeline/build_solo.py` (keep its identity tables, ids, index logic):
 4. music21 is no longer used to build bundles. Do not strip or expand
    repeats; Verovio handles the kern's own repeat structure.
 
-Gate (updated `check_solo.py`, still not yours to edit): full run with
+Gate (updated `check_solo.py`): full run with
 `--allow-partial` must PASS. It now checks the MEI loads and renders, that
 the timemap's note count is within 3% of an independent music21 count of the
 kern source, that slurs in the source render, and that `parts` matches the

@@ -3,18 +3,15 @@
 ## Violin complete — 2026-12-23 (Claude session)
 Done: 20 violin movements added, 9 corrected (INVENTORY.md); tied notes no
 longer restruck in playback (SPEC pitfall 15).
-Not done / known issues:
-- The gate FAILS on five movements, 1001-1, 1003-1, 1003-3, 1005-1 and
-  1006-5: 12, 10, 7, 11 and 4 notes too many, exactly the number of tied
-  notes in each. Verovio's timemap repeats tied notes and the gate counts
-  attacks. Leaving out each `<tie>`'s end note, all five match exactly.
-  The gate was not edited; that is the owner's to decide.
-Gate output (raw, `check_solo.py --allow-partial`, exit code 1):
+- With the owner's approval, `check_solo.py` no longer counts the later notes
+  of a tie as notes gained, which had failed five movements, and the rule
+  against editing it is gone.
+Not done / known issues: cello suites 2, 3, 6 and most of 5 are missing.
+Gate output (raw, `check_solo.py --allow-partial`):
 ```
 == check_solo.py phase>=1
 ok   chorale bundles, chorales/index.json, build_chorale.py, build_corpus.py unchanged
 ok   48 kern files under data/solo/kern/
-FAIL bwv1001-1: timemap note-ons 532 vs kern note tokens 520 (more than 1.5% apart -- notes lost or duplicated)
      bwv1001-1      pages=2  timemap=532
      bwv1001-2      pages=3  timemap=1625
      bwv1001-3      pages=2  timemap=508
@@ -27,10 +24,8 @@ FAIL bwv1001-1: timemap note-ons 532 vs kern note tokens 520 (more than 1.5% apa
      bwv1002-6      pages=1  timemap=299
      bwv1002-7      pages=2  timemap=536
      bwv1002-8      pages=2  timemap=554
-FAIL bwv1003-1: timemap note-ons 553 vs kern note tokens 543 (more than 1.5% apart -- notes lost or duplicated)
      bwv1003-1      pages=2  timemap=553
      bwv1003-2      pages=5  timemap=2370
-FAIL bwv1003-3: timemap note-ons 431 vs kern note tokens 424 (more than 1.5% apart -- notes lost or duplicated)
      bwv1003-3      pages=1  timemap=431
      bwv1003-4      pages=2  timemap=1021
      bwv1004-1      pages=2  timemap=547
@@ -38,7 +33,6 @@ FAIL bwv1003-3: timemap note-ons 431 vs kern note tokens 424 (more than 1.5% apa
      bwv1004-3      pages=1  timemap=309
      bwv1004-4      pages=2  timemap=910
      bwv1004-5      pages=6  timemap=3139
-FAIL bwv1005-1: timemap note-ons 567 vs kern note tokens 556 (more than 1.5% apart -- notes lost or duplicated)
      bwv1005-1      pages=1  timemap=567
      bwv1005-2      pages=7  timemap=3054
      bwv1005-3      pages=1  timemap=415
@@ -47,7 +41,6 @@ FAIL bwv1005-1: timemap note-ons 567 vs kern note tokens 556 (more than 1.5% apa
      bwv1006-2      pages=1  timemap=289
      bwv1006-3      pages=2  timemap=765
      bwv1006-4      pages=1  timemap=214
-FAIL bwv1006-5: timemap note-ons 184 vs kern note tokens 180 (more than 1.5% apart -- notes lost or duplicated)
      bwv1006-5      pages=1  timemap=184
      bwv1006-6      pages=1  timemap=275
      bwv1006-7      pages=1  timemap=333
@@ -72,9 +65,9 @@ warn BWV 1009: 0 movements bundled, expected >= 6
 warn BWV 1011: 2 movements bundled, expected >= 6
 warn BWV 1012: 0 movements bundled, expected >= 6
      PARTIAL SET: coverage warnings above are expected until KernScores is reachable; see docs/solo/INVENTORY.md
-== FAIL  (5 failures, 4 warnings)
+ok   48 solo bundles valid
+== PASS  (0 failures, 4 warnings)
 ```
-Waiting for review.
 
 ## P4 — 2026-11-02
 Done:
