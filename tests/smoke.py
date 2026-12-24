@@ -41,6 +41,11 @@ async def ready(p):
     await p.wait_for_selector('.blank.sel .what, #staff svg g.note',timeout=40000); await p.wait_for_timeout(900)
 async def slide(p,v,step='input'):
     await p.evaluate('''v=>{const s=document.getElementById('space');s.value=v;s.dispatchEvent(new Event('input',{bubbles:true}));s.dispatchEvent(new Event('change',{bubbles:true}))}''',str(v))
+async def pick(p,what):
+    await p.tap('#pick'); row=p.locator(f'.piece[data-piece="{what}"]')
+    if ':' in what: await p.get_by_role('tab',name='Violin' if what<'s:bwv1007' else 'Cello').tap()
+    elif await p.locator('#sought').count()==0: await p.get_by_role('tab',name='Chorales').tap()
+    await row.tap(); await p.wait_for_timeout(300)
 async def page(ctx,errs):
     p=await ctx.new_page(); p.on('pageerror',lambda e:errs.append(str(e))); p.on('console',lambda m:errs.append(m.text) if m.type=='error' else None); return p
 async def newctx(b,h=844,**k):
@@ -73,7 +78,7 @@ async def game(b):
     # all answers in, from the data
     ans=await p.evaluate('''async()=>{const r=await fetch('chorales/005.json.gz');const s=new Response((await r.blob()).stream().pipeThrough(new DecompressionStream('gzip')));const d=await s.json();return d.events.length}''')
     await p.evaluate('n=>localStorage.setItem("prog:5",JSON.stringify({r:Object.fromEntries([...Array(n).keys()].map(i=>[i,i%4>0])),a:{}}))',ans)
-    await p.select_option('#pick','5'); await p.wait_for_timeout(1500); await slide(p,50); await p.wait_for_timeout(300)
+    await pick(p,'5'); await p.wait_for_timeout(1500); await slide(p,50); await p.wait_for_timeout(300)
     for v in (50,25,0):
         await slide(p,v); await p.wait_for_timeout(600); await p.evaluate("document.querySelector('#scroller').scrollLeft=600"); await p.wait_for_timeout(100)
         g=await p.evaluate(GEO); ok(f'chorale 5 answered, spacing {v}',g['over']==0 and g['cross']<=1,json.dumps(g)); await p.screenshot(path=f'{O}/full{v}.png')
@@ -97,21 +102,49 @@ async def touch(b):
     await t('touchStart',[tuple(r)]); await p.wait_for_timeout(500); h=await p.locator('.blank.droning').count(); await t('touchEnd',[]); await p.wait_for_timeout(200)
     ok('holding a blank sounds it',h==1 and await p.locator('.blank.droning').count()==0)
     await p.tap('#dronebtn'); await p.wait_for_timeout(100); ok('hold button lets go',await p.locator('.droning').count()==0)
-    await p.select_option('#pick','s:bwv1007-1'); await p.wait_for_selector('#staff svg g.note'); await p.wait_for_timeout(1500)
+    await pick(p,'s:bwv1007-1'); await p.wait_for_selector('#staff svg g.note'); await p.wait_for_timeout(1500)
     n=await p.locator('#staff svg g.note').count(); ok('solo opens',n>500 and await p.locator('#palette').count()==0,n)
     await p.locator('#staff svg g.note').nth(20).locator('.notehead').tap(force=True); await p.wait_for_timeout(700); ok('tap plays from a note',await p.locator('g.playing').count()>0); await p.screenshot(path=f'{O}/solo.png')
     await slide(p,90); await p.wait_for_timeout(700); ok('still plays after respacing',await p.locator('g.playing').count()>0); await p.tap('#playbtn')
-    await p.select_option('#pick','1'); await p.wait_for_timeout(1200); g=await p.evaluate(GEO); ok('back to a chorale',g['n']==60 and g['cur']==g['sel'],json.dumps(g))
+    await pick(p,'1'); await p.wait_for_timeout(1200); g=await p.evaluate(GEO); ok('back to a chorale',g['n']==60 and g['cur']==g['sel'],json.dumps(g))
+    ok('no errors',not e,e); await c.close()
+async def drawer(b):
+    e=[];c=await newctx(b);p=await page(c,e)
+    cdp=await c.new_cdp_session(p); await cdp.send('Emulation.setSafeAreaInsetsOverride',{'insets':{'top':0,'bottom':34,'left':0,'right':0}})
+    await p.goto(U)
+    await p.evaluate('''async()=>{const l=await(await fetch('chorales/index.json')).json(),put=(n,done,miss)=>{const e=l.find(x=>x.riem==n).events,k=Math.round(e*done);
+        localStorage.setItem('prog:'+n,JSON.stringify({r:Object.fromEntries([...Array(k).keys()].map(i=>[i,i%miss!=1])),a:{}}))};
+        put(1,1,9);put(2,1,99);put(3,.4,5);put(5,.8,4);put(6,1,6);put(8,.1,99);localStorage.setItem('riem','4');localStorage.setItem('lastsel','4')}''')
+    await p.reload(); await ready(p)
+    low=await p.evaluate("innerHeight-Math.max(...[...document.querySelectorAll('#palette button')].map(b=>b.getBoundingClientRect().bottom))")
+    ok('palette clears the home bar and round corners',34<=low<=60,low); await p.screenshot(path=f'{O}/home.png')
+    ok('drawer starts empty and shut',await p.locator('.piece').count()==0 and await p.evaluate("document.querySelector('#contents').inert"))
+    await p.tap('#pick'); await p.wait_for_timeout(500); await p.screenshot(path=f'{O}/drawer.png')
+    ok('drawer lists all',await p.locator('.piece').count()==355,await p.inner_text('#sought p'))
+    ok('open piece is marked and in view',await p.evaluate("(()=>{const r=document.querySelector('.piece.here').getBoundingClientRect();return r.top>60&&r.bottom<innerHeight})()") and (await p.inner_text('.piece.here .no'))=='4')
+    ok('scores',[await p.locator(f'.piece[data-piece="{n}"] .score').inner_text() for n in (1,2,3)]==['✓ 53/60','✓ 56/57','18/46'],[await p.locator(f'.piece[data-piece="{n}"] .score').inner_text() for n in (1,2,3)])
+    await p.fill('#sought input','uber'); await p.wait_for_timeout(250); ok('search ignores accents',await p.locator('.piece').count()>0,await p.locator('.piece').all_inner_texts()); await p.screenshot(path=f'{O}/search.png')
+    await p.fill('#sought input','zzz'); await p.wait_for_timeout(200); ok('says when nothing fits',await p.locator('.none').count()==1)
+    await p.get_by_role('tab',name='Violin').tap(); await p.wait_for_timeout(300); await p.screenshot(path=f'{O}/violin.png')
+    ids=await p.evaluate("[...document.querySelectorAll('.piece')].map(x=>x.dataset.piece)"); ok('all the violin movements',len(ids)==32,len(ids))
+    await p.touchscreen.tap(380,400); await p.wait_for_timeout(500); ok('a tap beside it shuts it',not await p.evaluate("document.querySelector('#contents').classList.contains('open')"))
+    await p.tap('#pick'); await p.wait_for_timeout(300); await p.keyboard.press('Escape'); await p.wait_for_timeout(300); ok('Escape shuts it',await p.evaluate("document.querySelector('#contents').inert"))
+    for i in ids:
+        await pick(p,i)
+        await p.wait_for_function("i=>{const t=document.querySelector('#pick').innerText;return t.startsWith('BWV '+i.slice(5,9))&&document.querySelectorAll('#staff g.note').length>0}",arg=i,timeout=20000)
+        if i in('s:bwv1004-5','s:bwv1006-1','s:bwv1001-1','s:bwv1003-3'): await p.wait_for_timeout(400); await p.screenshot(path=f'{O}/{i[2:]}.png')
+    ok('every violin movement opens',await p.locator('#loadmsg').count()==0)
+    await pick(p,'s:bwv1001-1'); await p.wait_for_timeout(1200); await p.tap('#playbtn'); await p.wait_for_timeout(900); ok('plays',await p.locator('g.playing').count()>0); await p.tap('#playbtn')
     ok('no errors',not e,e); await c.close()
 async def offline(b):
     e=[];c=await newctx(b,sw='allow');p=await page(c,e); await p.goto(U); await ready(p)
-    await p.evaluate('navigator.serviceWorker.ready'); await p.wait_for_timeout(1500); await p.reload(); await ready(p); await p.select_option('#pick','7'); await p.wait_for_timeout(1200)
-    await c.set_offline(True); await p.reload(); await ready(p); ok('opens offline at the last chorale',await p.input_value('#pick')=='7' and await p.locator('.blank').count()==89)
-    await p.select_option('#pick','9'); await p.wait_for_timeout(500); ok('says when a new one needs a connection','offline' in await p.text_content('#loadmsg')); await c.close()
+    await p.evaluate('navigator.serviceWorker.ready'); await p.wait_for_timeout(1500); await p.reload(); await ready(p); await pick(p,'7'); await p.wait_for_timeout(1200)
+    await c.set_offline(True); await p.reload(); await ready(p); ok('opens offline at the last chorale',(await p.inner_text('#pick')).startswith('7 ·') and await p.locator('.blank').count()==89)
+    await pick(p,'9'); await p.wait_for_timeout(500); ok('says when a new one needs a connection','offline' in await p.text_content('#loadmsg')); await c.close()
 async def main():
     async with async_playwright() as pw:
         b=await pw.chromium.launch(executable_path=os.environ.get('CHROMIUM'),args=['--autoplay-policy=no-user-gesture-required','--mute-audio'])
-        r=await asyncio.gather(spacing(b),game(b),touch(b),offline(b),return_exceptions=True)
+        r=await asyncio.gather(spacing(b),game(b),touch(b),drawer(b),offline(b),return_exceptions=True)
         for x in r:
             if x: ok('ran to the end',False,str(x)[:600])
         await b.close()

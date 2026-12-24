@@ -1,5 +1,21 @@
 # Solo works — kern inventory (Phase 0)
 
+**Update 2026-12-23: the violin works are complete (32/32).** The owner asked
+for them, which lifts the "no other sources" rule of HANDOFF Phase 0 for this
+set. KernScores is still down (503). The 20 movements it was missing come from
+the Bach Violin Dataset (github.com/salu133445/bach-violin-dataset), whose
+scores are marked public domain: whole works as MusicXML, kept unmodified in
+`data/solo/musicxml/` and turned into kern by `pipeline/violin_kern.py`.
+
+Every violin movement was compared note by note with the other encodings to
+hand (KernScores, DCMLab/bach_solo, the MIDI files at jsbach.net). Differences
+were settled by the Neue Bach-Ausgabe. Ten corrections to the new scores are
+listed in `violin_kern.py`; those to KernScores files are below. The sections
+after this one describe the state of 2026-11-02.
+
+Still missing: cello suites 2, 3 and 6, and five movements of suite 5.
+DCMLab/bach_solo has them all, under CC BY-NC-SA 4.0, as MuseScore files.
+
 **Status: PARTIAL SET.** 28 of ~75 movement files obtained. KernScores
 (kern.humdrum.org) returned 503 site-wide for the whole domain during P0 —
 the domain now fronts the Polish Music Heritage project (`website-polish-scores`
@@ -34,6 +50,14 @@ edit is listed here.
 |---|---|---|---|
 | `cello/bwv1011-03.krn` | added `*>norep[A,B]` (both spines) after `*>[A,A,B,B]` | the 25 other repeated movements carry it; without it Verovio expands the repeats, so only these two would play them | 2026-11-02 |
 | `cello/bwv1011-04.krn` | same | same | 2026-11-02 |
+
+| `violin/partita1-2.krn` | bar 10, last eighth of beat 2: A4 → A♯4 | wrong note | 2026-12-23 |
+| `violin/partita1-3.krn` | bar 23: C6 → C♯6 | wrong note | 2026-12-23 |
+| `violin/partita1-4.krn` | bar 72: F♯4 → G4 | wrong note | 2026-12-23 |
+| `violin/partita1-6.krn` | bar 15: E5 → A4 | wrong note | 2026-12-23 |
+| `violin/partita2-1.krn` | bar 6: G4 → F4 | wrong note | 2026-12-23 |
+| `violin/sonata2-4.krn` | bar 14: C4 → D4; bar 40: C5 → B4 | wrong notes | 2026-12-23 |
+| `violin/sonata1-4.krn`, `partita3-6.krn`, `partita3-7.krn` | key signature `*k[]` → the real one | the score showed no key signature, and an accidental on every note | 2026-12-23 |
 
 ## Present files (28)
 

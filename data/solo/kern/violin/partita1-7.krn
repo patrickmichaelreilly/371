@@ -1,0 +1,520 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Partita for solo violin, No. 1 in B minor
+!!!OTL: Movement 7: Tempo di Borea
+!!!SCT: BWV 1002
+**kern
+*I"Violin
+*clefG2
+*k[f#c#]
+*M2/2
+*met(c|)
+*>[A,A,B,B]
+*>norep[A,B]
+=1
+*>A
+!LO:TX:a:B:t=Tempo di Borea
+4ff#
+=
+*^
+*	*^
+*	*	*^
+4bb	4B	4dd/	4f#/
+4ff#	4ryy	4ryy	4ryy
+4bb	4B	4dd/	4f#/
+4ff#	4ryy	4ryy	4ryy
+*	*	*v	*v
+=	=	=
+4gg	4a#X	4cc#/
+8ggL	4ryy	4ryy
+8ff#J	.	.
+4ee	4ryy	4ryy
+4gg	4e	4a#/
+=	=	=
+4ff#	4d	4b/
+4ee	4e	4cc#/
+4ddT	2f#	2ryy
+4cc#	.	.
+=	=	=
+8eeL	4B	4f#/
+8dd	.	.
+8cc#	4ryy	4ryy
+8ddJ	.	.
+4b	2ryy	2ryy
+8ddL	.	.
+8cc#J	.	.
+*	*v	*v
+=	=
+4dd	4ryy
+4f#	4B
+4g	4B
+4dd	4ryy
+=	=
+*	*^
+4cc#	4A	4g/
+8cc#L	4ryy	4ryy
+8bJ	.	.
+4cc#	2ryy	2ryy
+8aaL	.	.
+8eeJ	.	.
+*	*v	*v
+=	=
+4cc#	4ryy
+4e	4A
+4f#	4A
+4cc#	4ryy
+=	=
+*	*^
+4b	4G	4f#/
+8bL	4ryy	4ryy
+8aJ	.	.
+4b	2ryy	2ryy
+8bbL	.	.
+8ggJ	.	.
+*v	*v	*v
+=
+4ee
+8ggL
+8eeJ
+4cc#
+8eeL
+8cc#J
+=
+*^
+4a	4g
+8bL	4ryy
+8cc#J	.
+8ddL	2ryy
+8ee	.
+8ff#	.
+8ggJ	.
+=	=
+4aa	4ryy
+4dd	4f#
+4ee	4g
+4cc#	4a
+=	=
+*	*^
+8ddL	4B	4a/
+8cc#J	.	.
+4dd	4ryy	4ryy
+4bb	4ryy	4ryy
+4dd	4g#X	4ryy
+=	=	=
+8cc#L	4A	4gn/
+8bJ	.	.
+4cc#	4ryy	4ryy
+4aa	4ryy	4ryy
+4ccn	4A	4f#/
+=	=	=
+4b	4G	4g/
+4dd	4f#	4ryy
+8cc#XL	4e	2ryy
+8ddJ	.	.
+4ee	4d	.
+*	*v	*v
+=	=
+4g	4c#
+8gL	4ryy
+8f#J	.
+4g	2ryy
+8eeL	.
+8f#J	.
+=	=
+4g	4c#
+8eeL	4ryy
+8f#J	.
+4g	4B
+8eeL	4ryy
+8f#J	.
+=	=
+4g	4A
+4cc#	4ryy
+[2aa	2ryy
+*v	*v
+=
+8aaL]
+(8ddd
+8ccc#
+8bbJ
+8aaL
+8gg
+8bb
+8aaJ
+=
+*^
+*	*^
+8ggL	2ryy	2ryy
+8ff#	.	.
+8ee	.	.
+8ddJ)	.	.
+4a	4a	4ryy
+4cc#	4A	4g/
+=	=	=
+2.dd	2.d	2.f#/
+=:|!|:	=:|!|:	=:|!|:
+*>B	*>B	*>B
+4ff#	4d	4dd/
+=	=	=
+4ee	4a	4cc#/
+4ff#	4r	4dd/
+4gg	4a	4ee/
+4ff#	4r	4dd/
+=	=	=
+*	*	*^
+4ee	4a	4cc#/	4ryy
+8eeL	4ryy	4ryy	4ryy
+8ddJ	.	.	.
+4ee	4ryy	4ryy	4ryy
+4aa	4A	4dd/	4f#/
+*	*	*v	*v
+=	=	=
+4cc#	4A	4e/
+4dd	4r	4f#/
+4ee	4A	4g/
+4dd	4r	4f#/
+=	=	=
+4cc#	4A	4e/
+8cc#L	8eL	4ryy
+8bJ	8dJ	.
+4cc#	4e	2ryy
+4dd#X	4f#	.
+=	=	=
+*	*	*^
+4ee	4G	4b/	4g/
+4gg	4r	4b/	4ryy
+4r	4B	4r	2ryy
+4ff#	4r	4a/	.
+*	*	*v	*v
+=	=	=
+8eeL	4cn	8g/L
+8dd#XJ	.	8f#/J
+4ee	4r	4g/
+4ee	4g	2ryy
+8ggL	8eeL	.
+8ff#J	8dd#J	.
+=	=	=
+4gg	4ee	4ryy
+4bb	4g	4ee/
+4ggT	2b	2ryy
+8ff#L	.	.
+8eeJ	.	.
+=	=	=
+2.ee	4e	2ryy
+.	4f#	.
+.	4g	4ryy
+4gg	4e	4b/
+*	*v	*v
+=	=
+4cc#	4a
+4ryy	4gg
+4cc#	4a
+4ryy	4gg
+=	=
+*	*^
+4gg	2d	2a/
+8ff#L	.	.
+8eeJ	.	.
+2ryy	4ff#	2ryy
+.	4bb	.
+*	*v	*v
+=	=
+4cc#	4e#X
+4ryy	4bb
+4cc#	4f#
+4ryy	4aa
+=	=
+8gg#XL	4cc#
+8ff#	.
+8ee#X	4ryy
+8dd#XJ	.
+2ryy	4cc#
+.	8ccc#L
+.	8bbJ
+=	=
+4ccc#	4r
+4een	4b
+4ee	4a#X
+4ccc#	4r
+=	=
+4ee	4b
+4ryy	8ddL
+.	8cc#J
+2ryy	4dd
+.	8bbL
+.	8aa#XJ
+=	=
+*	*^
+4ryy	4bb	4ryy
+4dd	4a	4ryy
+4dd	4g#X	4ryy
+4bb	4f#	4dd/
+*	*v	*v
+=	=
+8cc#L	4e#X
+8dd#X	.
+8ee#X	4ryy
+8ff#J	.
+8gg#XL	2ryy
+8aa	.
+8bb	.
+8gg#J	.
+=	=
+*	*^
+8bbL	4f#	4cc#/
+8aa	.	.
+8gg#X	4ryy	4ryy
+8ff#J	.	.
+2ryy	4cc#	2ryy
+.	4ee#X	.
+*v	*v	*v
+=
+4ff#
+8f#L
+8gnJ
+8f#L
+8en
+8d#X
+8c#J
+=
+*^
+*	*^
+4B	4ryy	2ryy
+4ryy	4aa	.
+4dd#X	4B	4f#/
+4ryy	4aa	4ryy
+=	=	=
+4aa	4e	4b/
+8ggL	4ryy	4ryy
+8ff#J	.	.
+8ggL	2ryy	2ryy
+8e	.	.
+8f#	.	.
+8gJ	.	.
+=	=	=
+4A	4ryy	2ryy
+4ryy	4gg	.
+4cc#	4A	4e/
+4ryy	4gg	4ryy
+=	=	=
+4gg	4d	4a/
+8ff#L	4ryy	4ryy
+8eeJ	.	.
+8ff#L	2ryy	2ryy
+8dd	.	.
+8cc#	.	.
+8bJ	.	.
+*	*v	*v
+=	=
+4a#X	4c#
+4ryy	4ee
+4gn	4B
+4ryy	4ee
+=	=
+(8f#L	4A#X
+8cc#	.
+8ee)	4ryy
+8ddJ	.
+8eeL	2ryy
+8gg	.
+8ff#	.
+8eeJ	.
+*v	*v
+=
+8ddL
+8cc#
+8b
+8aJ
+8gL
+8a#X
+8b
+8cc#J
+=
+8ddL
+8b
+8cc#
+8a#XJ
+8f#L
+8cc#
+8ff#
+8gg#XJ
+=
+8aa#XL
+8bb
+8aa#
+8bbJ
+8ccc#L
+8ddd
+8ccc#
+8dddJ
+=
+8eeeL
+8ff#
+8a#X
+8ff#J
+8eeeL
+8ff#
+8a#
+8bJ
+=
+8cc#L
+8dd
+8ee
+8ff#J
+8gg#XL
+8aa#X
+8bb
+8ccc#J
+=
+8dddL
+8ee#X
+8b
+8ee#J
+8dddL
+8ee#
+8b
+8cc#J
+=
+8ddL
+8een
+8dd
+8cc#J
+8bL
+8a
+8g#X
+8f#J
+=
+8e#XL
+8ddd
+8ccc#
+8bbJ
+8aa#XL
+8ggn
+8ff#
+8eenJ
+=
+(8ddL
+8cc#)
+(8dd
+8bJ)
+4f#
+4a#X
+=
+*^
+*	*^
+4b	4B	4f#/
+8ddL	4ryy	4ryy
+8cc#J	.	.
+4b	2ryy	2ryy
+8BL	.	.
+8AJ	.	.
+*v	*v	*v
+=
+4G
+8ddL
+8cc#J
+8bL
+8a#XJ
+4b
+=
+*^
+*	*^
+4ff#	4d	4b/
+8bL	4ryy	4ryy
+8a#XJ	.	.
+4b	2ryy	2ryy
+(8ccnL	.	.
+8bJ	.	.
+*v	*v	*v
+=
+8anL
+8g
+8f#
+8eJ)
+8d#XL
+8ccn
+8b
+8aJ
+=
+8gL
+8f#
+8e
+8f#J
+8gL
+8a
+8b
+8cc#XJ
+=
+8ddL
+8ff#
+(8bb
+8gg#XJ)
+(8ee#XL
+8cc#)
+8ddd
+8ccc#J
+=
+8bbL
+8aa#X
+8bb
+8ccc#J
+4ff#
+8ccc#L
+8ddJ
+=
+*^
+4ee	4f#
+8ccc#L	4ryy
+8ddJ	.
+4ee	4g#X
+8ccc#L	4ryy
+8ddJ	.
+=	=
+4ee	4a#X
+8ggL	4ryy
+8ff#J	.
+[2gg	2ryy
+*v	*v
+=
+8ggL]
+(8ff#
+8ee
+8ddJ
+8cc#L
+8b
+8a#X
+8cc#J)
+=
+8eL
+8g
+8f#
+8eJ
+8dL
+8c#
+8B
+8A#XJ
+=
+*^
+*	*^
+*	*	*^
+4bb	4B	4dd/	4f#/
+4ff#	4ryy	4ryy	4ryy
+4bb	4B	4dd/	4f#/
+4ff#	4ryy	4ryy	4ryy
+*	*	*v	*v
+=	=	=
+4gg	4a#X	4cc#/
+4ryy	8ggL	4ryy
+.	8ff#J	.
+4ryy	4ee	4ryy
+4gg	4a#	4ee/
+=	=	=
+4ff#	4b	4dd/
+4ee	4e	4ryy
+4dd	4f#	2ryy
+8eeL	4f#	.
+8cc#J	.	.
+=	=	=
+2.b	2.B	2.f#/
+*v	*v	*v
+=:|!
+*-

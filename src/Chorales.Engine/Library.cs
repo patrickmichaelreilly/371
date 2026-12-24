@@ -6,7 +6,7 @@ namespace Chorales.Engine;
 public sealed record ChoraleEntry(int Riem, string? Title, int Events);
 
 /// <summary>One line of the solo list. The set is "violin" or "cello".</summary>
-public sealed record SoloEntry(string Id, int Bwv, string Movement, string Set);
+public sealed record SoloEntry(string Id, int Bwv, int MovementNo, string Movement, string Work, string Set);
 
 /// <summary>A chorale as the pipeline packs it: its score, its notes, and the harmony at each change of chord.</summary>
 public sealed record Chorale(int Riemenschneider, string? Title, IReadOnlyList<Harmony> Events, IReadOnlyList<Part> Parts, string Musicxml);
@@ -26,6 +26,28 @@ public sealed record PartNote(double Offset, double Dur, int? Midi, bool Fermata
 
 /// <summary>A movement from the solo works: a score to read and hear, with nothing to answer.</summary>
 public sealed record Solo(string Id, string? Key, string Mei);
+
+/// <summary>Finds pieces in the list.</summary>
+public static class Search
+{
+    /// <summary>Whether a number or title fits what has been typed: a number from its start, a title anywhere, whatever the accents.</summary>
+    public static bool Fits(string typed, int number, string? title)
+    {
+        var sought = Plain(typed);
+        return sought == "" || number.ToString().StartsWith(sought, StringComparison.Ordinal) || Plain(title).Contains(sought, StringComparison.Ordinal);
+    }
+
+    /// <summary>Letters and digits only, without umlauts, in single-spaced words.</summary>
+    private static string Plain(string? text)
+    {
+        var plain = new System.Text.StringBuilder();
+        // Spelled out, because the browser build has no Unicode tables to take accents off with.
+        foreach (var c in (text ?? "").ToLowerInvariant())
+            if (char.IsLetterOrDigit(c)) plain.Append(c switch { 'ä' => "a", 'ö' => "o", 'ü' => "u", 'é' => "e", 'ß' => "ss", _ => c.ToString() });
+            else if (char.IsWhiteSpace(c) && plain.Length > 0 && plain[^1] != ' ') plain.Append(' ');
+        return plain.ToString().Trim();
+    }
+}
 
 /// <summary>Reads the packed files.</summary>
 public static class Library

@@ -67,7 +67,17 @@ function measure() {
   });
 }
 
-function notes() {
+/** The note each tied note continues, by id. The engraver's timeline does not say. */
+function ties(mei) {
+  const from = {};
+  for (const [tie] of mei.matchAll(/<tie [^>]*>/g)) {
+    const [, start] = tie.match(/startid="#([^"]+)"/) ?? [], [, end] = tie.match(/endid="#([^"]+)"/) ?? [];
+    if (start && end) from[end] = start;
+  }
+  return from;
+}
+
+function notes(tied = {}) {
   const start = new Map(), end = new Map();
   for (const moment of toolkit.renderToTimemap()) {
     for (const id of moment.on ?? []) start.set(id, moment.qstamp);
@@ -76,7 +86,7 @@ function notes() {
   const found = [];
   for (const [id, at] of start) {
     const head = headOf(id);
-    if (head) found.push({ id, start: at, end: end.get(id) ?? at, midi: toolkit.getMIDIValuesForElement(id)?.pitch ?? 0, x: head.left });
+    if (head) found.push({ id, start: at, end: end.get(id) ?? at, midi: toolkit.getMIDIValuesForElement(id)?.pitch ?? 0, x: head.left, tied: tied[id] });
   }
   return JSON.stringify(found);
 }
@@ -93,6 +103,9 @@ export function setHeight(pixels) {
   settle();
   return ratios.map(r => r * height);
 }
+
+/** Brings the open piece's line to the middle of the list. */
+export const showInList = () => document.querySelector('#contents .here')?.scrollIntoView({ block: 'center' });
 
 export const blankWidths = () => [...document.querySelectorAll('.blank .what')].map(e => e.offsetWidth);
 
@@ -220,7 +233,7 @@ export function openSolo(mei, linear, nonLinear, zoom) {
   if (!toolkit.loadData(mei)) throw new Error('the score could not be read');
   drawPages();
   $('scroller').scrollTo(0, 0);
-  return notes();
+  return notes(ties(mei));
 }
 
 /** Draws the open movement again with other spacing or size, with the same note at the top. */

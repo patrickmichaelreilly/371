@@ -1,0 +1,485 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Sonata for solo violin, No. 1 in G minor
+!!!OTL: Movement 1: Adagio
+!!!SCT: BWV 1001
+**kern
+*I"Violin
+*clefG2
+*k[b-]
+*M4/4
+*met(c)
+=1
+*^
+*	*^
+*	*	*^
+!LO:TX:a:B:t=Adagio	!	!	!
+[4gg	4b-	4d/	4G\
+32ggLLL]	4ryy	4ryy	4ryy
+(32ff	.	.	.
+32ee-X	.	.	.
+32dd	.	.	.
+32cc	.	.	.
+32b-	.	.	.
+32a	.	.	.
+64b-L	.	.	.
+64gJJJJ)	.	.	.
+4cc	8gL	2ryy	4A\
+.	[8f#XJ	.	.
+4ryy	32f#LLL]	.	4ryy
+.	(32en	.	.
+.	32d	.	.
+.	32e	.	.
+.	32f#	.	.
+.	32g	.	.
+.	32a	.	.
+.	64ccL	.	.
+.	64b-JJJJ)	.	.
+=	=	=	=
+4ff#X`	8d	[8cc/L	2ryy
+.	8ryy	(32cc/LL]	.
+.	.	64dd/L	.
+.	.	64cc/J	.
+.	.	32b-/	.
+.	.	32cc/JJJ	.
+4ryy	4ryy	16.ccT\LL	.
+.	.	64b-\LL	.
+.	.	64cc\JJ	.
+.	.	16dd\	.
+.	.	16a\JJ)	.
+8gg	8d	8b-/	8G\
+32r	8ryy	8ryy	8ryy
+(32gLLL	.	.	.
+64aL	.	.	.
+64b-	.	.	.
+64cc	.	.	.
+64ddJJJJ)	.	.	.
+8ee-XL	8r	4ryy	4ryy
+8b-J	8g	.	.
+*	*	*v	*v
+=	=	=
+(16b-LL	8f	4ryy
+16a)	.	.
+(16ee-X	8ryy	.
+16ddJJ)	.	.
+8r	8r	8dd\L
+(16bb-LL	8d	8dd\J
+16ff#XJJ)	.	.
+8gg	8e-X	[16dd\LL
+.	.	32dd\L]
+.	.	(32ee-X\
+8ryy	8ryy	32dd\
+.	.	32cc\
+.	.	32b-\
+.	.	64cc\L
+.	.	64a\JJJJ)
+(32b-LLL	4ryy	4ryy
+32f#X	.	.
+32g	.	.
+32d	.	.
+32e-	.	.
+64ddL	.	.
+64cc	.	.
+64b-	.	.
+64cc	.	.
+64ccT	.	.
+128b-L	.	.
+128ccJJJJJ)	.	.
+=	=	=
+(8ggL	4d	4dd\
+8ff#XtJ)	.	.
+8aaL	8r	4ryy
+8ccJ	8d	.
+(16b-LL	16G	16d/
+16dd	16ryy	16ryy
+16ff#	8ryy	8ryy
+16aaJJ)	.	.
+8ggL	8r	8ryy
+8b-J	8G	8fn/
+=	=	=
+16aLL	8c#X	8e/
+(32bb-L	.	.
+64aaL	.	.
+64ggJJ	.	.
+16.ffT	8r	8ryy
+32eeJJk)	.	.
+8ffL	8r	4ryy
+8aJ	8d	.
+(16ffLL	16g	16b-/
+16ddJ)	16ryy	16ryy
+8ee-XJ	8r	8ryy
+(16bb-LL	8r	4ryy
+16gg)	.	.
+(16gg	(16b-LL	.
+16ee-JJ)	16gJJ)	.
+*	*v	*v
+=	=
+(16ee-XLL	8g
+16cc#XJ)	.
+8aaJ	8r
+4ryy	16.fLL
+.	(32aaL
+.	32gg
+.	32ff
+.	32een
+.	32ddJJJ)
+2ryy	(16eLL
+.	16dd
+.	16gg)
+.	16eeJJ
+.	(16ddLL
+.	16cc#)
+.	(16a
+.	16ggJJ)
+=	=
+16dLL	4ryy
+(16gg	.
+16ff	.
+32ggL	.
+32eeJJJ)	.
+8ffL	8r
+8aJ	8c
+(16aLL	8B-
+16d)	.
+16g	8ryy
+16ffJJ	.
+[8eeL	4ryy
+(64eeLLL]	.
+64ff	.
+64gg	.
+64aa	.
+64bb-	.
+64ee	.
+64ff	.
+64ggJJJJ)	.
+=	=
+*	*^
+(8ddL	8A	4g/
+8cc#XJ)	8ryy	.
+(32gKLL	4ryy	4ryy
+16f	.	.
+64gLL	.	.
+64eJJ	.	.
+16f)	.	.
+16ddJJ	.	.
+(32.ddLLL	8A	8e/
+64cc#K	.	.
+32bn	.	.
+32cc#	.	.
+32dd	8ryy	8ryy
+32ee	.	.
+32ff	.	.
+64ggL	.	.
+64eeJJJJ)	.	.
+8.cc#tL	4ryy	4ryy
+16ddJk	.	.
+=	=	=
+[4dd	4d	2ryy
+32ddLLL]	4ryy	.
+(32dd	.	.
+32ccn	.	.
+32b-	.	.
+64aL	.	.
+64b-	.	.
+64a	.	.
+64b-J	.	.
+32b-T	.	.
+64aL	.	.
+64b-JJJJ)	.	.
+16ccLL	16A	16f#X/
+(32ee-XL	16ryy	16ryy
+32ddJJ)	.	.
+[8ee-J	8ryy	8ryy
+8ff#X	32ee-LLL]	4ryy
+.	(32ee-	.
+.	32dd	.
+.	32ccJ	.
+8ryy	16b-	.
+.	32ccL	.
+.	32aJJJ)	.
+=	=	=
+*	*	*^
+8gg	8G	32a/KKL	8d/
+.	.	8b-/	.
+8ryy	8ryy	.	8ryy
+.	.	32g/LL	.
+.	.	32b-/	.
+.	.	32dd/JJJ	.
+(32ggLLL	4ryy	4ryy	4ryy
+32ffn	.	.	.
+32ee-X	.	.	.
+32dd	.	.	.
+32cc	.	.	.
+32b-	.	.	.
+64aL	.	.	.
+64g	.	.	.
+64f#X	.	.	.
+64gJJJJ)	.	.	.
+4a	4d	(8g/L	2ryy
+.	.	8f#/J)	.
+8bn	8G	16.fn/LL	.
+.	.	(64g/LL	.
+.	.	64a-X/J	.
+8ryy	8ryy	32g/	.
+.	.	32f/	.
+.	.	32e-X/	.
+.	.	64f/L	.
+.	.	64d/JJJJ)	.
+*	*	*v	*v
+=	=	=
+(16bnLL	8dL	16c\
+16dd)	.	16ryy
+(16dd	8e-XJ	8ryy
+16ccJJ)	.	.
+(16ee-XLL	8fL	4ryy
+16dd)	.	.
+(16dd	8gJ	.
+16ee-JJ)	.	.
+(16qqee-/	.	.
+16.ddLL)	8f	8A-X\
+(32b-XL	.	.
+32cc	8ryy	8ryy
+32dd	.	.
+32ee-	.	.
+64ffL	.	.
+64ggJJJJ)	.	.
+(16aa-XLL	4ryy	4ryy
+16b-	.	.
+16d)	.	.
+16aa-JJ	.	.
+=	=	=
+16e-XLL	2ryy	2ryy
+(16aa-XJ	.	.
+8ggJ)	.	.
+8dd-XL	.	.
+(32e-LL	.	.
+32g	.	.
+32b-	.	.
+32dd-JJJ)	.	.
+16A-XLL	8ryy	8ryy
+16ccJJ	.	.
+16aa-LL	8f	8cc/
+(32ggL	.	.
+32ffJJJ)	.	.
+(8ee-XL	8B-	8f/
+16.ddntL)	8ryy	8ryy
+32ee-JJk	.	.
+=	=	=
+4ee-X;	4An	4g-X/
+(32BnLLL	4ryy	4ryy
+32d	.	.
+32f	.	.
+32a-X	.	.
+32bn	.	.
+32dd	.	.
+32ff	.	.
+64aa-XL	.	.
+64ggJJJJ)	.	.
+[16gg	16e-X	16cc/
+32ggLLL]	16ryy	16ryy
+(64aa-L	.	.
+64gg	.	.
+64ff#X	8ryy	8ryy
+64gg	.	.
+64dd	.	.
+64ee-	.	.
+64b	.	.
+64ccJ	.	.
+32f#XJJJ)	.	.
+32gnKLL	4ryy	4ryy
+16ee-	.	.
+(16dd	.	.
+64ccTLL	.	.
+64bJJ	.	.
+16ccJJ)	.	.
+*v	*v	*v
+=
+16.ccLL
+(64b-XLL
+64a-XJ
+32g
+32fn
+32e-X
+32dJJJ)
+(32cLLL
+32Bn
+32c
+32G
+32c
+32e-
+32g
+32ccJJJ)
+(16dLL
+32ccL
+32ffJJ)
+[8bntJ
+32bLLL]
+(32an
+32g
+32a
+32b
+32cc
+32dd
+64ffL
+64ee-XJJJJ)
+=
+*^
+*	*^
+*	*	*^
+[4ff	4G	4bn/	4d/
+32ffLLL]	4ryy	4ryy	4ryy
+(32aa-X	.	.	.
+32gg	.	.	.
+32ff	.	.	.
+32gg	.	.	.
+32ff	.	.	.
+32ee-X	.	.	.
+32ddJJJ)	.	.	.
+8ee-	8c	8g/	2ryy
+32r	8ryy	8ryy	.
+(32ccLLL	.	.	.
+64ddL	.	.	.
+64ee-	.	.	.
+64ff	.	.	.
+64ggJJJJ)	.	.	.
+8aa-L	8ryy	8r	.
+8ee-J	8c	8a-X/	.
+=	=	=	=
+(16ee-XLL	8B-	8f/	4ryy
+16dd)	.	.	.
+(16aa-X	8ryy	8ryy	.
+16ggJJ)	.	.	.
+8ggL	8r	8ryy	8ryy
+8ggJ	8G	(16ee-/LL	8g/
+.	.	16bn/JJ)	.
+8gg	8A-X	16.cc/LL	8e-X/
+.	.	(32b-X/L	.
+8ryy	8ryy	32a-X/	8ryy
+.	.	32g/	.
+.	.	32a-/	.
+.	.	32cc/JJJ)	.
+(32ffLLL	4ryy	4ryy	4ryy
+32gg	.	.	.
+32ee-	.	.	.
+32ffJ	.	.	.
+16.ffT	.	.	.
+64ee-LL	.	.	.
+64ffJJJJ)	.	.	.
+=	=	=	=
+4gg	8G	(8cc/L	8d/
+.	8ryy	8bn/J)	8ryy
+8ffL	8r	8dd/L	8ryy
+8ffJ	8Bn	8dd/J	8g/
+(32gLLL	8c	8ryy	8ryy
+32b	.	.	.
+32dd	.	.	.
+32ffJ)	.	.	.
+(16aa-X	8ryy	8ryy	8ryy
+16ggJJ)	.	.	.
+8ee-XL	8r	8ryy	8ryy
+8ggJ	8c	8ee-/	8g/
+*	*	*v	*v
+=	=	=
+4aan	8f#X	[16ee-X/LL
+.	.	32ee-/L]
+.	.	(32dd/
+.	8ryy	32cc/
+.	.	32dd/
+.	.	64cc/L
+.	.	64b-X/
+.	.	64cc/
+.	.	64a/JJJJ)
+[16b-LL	4ryy	4ryy
+64b-LL]	.	.
+(64a	.	.
+64g	.	.
+64f#J	.	.
+32g	.	.
+32d	.	.
+32B-	.	.
+32GJJJ)	.	.
+(32cLLL	4ryy	2ryy
+32e-X	.	.
+32b-	.	.
+32gJJ)	.	.
+8a-XJ	.	.
+8r	(16ee-LL	.
+.	16cc)	.
+16aa-XLL	(16cc	.
+16ff#XJJ	16anJJ)	.
+*	*v	*v
+=	=
+(32ff#XLLL	16a
+32gg	.
+32aan	16ryy
+32ff#JJ)	.
+8ddJ	8ryy
+16.B-LL	4ryy
+(32ddL	.
+32cc	.
+32b-	.
+32a	.
+64b-L	.
+64gJJJJ)	.
+(16ALL	2ryy
+16g	.
+16cc)	.
+16aJJ	.
+(16gLL	.
+16f#X	.
+16d)	.
+16ccJJ	.
+*v	*v
+=
+16.GLL
+(32ccK
+16b-
+32ccL
+32aJJJ)
+16.b-LL
+(32GK
+16A
+32cL
+32B-JJJ)
+16cLL
+(16d
+16e-X)
+(16gJJ
+16a-XLL)
+(16bn
+16cc)
+16ee-XJJ
+=
+*^
+*	*^
+*	*	*^
+(8ggL	4d	4an/	4c\
+8ff#XJ)	.	.	.
+(16.bb-LL	8ryy	8ryy	8ryy
+96aaLL	.	.	.
+96gg	.	.	.
+96ff#JJJ)	.	.	.
+8ggJ	8e	8a/	8c#X\
+16.ggLL	2ryy	8a/	8d\
+(32b-L	.	.	.
+32cc	.	8ryy	8ryy
+32dd	.	.	.
+32ee	.	.	.
+32ff#JJJ)	.	.	.
+(64ggLLLL	.	4ryy	4ryy
+64aa	.	.	.
+64bb-	.	.	.
+64aa	.	.	.
+64bb-	.	.	.
+64gg	.	.	.
+64aa-X	.	.	.
+128ff#L	.	.	.
+128ggJJJJJ)	.	.	.
+(16ggLL	.	.	.
+32.ff#tL	.	.	.
+64ggJJJk)	.	.	.
+*	*v	*v	*v
+=	=
+1b-; 1gg	1G; 1d
+*v	*v
+==
+*-

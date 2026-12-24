@@ -1,0 +1,544 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Partita for solo violin, No. 1 in B minor
+!!!OTL: Movement 1: Allemanda
+!!!SCT: BWV 1002
+**kern
+*I"Violin
+*clefG2
+*k[f#c#]
+*M4/4
+*met(c)
+*>[A,B,B1,B,B2,C,C1,C,C2]
+*>norep[A,B,B1,B2,C,C1,C2]
+=1
+*>A
+!LO:TX:a:B:t=Allemanda
+16ff#
+=!|:
+*>B
+*^
+*	*^
+*	*	*^
+8.ff#L	8.B	8.dd/	8.f#/
+16bbJk	16ryy	16ryy	16ryy
+8.ggTL	8.ee	4ryy	4ryy
+32ff#LL	16ryy	.	.
+32ggJJJ	.	.	.
+8.eeL	8.A#X	8.ff#/	8.f#/
+32ddLL	16ryy	16ryy	16ryy
+32cc#JJJ	.	.	.
+16.ddLL	4ryy	4ryy	4ryy
+32BK	.	.	.
+16.An	.	.	.
+32ff#JJk	.	.	.
+=	=	=	=
+8.ff#L	8.G	8.b/	8.d/
+32ggLL	16ryy	16ryy	16ryy
+32ff#JJJ	.	.	.
+16.eeLL	4ryy	4ryy	4ryy
+32ddK	.	.	.
+16.cc#t	.	.	.
+32bJJk	.	.	.
+16.a#XLL	2ryy	2ryy	2ryy
+32gK	.	.	.
+16.f#	.	.	.
+32eJJk	.	.	.
+16.dLL	.	.	.
+32bK	.	.	.
+16.c#	.	.	.
+32cc#JJk	.	.	.
+*	*v	*v	*v
+=	=
+16.ddLL	2ryy
+64BLL	.
+64c#JJ	.
+16.d	.
+32eJJk	.
+16f#LL	.
+(32dL	.
+32eJ	.
+16f#	.
+32anL	.
+32gJJJ)	.
+8.aL	8.f#
+16aJk	16ryy
+16ddLL	8ryy
+32ff#L	.
+32eeJ	.
+16.ff#	16.ryy
+32aJJk	32d
+=	=
+*^	*^
+16b	16gLL	4ryy	2ryy
+16r	32bL	.	.
+.	32aJ	.	.
+16.r	16.g	.	.
+32dd	32f#JJk	.	.
+16.gg	16.eLL	16.b/	.
+32r	32eK	32ryy	.
+16.r	16.f#	8ryy	.
+32b	32gJJk	.	.
+16.ggLL	16c#	16a/	16e/
+.	16ryy	16ryy	16ryy
+64ff#LL	.	.	.
+64eeJJ	.	.	.
+16.aa	8ryy	8ryy	8ryy
+32ggJJk	.	.	.
+16.ff#LL	4ryy	4ryy	4ryy
+32dK	.	.	.
+16.g	.	.	.
+32eeJJk	.	.	.
+*	*	*v	*v
+=	=	=
+(32ddKLL	2ryy	2ryy
+16.cc#)	.	.
+(32bK	.	.
+16.aJJ)	.	.
+16.aaLL	.	.
+32gK	.	.
+16.f#	.	.
+64gLL	.	.
+64eJJJJ	.	.
+8.aaL	16.d#X	16.b/
+.	32ryy	32ryy
+.	8ryy	8ryy
+48aaLL	.	.
+48gg	.	.
+48ff#JJJ	.	.
+16.bbLL	4ryy	4ryy
+32aaK	.	.
+16.ggT	.	.
+32ff#JJk	.	.
+*v	*v	*v
+=
+16.ggLL
+32eeK
+16.b
+32gJJk
+16.eLL
+32ddK
+16.cc#
+32bJJk
+16.a#XLL
+32ggK
+16.ff#
+32eJJk
+16.dnLL
+(32f#L
+32b
+32ddJ
+16ff#JJ)
+=
+*^
+*	*^
+*	*	*^
+16.g#XLL	2ryy	2ryy	2ryy
+32bK	.	.	.
+16.ee	.	.	.
+32dJJk	.	.	.
+(24c#LL	.	.	.
+24d	.	.	.
+24eJJ)	.	.	.
+(24f#LL	.	.	.
+24gn	.	.	.
+24BJJ)	.	.	.
+16.eeLL	16.A#X	16.cc#/	16.f#/
+64ff#LL	32ryy	32ryy	32ryy
+64ggJJ	.	.	.
+16.ff#	8ryy	8ryy	8ryy
+32eeJJk	.	.	.
+(8eeL	8B	8f#/	8ryy
+32ddTLL)	8ryy	8ryy	8ryy
+32cc#J	.	.	.
+16ddJJ	.	.	.
+*	*v	*v	*v
+=	=
+8.cc#L	8.f#
+32f#LL	16ryy
+32g#XJJJ	.
+(24a#XLL	4ryy
+24b	.
+24cc#JJ)	.
+(24ddLL	.
+24ee	.
+24ff#JJ)	.
+(24ggnLL	2ryy
+24ff#	.
+24eeJJ)	.
+(24aa#XLL	.
+24bb	.
+24ccc#JJ)	.
+16.ff#LL	.
+32bK	.
+16.a#	.
+32eeJJk	.
+=	=
+*	*^
+(24BLL	2ryy	2ryy
+24e	.	.
+24gJJ)	.	.
+(24a#XLL	.	.
+24cc#	.	.
+24eeJJ)	.	.
+(24ddLL	.	.
+24cc#	.	.
+24bJJ)	.	.
+16.gg#XLL	.	.
+32gg#JJk	.	.
+(8.gg#L	8.e#X	8.cc#/
+32aanLL	16ryy	16ryy
+32bbJJJ)	.	.
+16.bbLL	8ryy	8ryy
+32gg#K	.	.
+16.aa	16.f#	16.cc#/
+32ff#JJk	32ryy	32ryy
+=	=	=
+*	*	*^
+16.gg#XLL	16.cc#	16.e#X/	16.c#\
+64ee#XLL	32ryy	32ryy	32ryy
+64cc#JJJJ	.	.	.
+16.ccc#LL	8ryy	8ryy	8ryy
+32ccc#JJk	.	.	.
+16.ccc#LL	4ryy	4ryy	4ryy
+32eenK	.	.	.
+16.a#X	.	.	.
+32eeJJk	.	.	.
+16.BLL	2ryy	2ryy	2ryy
+32eeK	.	.	.
+16.dd	.	.	.
+32ff#JJk	.	.	.
+(24bbLL	.	.	.
+24ccc#	.	.	.
+24aa#XJJ)	.	.	.
+(24bbLL	.	.	.
+24ddd	.	.	.
+24ccc#JJ)	.	.	.
+*	*	*v	*v
+=	=	=
+16.dddLL	2ryy	2ryy
+32ee#XK	.	.
+16.g#X	.	.
+32ee#JJk	.	.
+16.c#LL	.	.
+32dddK	.	.
+16.ccc#	.	.
+32bbJJk	.	.
+16.aaLL	8f#L	8cc#/
+96gg#XLL	.	.
+96ff#	.	.
+96ee#JJ	.	.
+16.ff#	16.aL	8ryy
+32bbJJk	32bJJk	.
+8.gg#L	4cc#	4ryy
+16ff#Jk	.	.
+=	=	=
+*>B1	*>B1	*>B1
+8.ff#L	8.f#	8.cc#/
+32eenLL	16ryy	16ryy
+32ddJJJ	.	.
+(24eeLL	4ryy	4ryy
+24dd	.	.
+24cc#JJ)	.	.
+(24ddLL	.	.
+24b	.	.
+24e#XJJ)	.	.
+(24f#LL	2ryy	2ryy
+24a#X	.	.
+24cc#J)	.	.
+[8ff#J	.	.
+16.ff#LL]	.	.
+32enK	.	.
+16.d	.	.
+32c#JJk	.	.
+=:|!	=:|!	=:|!
+*>B2	*>B2	*>B2
+8.ff#L	8.f#	8.cc#/
+32eenLL	16ryy	16ryy
+32ddJJJ	.	.
+(24eeLL	4ryy	4ryy
+24dd	.	.
+24cc#JJ)	.	.
+(24ddLL	.	.
+24b	.	.
+24e#XJJ)	.	.
+(24f#LL	2ryy	2ryy
+24a#X	.	.
+24cc#J)	.	.
+[8ff#J	.	.
+8.ff#L]	.	.
+16cc#Jk	.	.
+*	*v	*v
+=!|:	=!|:
+*>C	*>C
+16.cc#LL	16.f#
+64ddLL	32ryy
+64eeJJ	.
+16.dd	8ryy
+32bJJk	.
+16.a#XLL	4ryy
+32f#K	.
+16.eT	.
+64dLL	.
+64eJJJJ	.
+(24dLL	2ryy
+24f#	.
+24bJJ)	.
+(24dLL	.
+24c#	.
+24BJJ)	.
+16.A#XLL	.
+32cc#K	.
+16.f#	.
+32eJJk	.
+=	=
+16.dLL	2ryy
+(64BLL	.
+64c#JJ	.
+16.d)	.
+32eJJk	.
+(24f#LL	.
+24g	.
+24anJJ)	.
+(24bLL	.
+24ccn	.
+24aJJ)	.
+8.d#XL	8.A
+16f#Jk	16ryy
+16.bLL	4ryy
+32bK	.
+16.cc#X	.
+32dd#XJJk	.
+=	=
+*^	*^
+16.eeLL	16.G	16.b/	16.e/
+64ggLL	32ryy	32ryy	32ryy
+64ff#JJ	.	.	.
+16.gg	8ryy	8ryy	8ryy
+32bJJk	.	.	.
+(24ccnLL	4ryy	4ryy	4ryy
+24b	.	.	.
+24aJJ)	.	.	.
+(24ggLL	.	.	.
+24ff#	.	.	.
+24eeJJ)	.	.	.
+(24eeLL	2ryy	2ryy	2ryy
+24dd#X	.	.	.
+24cc#XJJ)	.	.	.
+(24dd#LL	.	.	.
+24cc#	.	.	.
+24bJJ)	.	.	.
+16.bbLL	.	.	.
+(64bLL	.	.	.
+64cc#J	.	.	.
+32ddn	.	.	.
+32eeJ	.	.	.
+16ffnJJ)	.	.	.
+*	*	*v	*v
+=	=	=
+2ryy	(16g#XLL	2ryy
+.	16ee	.
+.	16bb	.
+.	32cccnL	.
+.	32dddJJJ)	.
+.	16.dddLL	.
+.	32cccK	.
+.	16.ddd	.
+.	32bbJJk	.
+8.ccc	8.aL	8.ee/
+16ryy	16bJk	16ryy
+4ryy	(24ccnLL	4ryy
+.	24b	.
+.	24aJJ)	.
+.	(24ff#LL	.
+.	24ggn	.
+.	24aaJJ)	.
+*	*v	*v
+=	=
+16.aaLL	16.dd#X
+64ggLL	32ryy
+64ff#JJ	.
+16.bb	8ryy
+32aaJJk	.
+16.ggTLL	4ryy
+(32ff#L	.
+32gg	.
+32aaJ	.
+16ff#JJ)	.
+(24ggLL	2ryy
+24ee	.
+24bJJ)	.
+(24gLL	.
+24e	.
+24BJJ)	.
+(24dnLL	.
+24g	.
+24bJJ)	.
+(24ddnLL	.
+24ee	.
+24ffnJJ)	.
+=	=
+*^	*^
+16.eeLL	16.cn	16.ccn/	16.g/
+96ddLL	32ryy	32ryy	32ryy
+96cc	.	.	.
+96bJJ	.	.	.
+16.cc	8ryy	8ryy	8ryy
+32eeJJk	.	.	.
+(8.a#XtL	4ryy	4ryy	4ryy
+32bLL	.	.	.
+32a#JJJ)	.	.	.
+(24bLL	16G	16e/	2ryy
+24cc#X	.	.	.
+.	16ryy	16ryy	.
+24dd#XJJ)	.	.	.
+(24eeLL	8ryy	8ryy	.
+24gg	.	.	.
+24ff#JJ)	.	.	.
+(8eeL	8B	8f#/	.
+16.dd#tL)	8ryy	8ryy	.
+32eeJJk	.	.	.
+*	*v	*v	*v
+=	=
+8.ee	8.eL
+16ryy	16f#Jk
+4ryy	(24gLL
+.	24an
+.	24bJJ)
+.	(24cc#LL
+.	24dd
+.	24eeJJ)
+2ryy	16.c#LL
+.	32eK
+.	16.a
+.	32gJJk
+.	16.f#LL
+.	32aaK
+.	16.e
+.	32ggJJk
+*v	*v
+=
+(24dLL
+24a
+24ggJJ)
+(24ff#LL
+24ee
+24aa#XJJ)
+(24bbLL
+24ff#
+24eeJJ)
+(24ddLL
+24cc#
+24eeJJ)
+(24a#XLL
+24gn
+24f#JJ)
+(24eLL
+24a#
+24ggJJ)
+16.ff#LL
+32dK
+16.c#
+32eeJJk
+=
+*^
+*	*^
+2ryy	16.BLL	2ryy
+.	96eeLL	.
+.	96dd	.
+.	96cc#JJ	.
+.	16.dd	.
+.	32eeJJk	.
+.	24ff#LL	.
+.	(24ee	.
+.	24ff#JJ	.
+.	24ggLL	.
+.	24aan	.
+.	24bbJJ)	.
+16.ccnLL	8.A	8.f#/
+(64aaLL	.	.
+64ggJJJJ	.	.
+24ff#LL	.	.
+24ee	.	.
+.	16ryy	16ryy
+24ddJJ)	.	.
+(24ccLL	4ryy	4ryy
+24b	.	.
+24ccJJ)	.	.
+16.aaLL	.	.
+32ccJJk	.	.
+=	=	=
+(24d#XLL	2ryy	2ryy
+24f#	.	.
+24bJJ)	.	.
+(24dd#XLL	.	.
+24ff#	.	.
+24aaJJ)	.	.
+(24cccnLL	.	.
+24bb	.	.
+24aaJJ)	.	.
+(24ggLL	.	.
+24aa	.	.
+24ff#JJ)	.	.
+16.ggLL	16.e	16.b/
+32ff#K	32ryy	32ryy
+16.ee	8ryy	8ryy
+32ddnJJk	.	.
+4ryy	(24ccnLL	4ryy
+.	24ee	.
+.	24ddJJ)	.
+.	(24ccLL	.
+.	24a#X	.
+.	24bJJ)	.
+*	*v	*v
+=	=
+(24a#XLL	2ryy
+24cc#X	.
+24ggJJ)	.
+(24ff#LL	.
+24a#	.
+24eJJ)	.
+16.dLL	.
+64bbLL	.
+64aanJJ	.
+16.gg	.
+32ff#JJk	.
+(24ee#XLL	8ryy
+24ff#	.
+24gg#XJJ)	.
+16.ff#LL	16.ryy
+32bJJk	32en
+(8ddL	4f#
+32cc#tLL)	.
+32bJ	.
+16cc#JJ	.
+=	=
+*>C1	*>C1
+*^	*^
+8.bL	8.B	8.f#/	2ryy
+32ddLL	16ryy	16ryy	.
+32cc#JJJ	.	.	.
+(24ddLL	4ryy	4ryy	.
+24b	.	.	.
+24ddJJ)	.	.	.
+(24ff#LL	.	.	.
+24bb	.	.	.
+24aa#XJJ)	.	.	.
+4.bb	4.B	4.dd/	4.f#/
+16r	8ryy	8ryy	8ryy
+16cc#	.	.	.
+=:|!	=:|!	=:|!	=:|!
+*>C2	*>C2	*>C2	*>C2
+8.bL	8.B	8.f#/	2ryy
+32ddLL	16ryy	16ryy	.
+32cc#JJJ	.	.	.
+(24ddLL	4ryy	4ryy	.
+24b	.	.	.
+24ddJJ)	.	.	.
+(24ff#LL	.	.	.
+24bb	.	.	.
+24aa#XJJ)	.	.	.
+4.bb	4.B	4.dd/	4.f#/
+16r	16ryy	16ryy	16ryy
+*v	*v	*v	*v
+==
+*-

@@ -12,13 +12,12 @@ Read `SPEC.md` first — it is the canonical spec and pitfall ledger.
 
 There is also a **listen-and-read library** of Bach's solo works — the
 violin Sonatas & Partitas (BWV 1001–1006) and the cello Suites
-(BWV 1007–1012) — in the same app: pick a movement from the "Violin —
-Sonatas & Partitas" or "Cello Suites" group in the picker to see the
-engraved score and play it back with a moving highlight (no analysis
-game). It is currently a partial set, 28 of ~75 movements, because
-KernScores was unreachable at build time; the missing movements and the
-rebuild procedure are in `docs/solo/INVENTORY.md`. Bundles are built by
-`pipeline/build_solo.py` and gated by `pipeline/check_solo.py`.
+(BWV 1007–1012) — in the same app: tap the title to open the contents, then
+Violin or Cello, to see the engraved score and play it back with a moving
+highlight (no analysis game). The violin works are complete (32
+movements). The cello set is partial, 16 movements, because KernScores was
+unreachable; what is missing is in `docs/solo/INVENTORY.md`. Bundles are
+built by `pipeline/build_solo.py` and gated by `pipeline/check_solo.py`.
 
 ## Layout
 
@@ -71,6 +70,8 @@ Analyses from [When in Rome](https://github.com/MarkGotham/When-in-Rome)
 (Gotham et al.), CC BY-SA 4.0. Chorale scores from the music21 corpus.
 Solo works (violin Sonatas & Partitas, cello Suites): scores from
 [KernScores](https://kern.humdrum.org) (Craig Sapp / CCARH), Humdrum
-`**kern` format.
+`**kern` format; 20 of the violin movements from the public domain scores
+of the [Bach Violin Dataset](https://github.com/salu133445/bach-violin-dataset)
+(Dong et al.), corrected in `pipeline/violin_kern.py`.
 Engraved with [Verovio](https://www.verovio.org) 6.5.0 (LGPL-3.0), in
 `src/Chorales.Web/wwwroot/js/verovio`, unmodified but for file names.

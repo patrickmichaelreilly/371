@@ -1,0 +1,133 @@
+@* The drawer of pieces: the chorales with how far each has got, and the solo works by set. *@
+
+<div id="shade" class="@(Open ? "open" : "")" @onclick="CloseAsync"></div>
+<div id="contents" class="@(Open ? "open" : "")" role="dialog" aria-label="choose a piece" tabindex="-1" @ref="drawer" inert="@(!Open)" @onkeydown="KeyAsync">
+    @if (opened)
+    {
+        <div id="sets" role="tablist">
+            @foreach (var (id, name) in Sets.Where(s => s.Id == Main || Solos.Any(m => m.Set == s.Id)))
+            {
+                <button role="tab" aria-selected="@(set == id ? "true" : "false")" @onclick="() => Show(id)">@name</button>
+            }
+            <button id="shut" aria-label="close" @onclick="CloseAsync">✕</button>
+        </div>
+        @if (set == Main)
+        {
+            <div id="sought">
+                <input type="search" placeholder="Number or title" aria-label="find a chorale" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" @bind="sought" @bind:event="oninput" />
+                <p>@Summary</p>
+            </div>
+        }
+        <div id="pieces" @key="set">
+            @if (set == Main)
+            {
+                var found = false;
+                @foreach (var c in Chorales.Where(c => Search.Fits(sought, c.Riem, c.Title)))
+                {
+                    var tally = Tallies.GetValueOrDefault(c.Riem);
+                    var what = c.Riem.ToString();
+                    found = true;
+                    <button @key="c.Riem" data-piece="@what" class="piece @(what == Chosen ? "here" : "")" style="--named:@Share(tally.Right, c);--given:@Share(tally.Missed, c)" @onclick="() => PickAsync(what)">
+                        <span class="no">@c.Riem</span><span class="name">@c.Title</span>
+                        @if (tally.Answered >= c.Events)
+                        {
+                            <span class="score all" aria-label="complete, @tally.Right of @c.Events right">✓ @tally.Right/@c.Events</span>
+                        }
+                        else if (tally.Answered > 0)
+                        {
+                            <span class="score" aria-label="@tally.Answered of @c.Events answered">@tally.Answered/@c.Events</span>
+                        }
+                    </button>
+                }
+                @if (!found)
+                {
+                    <p class="none">No chorale fits that.</p>
+                }
+            }
+            else
+            {
+                @foreach (var work in Solos.Where(s => s.Set == set).GroupBy(s => (s.Bwv, s.Work)))
+                {
+                    <h2>@work.Key.Work <small>BWV @work.Key.Bwv</small></h2>
+                    @foreach (var s in work)
+                    {
+                        var what = App.SoloMark + s.Id;
+                        <button @key="s.Id" data-piece="@what" class="piece @(what == Chosen ? "here" : "")" @onclick="() => PickAsync(what)">
+                            <span class="no">@s.MovementNo</span><span class="name">@s.Movement</span>
+                        </button>
+                    }
+                }
+            }
+        </div>
+    }
+</div>
+
+@code {
+    private const string Main = "chorales";
+    private static readonly (string Id, string Name)[] Sets = [(Main, "Chorales"), ("violin", "Violin"), ("cello", "Cello")];
+
+    [Parameter] public bool Open { get; set; }
+    [Parameter] public EventCallback<bool> OpenChanged { get; set; }
+    [Parameter, EditorRequired] public IReadOnlyList<ChoraleEntry> Chorales { get; set; } = [];
+    [Parameter, EditorRequired] public IReadOnlyList<SoloEntry> Solos { get; set; } = [];
+    /// <summary>How far each chorale has got, by number.</summary>
+    [Parameter, EditorRequired] public IReadOnlyDictionary<int, Tally> Tallies { get; set; } = new Dictionary<int, Tally>();
+    /// <summary>The open piece: a chorale's number, or a solo movement's id after its mark.</summary>
+    [Parameter, EditorRequired] public string Chosen { get; set; } = "";
+    [Parameter] public EventCallback<string> Picked { get; set; }
+
+    private string set = Main, sought = "";
+    /// <summary>Whether it has ever been opened. Until then there is nothing in it, so that the app starts sooner.</summary>
+    private bool opened;
+    private bool wasOpen, find;
+    private ElementReference drawer;
+
+    private string Summary
+    {
+        get
+        {
+            var complete = Chorales.Count(c => Tallies.GetValueOrDefault(c.Riem).Answered >= c.Events);
+            var begun = Chorales.Count(c => Tallies.GetValueOrDefault(c.Riem).Answered > 0) - complete;
+            return $"{complete} of {Chorales.Count} complete" + (begun > 0 ? $" · {begun} begun" : "");
+        }
+    }
+
+    private static string Share(int chords, ChoraleEntry of) => string.Create(System.Globalization.CultureInfo.InvariantCulture, $"{100.0 * chords / of.Events:0.#}%");
+
+    protected override void OnParametersSet()
+    {
+        if (Open && !wasOpen)
+        {
+            opened = find = true;
+            sought = "";
+            set = Solos.FirstOrDefault(s => App.SoloMark + s.Id == Chosen)?.Set ?? Main;
+        }
+        closing = wasOpen && !Open;
+        wasOpen = Open;
+    }
+
+    private bool closing;
+
+    /// <summary>The list is long, and nothing in it changes while it is shut.</summary>
+    protected override bool ShouldRender() => Open || closing;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!find) return;
+        find = false;
+        Page.ShowInList();
+        await drawer.FocusAsync(preventScroll: true);   // not the search field: that would bring up the keyboard
+    }
+
+    private void Show(string which) => (set, find) = (which, true);
+
+    private Task CloseAsync() => OpenChanged.InvokeAsync(false);
+
+    private Task KeyAsync(KeyboardEventArgs e) => e.Key == "Escape" ? CloseAsync() : Task.CompletedTask;
+
+    private async Task PickAsync(string what)
+    {
+        await CloseAsync();
+        if (what != Chosen) await Picked.InvokeAsync(what);
+    }
+}

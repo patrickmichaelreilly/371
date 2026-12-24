@@ -19,7 +19,25 @@ self.addEventListener('install', e => e.waitUntil((async () => {
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const name of await caches.keys()) if (name !== SHELL && name !== MUSIC) await caches.delete(name);
   await self.clients.claim();
+  await renewMusic();
 })()));
+
+/** Fetches again the kept music that this version has corrected, and leaves the rest alone. */
+async function renewMusic() {
+  const cache = await caches.open(MUSIC);
+  const hashes = new Map(self.assetsManifest.assets.map(a => [new URL(a.url, self.registration.scope).pathname, a.hash]));
+  for (const request of await cache.keys()) {
+    const now = hashes.get(new URL(request.url).pathname), kept = await cache.match(request);
+    if (!now || !kept) continue;
+    const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', await kept.arrayBuffer()));
+    if (now === `sha256-${btoa(String.fromCharCode(...digest))}`) continue;
+    // Without a connection the old copy is still better than none.
+    try {
+      const response = await fetch(request.url, { cache: 'no-cache' });
+      if (response.ok) await cache.put(request, response);
+    } catch { return; }
+  }
+}
 
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);

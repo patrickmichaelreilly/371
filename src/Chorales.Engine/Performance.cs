@@ -1,6 +1,9 @@
 namespace Chorales.Engine;
 
-/// <summary>A note to sound. Times are in performed quarters. Id marks it on the page, if it should be marked.</summary>
+/// <summary>
+/// A note to sound. Times are in performed quarters. Id marks it on the page, if it should be marked. One that only continues a
+/// tied note has a Midi of 0: it is marked in its turn, but not struck again.
+/// </summary>
 public sealed record Sound(int Midi, double Start, double Length, string? Id);
 
 /// <summary>The playhead is at this chord at this time; a fraction is part of the way to the next.</summary>
@@ -24,10 +27,26 @@ public sealed record Performance(IReadOnlyList<Sound> Sounds, IReadOnlyList<Knot
 
     public static Performance Of(IEnumerable<EngravedNote> notes)
     {
-        var sounds = notes.Where(n => n.Midi > 0 && n.End > n.Start).OrderBy(n => n.Start).ThenBy(n => n.End)
-            .Select(n => new Sound(n.Midi, n.Start, n.End - n.Start, n.Id)).ToList();
+        var heard = notes.Where(n => n.Midi > 0 && n.End > n.Start).OrderBy(n => n.Start).ThenBy(n => n.End).ToList();
+        // Verovio gives each note of a tie on its own. The first sounds through to the end of the last.
+        var first = new Dictionary<string, string>();
+        var until = heard.ToDictionary(n => n.Id, n => n.End);
+        foreach (var n in heard)
+            if (n.Tied is { } from && until.ContainsKey(from))
+                until[first[n.Id] = first.GetValueOrDefault(from, from)] = n.End;
+        var sounds = heard.Select(n => first.ContainsKey(n.Id)
+            ? new Sound(0, n.Start, n.End - n.Start, n.Id)
+            : new Sound(n.Midi, n.Start, until[n.Id] - n.Start, n.Id)).ToList();
         return new(sounds, [], sounds.Select(s => s.Start + s.Length).DefaultIfEmpty(0).Max());
     }
+
+    /// <summary>When a note on the page is struck, or null if it is not one that sounds. For the rest of a tie, that is when the tie began.</summary>
+    public double? StruckAt(string id) => Sounds.FirstOrDefault(s => s.Id == id) switch
+    {
+        null => null,
+        { Midi: 0 } rest => Sounds.LastOrDefault(s => s.Midi > 0 && s.Start < rest.Start && s.Start + s.Length >= rest.Start + rest.Length - 1e-6)?.Start ?? rest.Start,
+        var struck => struck.Start,
+    };
 
     /// <summary>When a chord is reached.</summary>
     public double TimeOf(int chord) => Knots.First(k => k.Chord == chord).Time;

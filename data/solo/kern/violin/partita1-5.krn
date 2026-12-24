@@ -1,0 +1,223 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Partita for solo violin, No. 1 in B minor
+!!!OTL: Movement 5: Sarabande
+!!!SCT: BWV 1002
+**kern
+*I"Violin
+*clefG2
+*k[f#c#]
+*M3/4
+*>[A,A1,A,A2,B,B]
+*>norep[A,A1,A2,B]
+=1
+*>A
+*^
+*	*^
+*	*	*^
+!LO:TX:a:B:t=Sarabande	!	!	!
+4ff#	4B	4dd/	4f#/
+4gg	4e	4dd/	4ryy
+8ff#L	4a	4cc#/	4ryy
+8eeJ	.	.	.
+*	*	*v	*v
+=	=	=
+4.ff#	4.d	4.dd/
+8ee	8ryy	8ryy
+8ddL	8ryy	8ryy
+8cc#J	8ryy	8ryy
+*	*v	*v
+=	=
+8bL	4g
+8ee	.
+8dd	4e
+8cc#	.
+8dd	4e#X
+8bJ	.
+=	=
+4.a#X	4.f#
+8g	8ryy
+8f#L	8ryy
+8enJ	8ryy
+=	=
+*	*^
+4b	4d	4f#/
+4an	4c#	4e/
+16gLL	4B	4ryy
+(16f#J	.	.
+8gJ)	.	.
+=	=	=
+4.cc#	2A	2g/
+8dd	.	.
+4ee	4A#X	4f#/
+=	=	=
+8eeL	4B	4f#/
+8dd	.	.
+8ee	2g	4ryy
+8dd	.	.
+8cc#	.	4ryy
+8bJ	.	.
+=	=	=
+*>A1	*>A1	*>A1
+4.ff#	4.f#	4.cc#/
+8e	8ryy	8ryy
+8dL	4ryy	4ryy
+8c#J	.	.
+=:|!	=:|!	=:|!
+*>A2	*>A2	*>A2
+2.ff#	2.f#	2.cc#/
+=!|:	=!|:	=!|:
+*>B	*>B	*>B
+4aa#X	4f#	4cc#/
+4aa#	4e	4cc#/
+4aa#	4f#	4cc#/
+*	*v	*v
+=	=
+(8bL	8d
+8ff#	8ryy
+8bb)	4ryy
+8aan	.
+8gg#X	4ryy
+8ff#J	.
+=	=
+*^	*^
+4ee	4d	4b/	4g#X/
+4ff#	4c#	4cc#/	4a/
+4gg#X	4B	4ee/	4d/
+=	=	=	=
+4.aa	4.A	4.cc#/	4.e/
+8ggn	8ryy	8ryy	8ryy
+8ff#L	4ryy	4ryy	4ryy
+8eeJ	.	.	.
+*	*v	*v	*v
+=	=
+8dd#XL	4.a
+8cccn	.
+8bb	.
+8ee	8g
+8dd#	4f#
+8aaJ	.
+=	=
+*	*^
+(16ccnLL	4e	4ryy
+16b	.	.
+16cc	.	.
+16aJJ)	.	.
+8bL	4d#X	4ryy
+8aaJ	.	.
+4gg	4e	4b/
+=	=	=
+*	*	*^
+8ggL	4A	4ccn/	4a/
+8ff#	.	.	.
+8ff#	4B	4b/	4g/
+8ee	.	.	.
+8ee	4B	4a/	4f#/
+8dd#XJ	.	.	.
+*	*v	*v	*v
+=	=
+4.ee	4.e
+8d	8ryy
+8c#L	4ryy
+8BJ	.
+=	=
+*^	*^
+4ee	4A	4cc#/	4g/
+8ddL	4r	4ryy	4ryy
+8cc#	.	.	.
+8b	4g	4ryy	4ryy
+8aJ	.	.	.
+*	*	*v	*v
+=	=	=
+4.dd	4f#	4ryy
+.	4e	4ryy
+8ee	.	.
+4ff#	4d	4a/
+=	=	=
+*	*	*^
+4bb	4G	4b/	4d/
+4gg	4e	4cc#/	4ryy
+4ff#	4d	4dd/	4ryy
+*	*	*v	*v
+=	=	=
+4.ee	2a	4.cc#/
+8ff#	.	8dd/
+4gg	(8eeL	4ryy
+.	8cc#J)	.
+=	=	=
+(8bL	4c#	4e/
+16a#XL)	.	.
+16ggJJ	.	.
+(8ff#L	4ryy	4ryy
+8ee)	.	.
+(8dd	4ryy	4ryy
+8cc#J)	.	.
+=	=	=
+*	*	*^
+4.dd	2B	2f#/	4ryy
+.	.	.	4ryy
+8ee	.	.	.
+4ff#	4A	4cc#/	4f#/
+=	=	=	=
+4ff#	4G	4b/	4g/
+(8eeL	4r	4ryy	4ryy
+8dd)	.	.	.
+(8cc#	4e	4ryy	4ryy
+8bJ)	.	.	.
+*	*v	*v	*v
+=	=
+4.a#X	4.f#
+8g	8ryy
+8f#L	4ryy
+8eJ	.
+=	=
+*	*^
+4b	4d	4f#/
+4cc#	4c#	4a#X/
+4dd	4B	4b/
+*	*v	*v
+=	=
+8dd	(8eL
+8ryy	8g#X)
+4ryy	8b
+.	8dd
+4ryy	8gg#X
+.	8ddJ
+=	=
+*^	*^
+16cc#LL	4e	4ryy	4ryy
+(16bJ	.	.	.
+8cc#J)	.	.	.
+16ddLL	4d	4ryy	4ryy
+(16cc#J	.	.	.
+8ddJ)	.	.	.
+4ee	4c#	4b/	4e/
+*	*	*v	*v
+=	=	=
+4ee	4f#	(8a#X/L
+.	.	8b/
+4ryy	4ryy	8cc#/)
+.	.	8ee/
+4ryy	4ryy	8aa#X/
+.	.	8ee/J
+=	=	=
+4bb	4f#	4dd/
+4aan	4e	4cc#/
+4gg	4d	4b/
+=	=	=
+8a#XL	8c#	8e/
+8gg	8ryy	8ryy
+8ff#	4ryy	4ryy
+8eeJ	.	.
+4dd	4B	4f#/
+*	*v	*v
+=	=
+8r	4e
+8cc#	.
+4.cc#	2f#
+8b	.
+=	=
+*	*^
+2.b	2.B	2.f#/
+*v	*v	*v
+=:|!
+*-

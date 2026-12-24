@@ -39,5 +39,17 @@ public class PerformanceTests
         Assert.Equal(["a", "b"], p.Sounds.Select(s => s.Id));
     }
 
+    [Fact]
+    public void A_tied_note_is_struck_once_and_sounds_to_the_end_of_the_tie()
+    {
+        var p = Performance.Of([new("a", 0, 1, 60, 0), new("b", 1, 2, 60, 0, "a"), new("c", 2, 4, 60, 0, "b"), new("low", 1, 2, 48, 0)]);
+        var struck = p.Sounds.Where(s => s.Midi > 0).ToList();
+        Assert.Equal([("a", 0.0, 4.0), ("low", 1.0, 1.0)], struck.Select(s => (s.Id!, s.Start, s.Length)));
+        Assert.Equal(["b", "c"], p.Sounds.Where(s => s.Midi == 0).Select(s => s.Id));   // still marked in turn
+        Assert.Equal(0, p.StruckAt("c"));
+        Assert.Equal(1, p.StruckAt("low"));
+        Assert.Null(p.StruckAt("rest"));
+    }
+
     private static bool Close(double a, double b) => Math.Abs(a - b) < 1e-9;
 }

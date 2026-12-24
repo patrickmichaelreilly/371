@@ -62,7 +62,7 @@ public class GameTests
         game.Restore(saved);
         Assert.Equal([Mark.Right, Mark.Revealed, Mark.Blank], game.Blanks.Select(b => b.Mark));
         Assert.Equal(saved, game.Save());
-        Assert.Equal(2, Game.CountAnswered(saved));
+        Assert.Equal(new Tally(1, 1), Game.TallyOf(saved));
         Assert.Equal(Verdict.Revealed, game.Answer(2, F("V"), ""));   // its first try was used up
     }
 

@@ -91,7 +91,7 @@ function schedule() {
   for (; run.next < run.sounds.length; run.next++) {
     const s = run.sounds[run.next], at = run.since + (s.start - run.anchor) * run.quarter;
     if (at > time + 0.12) break;
-    if (at > time - 0.03) sing(s.midi, Math.max(at, time), s.length * run.quarter);
+    if (s.midi > 0 && at > time - 0.03) sing(s.midi, Math.max(at, time), s.length * run.quarter);
   }
   if (now() > run.end + 1) {
     const { ended } = run;

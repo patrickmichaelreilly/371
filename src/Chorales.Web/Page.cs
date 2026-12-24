@@ -68,6 +68,10 @@ public static partial class Page
     [JSImport("setHeight", Module)]
     public static partial double[] SetHeight(double pixels);
 
+    /// <summary>Brings the open piece's line to the middle of the list.</summary>
+    [JSImport("showInList", Module)]
+    public static partial void ShowInList();
+
     [JSImport("blankWidths", Module)]
     public static partial double[] BlankWidths();
 

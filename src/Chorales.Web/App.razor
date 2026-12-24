@@ -2,26 +2,9 @@
 @inject HttpClient Http
 
 <header>
-    <div id="pickwrap">
-        <select id="pick" aria-label="choose chorale or movement" value="@chosen" @onchange="e => OpenAsync((string)e.Value!)">
-            @foreach (var c in chorales)
-            {
-                <option value="@c.Riem">@(done.Contains(c.Riem) ? "✓ " : "")@c.Riem · @c.Title</option>
-            }
-            @foreach (var (set, name) in new[] { ("violin", "Violin — Sonatas & Partitas"), ("cello", "Cello Suites") })
-            {
-                @if (solos.Any(s => s.Set == set))
-                {
-                    <optgroup label="@name">
-                        @foreach (var s in solos.Where(s => s.Set == set))
-                        {
-                            <option value="@(SoloMark + s.Id)">BWV @s.Bwv · @s.Movement</option>
-                        }
-                    </optgroup>
-                }
-            }
-        </select>
-    </div>
+    <button id="pick" aria-haspopup="dialog" aria-expanded="@(choosing ? "true" : "false")" @onclick="() => choosing = true">
+        <span>@Title</span>
+    </button>
     <div class="meta">
         <span>Key <b>@Library.KeyName(solo is null ? game?.Chorale.Events[0].Key : solo.Key)</b></span>
         @if (solo is null)
@@ -74,12 +57,16 @@
     <Palette @bind-Entry="entry" Keys="@(game?.Keys ?? [])" Message="@message" MessageKind="@messageKind" Entered="AnswerAsync" Held="Sound" />
 }
 
+<Contents @bind-Open="choosing" Chorales="chorales" Solos="solos" Tallies="tallies" Chosen="@chosen" Picked="OpenAsync" />
+
 @code {
-    private const string SoloMark = "s:";
+    /// <summary>What stands before a solo movement's id, to tell it from a chorale's number.</summary>
+    public const string SoloMark = "s:";
 
     private List<ChoraleEntry> chorales = [];
     private List<SoloEntry> solos = [];
-    private readonly HashSet<int> done = [];
+    private readonly Dictionary<int, Tally> tallies = [];
+    private bool choosing;
     private string chosen = "";
 
     /// <summary>What is open: a chorale to name the chords of, or a solo movement to read.</summary>
@@ -119,7 +106,7 @@
         }
         try { solos = Library.Read<List<SoloEntry>>(await Http.GetByteArrayAsync("solo/index.json")); }
         catch (Exception e) when (e is HttpRequestException or JsonException) { }   // the chorales still work without them
-        done.UnionWith(chorales.Where(c => Game.CountAnswered(BrowserStorage.Load(ProgressOf(c.Riem))) >= c.Events).Select(c => c.Riem));
+        foreach (var c in chorales) tallies[c.Riem] = Game.TallyOf(BrowserStorage.Load(ProgressOf(c.Riem)));
 
         await engraver;
         Page.Listen(On<int>(Select), On<int>(i => Sound(i)), () => On<bool>(_ => Sound(-1))(true), On<string>(PlayFrom), On<double>(Zoom), () => On<bool>(_ => Arrange())(true));
@@ -127,6 +114,10 @@
         var known = chorales.Any(c => c.Riem.ToString() == last) || solos.Any(s => SoloMark + s.Id == last);
         await OpenAsync(known ? last : chorales[0].Riem.ToString());
     }
+
+    /// <summary>The open piece, as the heading names it.</summary>
+    private string Title => chorales.FirstOrDefault(c => c.Riem.ToString() == chosen) is { } c ? $"{c.Riem} · {c.Title}"
+        : solos.FirstOrDefault(s => SoloMark + s.Id == chosen) is { } s ? $"BWV {s.Bwv} · {s.Movement}" : "371";
 
     /// <summary>Runs a call from JavaScript as an event of this component.</summary>
     private Action<T> On<T>(Action<T> act) => value => InvokeAsync(() => { act(value); StateHasChanged(); });
@@ -200,7 +191,7 @@
     {
         if (game is not { } finished) return;
         BrowserStorage.Save(ProgressOf(finished.Chorale.Riemenschneider), "");
-        done.Remove(finished.Chorale.Riemenschneider);
+        tallies[finished.Chorale.Riemenschneider] = default;
         Stop();
         Open(finished.Chorale);
     }
@@ -290,7 +281,7 @@
         var verdict = mine.Answer(chord, figure, entry.Key);
         rearrange = true;
         BrowserStorage.Save(ProgressOf(mine.Chorale.Riemenschneider), mine.Save());
-        if (mine.Finished) done.Add(mine.Chorale.Riemenschneider);
+        tallies[mine.Chorale.Riemenschneider] = mine.Tally;
         switch (verdict)
         {
             case Verdict.TryAgain:
@@ -335,8 +326,8 @@
 
     private void PlayFrom(string note)
     {
-        if (solo is null || performance?.Sounds.FirstOrDefault(s => s.Id == note) is not { } sound) return;
-        soloFrom = sound.Start;
+        if (solo is null || performance?.StruckAt(note) is not { } start) return;
+        soloFrom = start;
         Play(soloFrom);
     }
 

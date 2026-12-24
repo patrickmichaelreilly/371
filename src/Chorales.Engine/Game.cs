@@ -7,6 +7,12 @@ public enum Mark { Blank, Wrong, Right, Revealed }
 /// <summary>What stands in a blank.</summary>
 public sealed record Shown(Mark Mark, Figure? Figure, string? Key);
 
+/// <summary>How many chords have been named, and how many had to be given away.</summary>
+public readonly record struct Tally(int Right, int Missed)
+{
+    public int Answered => Right + Missed;
+}
+
 public enum Verdict { Right, TryAgain, Revealed }
 
 /// <summary>Naming the chords of one chorale: two tries at each, then the answer.</summary>
@@ -100,8 +106,11 @@ public sealed class Game
         foreach (var (chord, right) in s.R ?? []) if (chord >= 0 && chord < shown.Length) Settle(chord, right);
     }
 
-    /// <summary>How many chords saved progress has answered, without opening the chorale.</summary>
-    public static int CountAnswered(string? saved) => Read(saved)?.R?.Count ?? 0;
+    public Tally Tally => new(results.Values.Count(right => right), results.Values.Count(right => !right));
+
+    /// <summary>What saved progress comes to, without opening the chorale.</summary>
+    public static Tally TallyOf(string? saved) =>
+        Read(saved)?.R is { } r ? new(r.Values.Count(right => right), r.Values.Count(right => !right)) : default;
 
     private static Saved? Read(string? saved)
     {

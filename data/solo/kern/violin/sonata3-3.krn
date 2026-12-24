@@ -1,0 +1,391 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Sonata for solo violin, No. 3 in C major
+!!!OTL: Movement 3: Largo
+!!!SCT: BWV 1005
+**kern
+*I"Violin
+*clefG2
+*k[b-]
+*M4/4
+*met(c)
+=1
+*^
+!LO:TX:a:B:t=Largo	!
+(16aLL	8f
+16b-	.
+16cc)	8r
+16ffJJ	.
+(16ggLL	4r
+16ee)	.
+(16ff	.
+16aJJ)	.
+(16ddLL	8e
+16b-J)	.
+8ccJ	8r
+16r	4r
+16b-LL	.
+16a	.
+16gJJ	.
+=	=
+*	*^
+(16fLL	8d	2ryy
+16e	.	.
+16d)	8r	.
+16fJJ	.	.
+(16gLL	4r	.
+16a)	.	.
+(16b-	.	.
+16ddJJ)	.	.
+(16b-TLL	8c	8e/
+16aJ)	.	.
+8aJ	8r	8ryy
+16r	4r	4ryy
+16aLL	.	.
+16b-	.	.
+16ccJJ	.	.
+=	=	=
+(16ddLL	8B-	8f/
+16a	.	.
+16b-)	8r	8ryy
+16ddJJ	.	.
+(16ggLL	4r	4ryy
+16aa)	.	.
+(16bb-	.	.
+16ggJJ)	.	.
+(16ffLL	8b-	2ryy
+16ee	.	.
+16dd)	8r	.
+16ccJJ	.	.
+16ffLL	8r	.
+16f	.	.
+16e	8A	.
+16fJJ	.	.
+*	*v	*v
+=	=
+(16gLL	8B-
+16e	.
+16f)	8r
+16b-JJ	.
+16eLL	8c
+16g	.
+16cc	8r
+16b-JJ	.
+8atL	8f
+(16gL	8r
+16fJJ)	.
+8ddL	16r
+.	16eLL
+8ddJ	16f
+.	16dJJ
+=	=
+8ddL	16eLL
+.	16AJ
+8ccJ	8aJ
+8ffL	16r
+.	16gLL
+8ffJ	16a
+.	16fJJ
+8ffL	16gLL
+.	16cJ
+[8eeJ	8ccJ
+16eeLL]	8f
+16aa	.
+16ff	8r
+16ddJJ	.
+=	=
+(16bnLL	8f
+16gJ)	.
+8ggJ	8r
+16r	8e
+16ccLL	.
+16dd	8r
+16eeJJ	.
+16eeLL	8f
+16cc	.
+16bt	8r
+16aJJ	.
+16r	8f
+16ddLL	.
+16ee	8r
+16ffJJ	.
+=	=
+*	*^
+16ffLL	8g	8bn/
+16dd	.	.
+16cc	8r	8ryy
+16bJJ	.	.
+16aaLL	8r	4ryy
+16ff	.	.
+16gg	16r	.
+16bJJ	16f	.
+8cc	16eLL	8ryy
+.	16d	.
+16r	16c	16ryy
+16aa	16fJJ	16cc/
+8.btL	4g	4ryy
+16ccJk	.	.
+=	=	=
+8cc	8c	(16e/LL
+.	.	16f/
+8ryy	8r	16g/)
+.	.	16cc/JJ
+(16ddLL	4r	4ryy
+16bn)	.	.
+(16cc	.	.
+16aJJ)	.	.
+(16fTLL	8c	2ryy
+16eJ)	.	.
+8fJ	8r	.
+16r	4r	.
+(16dLL	.	.
+16f	.	.
+16aJJ)	.	.
+*	*v	*v
+=	=
+(16ddLL	4r
+16ff)	.
+(16dd	.
+16bnJJ)	.
+(8gL	8Bn
+16fTL)	8r
+32eL	.
+32fJJJ	.
+8etL	8c
+(16dL	8r
+16cJJ)	.
+8b-XL	16r
+.	16dLL
+8b-J	16e
+.	16cJJ
+=	=
+16b-LL	8f
+16g	.
+16a	8r
+(32ccL	.
+32b-JJJ)	.
+8ccL	16r
+.	16eLL
+8ccJ	16f#X
+.	16dJJ
+(16ccLL	8g
+16a	.
+16b-)	8r
+16ddJJ	.
+(16ee-XLL	4r
+16dd)	.
+(16ee-	.
+16bb-JJ)	.
+=	=
+*	*^
+(16aaLL	8f	8ee-X\
+16gg	.	.
+16aa)	8r	8ryy
+16ccJJ	.	.
+(16ddLL	4r	4ryy
+16cc)	.	.
+(16dd	.	.
+16aa-XJJ)	.	.
+(16ggLL	8e-X	8dd\
+16ff#X	.	.
+16gg)	8r	8ryy
+16bnJJ	.	.
+(16ccLL	4r	4ryy
+16b)	.	.
+(16cc	.	.
+16ee-JJ)	.	.
+=	=	=
+(16f#XLL	8A	2ryy
+16aJ	.	.
+8ccJ)	8r	.
+16r	8f#	.
+16ee-XLL	.	.
+16dd	8r	.
+16ccJJ	.	.
+(16b-XLL	8g	4ryy
+16cc	.	.
+16dd)	8r	.
+16bb-JJ	.	.
+(8aaL	8d	8cc/
+32ggTLL)	8r	8ryy
+32ff#XJ	.	.
+16ggJJ	.	.
+=	=	=
+*	*	*^
+(16ggLL	8G	8b-/	8d/
+32bb-L	.	.	.
+32aaJJ	.	.	.
+8bb-J)	8r	8ryy	8ryy
+16.fnLL	4ryy	4ryy	4ryy
+(32aaL	.	.	.
+32gg	.	.	.
+32ff	.	.	.
+32een	.	.	.
+32ddJJJ)	.	.	.
+(16ccLL	8e	2ryy	2ryy
+16bn	.	.	.
+16cc)	8r	.	.
+16ddJJ	.	.	.
+(16eeLL	4r	.	.
+32ggL	.	.	.
+32ffJ	.	.	.
+16gg)	.	.	.
+16aaJJ	.	.	.
+*	*	*v	*v
+=	=	=
+16bb-LL	8f	8cc/
+16ggJ	.	.
+8aaJ	8r	8ryy
+4ryy	16.eLL	4ryy
+.	(32ggL	.
+.	32ff	.
+.	32ee	.
+.	32dd	.
+.	32ccJJJ)	.
+(16b-LL	8d	2ryy
+16a	.	.
+16b-)	8r	.
+16ddJJ	.	.
+(16ggLL	4r	.
+16ee)	.	.
+(16ff	.	.
+16b-JJ)	.	.
+*	*v	*v
+=	=
+(16aLL	8c
+16g	.
+16a)	8r
+16ccJJ	.
+(16ggLL	4r
+16ee)	.
+(16ff	.
+16aJJ)	.
+(16gLL	8Bn
+16bn)	.
+(16dd	8r
+16ffJJ)	.
+(16aaLL	4r
+32ggL	.
+32ffJ	.
+16ee)	.
+16ffJJ	.
+=	=
+*^	*^
+(16eeLL	8B-X	8cc/	8g/
+32ffL	.	.	.
+32eeJ	.	.	.
+16dd	8r	8ryy	8ryy
+16ccJJ)	.	.	.
+16r	8A	4ryy	4ryy
+(16fLL	.	.	.
+16g	8r	.	.
+16aJJ)	.	.	.
+16aLL	8B-	2ryy	2ryy
+(16f	.	.	.
+16et	8r	.	.
+16dJJ)	.	.	.
+16r	8B-	.	.
+(16gLL	.	.	.
+16a	8r	.	.
+16b-JJ)	.	.	.
+*	*	*v	*v
+=	=	=
+16b-LL	8c	2ryy
+(16g	.	.
+16fT	8r	.
+16eJJ)	.	.
+(16ddLL	8r	.
+16b-	.	.
+16cc)	16r	.
+16eJJ	16B-	.
+8f	(16ALL	8ryy
+.	16G	.
+16r	16A)	16ryy
+16dd	16B-JJ	16f/
+8.etL	4c	4ryy
+16fJk	.	.
+*v	*v	*v
+=
+(16fLL
+16g
+16a)
+16ccJJ
+(16e-XLL
+16d)
+(16e-
+16ccJJ)
+(32dLLL
+32f
+32g
+32aJ
+16b-)
+16ddJJ
+(16ggLL
+16dd)
+(16bn
+16fJJ)
+=
+(32enLLL
+32g
+32a
+32bn
+32cc
+32dd
+32ee
+32ffJJJ
+32ggLLL
+32ee
+32cc
+32dd
+32ee
+32ff
+32gg
+32aaJJJ
+32bb-XLLL
+32aa
+32bb-
+32dddJJ)
+8cccJ
+16.b-XLL
+(32eeL
+32ff
+32ee
+32dd
+32ccJJJ)
+=
+*^
+*	*^
+*	*	*^
+(16ffLL	8a	2ryy	2ryy
+32eeL	.	.	.
+32ddJ	.	.	.
+16cc)	16r	.	.
+16ddJJ	16f	.	.
+(8aL	4c	.	.
+32gLL)	.	.	.
+32fJ	.	.	.
+16gJJ	.	.	.
+(16ffLL	8Bn	16dd/	16a-X/
+32aa-XL	.	16ryy	16ryy
+32ggJJ)	.	.	.
+8aa-J	8r	8ryy	8ryy
+16.bnLL	4ryy	4ryy	4ryy
+(32aa-L	.	.	.
+32gg	.	.	.
+32ff	.	.	.
+32ee	.	.	.
+32ffJJJ)	.	.	.
+=	=	=	=
+(32ccLLL	8c	8a/	4ryy
+32ee	.	.	.
+32ff	.	.	.
+32bb-	.	.	.
+32aan	8r	8ryy	.
+32gg	.	.	.
+32ee	.	.	.
+32ffJJJ)	.	.	.
+8.eetL	4c	4b-/	4g/
+16ffJk	.	.	.
+2ff	2f	2a/	2ryy
+*v	*v	*v	*v
+==
+*-

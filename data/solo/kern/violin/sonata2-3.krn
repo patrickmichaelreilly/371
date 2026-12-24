@@ -1,0 +1,339 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Sonata for solo violin, No. 2 in A minor
+!!!OTL: Movement 3: Andante
+!!!SCT: BWV 1003
+**kern
+*I"Violin
+*clefG2
+*k[]
+*M3/4
+*>[A,A1,A,A2,B,B1,B,B2]
+*>norep[A,A1,A2,B,B1,B2]
+=1
+*>A
+*^
+!LO:TX:a:B:t=Andante	!
+4e	8cL
+.	8c
+8r	8c
+8e	8c
+16fLL	8c
+16e	.
+16d	8cJ
+16cJJ	.
+=	=
+16gLL	8BL
+16dJ	.
+[8fJ	8B
+8fL]	8B
+8aJ	8B
+16gLL	8B
+16f	.
+16e	8BJ
+16dJJ	.
+=	=
+*	*^
+16eLL	8cL	4ryy
+16g	.	.
+16a	8c	.
+16bJJ	.	.
+8cc	8A	16g/LL
+.	.	16g/
+8ryy	8A	16a/
+.	.	16e/JJ
+4ryy	8d	16f#X/LL
+.	.	16a/
+.	8dJ	16b/
+.	.	16cc/JJ
+=	=	=
+16bLL	8GL	8d/
+16aJ	.	.
+8gJ	8GJ	8ryy
+8r	8gL	4ryy
+16eeLL	8g	.
+16ddJJ	.	.
+16eeLL	8g	4ryy
+16dd	.	.
+16cc	8gJ	.
+16bJJ	.	.
+*	*v	*v
+=	=
+4a	8gL
+.	8g
+8r	8f
+16ddLL	8f
+16eeJJ	.
+16ddLL	8f
+16cc	.
+16b	8fJ
+16aJJ	.
+=	=
+*	*^
+16bLL	8fL	4ryy
+16dd	.	.
+16ee	8f	.
+16ffJJ	.	.
+8gg	8e	16dd/LL
+.	.	16dd/
+8ryy	8e	16ee/
+.	.	16b/JJ
+4ryy	8a	16cc/LL
+.	.	16ee/
+.	8aJ	16aa/
+.	.	16gg/JJ
+=	=	=
+*	*	*^
+8ff	8dL	16cc/LL	4ryy
+.	.	16cc/	.
+8ryy	8d	16dd/	.
+.	.	16a/JJ	.
+16bLL	8g	4ryy	4ryy
+16cc	.	.	.
+16dd	8gJ	.	.
+16eeJJ	.	.	.
+16ffLL	8GL	8b/L	8d/L
+16aa	.	.	.
+16gg	8GJ	8b/J	8d/J
+16ffJJ	.	.	.
+=	=	=	=
+8ee	8cL	8cc/	8g/
+8r	8c	8ryy	8ryy
+16r	8c	8ryy	4ryy
+16ddLL	.	.	.
+16cc	8c	8e/	.
+16bJJ	.	.	.
+16aLL	8c	8e/	4ryy
+16g	.	.	.
+32f#XL	8cJ	8ryy	.
+32gJ	.	.	.
+16eJJ	.	.	.
+*	*	*v	*v
+=	=	=
+16f#XLL	8c	4ryy
+16d	.	.
+16e	8r	.
+16f#JJ	.	.
+(32gLLL	4r	4ryy
+32b	.	.
+32a	.	.
+32cc	.	.
+32b	.	.
+32dd	.	.
+32cc	.	.
+32eeJJJ)	.	.
+4dd	4B	4g/
+*	*v	*v
+=	=
+16cLL	4ryy
+(32eeL	.
+32dd	.
+32cc	.
+32ddJ	.
+16eeJJ)	.
+[8bL	2d
+32bLL]	.
+64ccL	.
+64bJ	.
+32a	.
+32bJJJ	.
+8ccL	.
+8aTJ	.
+=	=
+*>A1	*>A1
+4g	8GL
+.	8G
+16r	8A
+16gLL	.
+16f	8A
+16eJJ	.
+16dLL	8B
+16a	.
+16g	8BJ
+16fJJ	.
+=:|!	=:|!
+*>A2	*>A2
+2.g	2.G
+=	=
+4dd	8gL
+.	8g
+8r	8g
+8dd	8g
+16eeLL	8g
+16dd	.
+16cc	8gJ
+16bJJ	.
+=!|:	=!|:
+*>B	*>B
+*	*^
+16eeLL	8g#XL	4ryy
+16bJ	.	.
+[8ddJ	8g#	.
+8ddL]	8g#	8ryy
+8ffJ	8g#	8dd/
+16eeLL	8g#	8b/
+16dd	.	.
+16cc	8g#J	8ryy
+16bJJ	.	.
+*	*v	*v
+=	=
+16ccLL	8aL
+16ddJ	.
+[8eeJ	8a
+8eeL]	8f
+8eeJ	8f
+16ddLL	8f
+16cc	.
+16b	8fJ
+16aJJ	.
+=	=
+*	*^
+16aaLL	8eL	8b/L
+16ff#XJ	.	.
+8gg#XJ	8eJ	8b/J
+8r	8ddL	4ryy
+(16gg#LL	8dd	.
+16bbJJ)	.	.
+(16bbLL	8dd	4ryy
+16gg#JJ)	.	.
+(16gg#LL	8ddJ	.
+16eeJJ)	.	.
+*	*v	*v
+=	=
+[4aa	8ccL
+.	8cc
+16aaLL]	8cc
+16bb	.
+16aa	8cc
+16ggnJJ	.
+16ff#XLL	8cc
+16ee	.
+16dd#X	8aJ
+16eeJJ	.
+=	=
+*	*^
+16aaLL	8f#XL	8dd#X\L
+16bbJ	.	.
+[8cccJ	8f#J	8dd#\J
+8cccL]	8dd#L	4ryy
+16cccL	8dd#	.
+16bbJJ	.	.
+16aaLL	8b	4ryy
+16gg	.	.
+16aa	8bJ	.
+16ff#XJJ	.	.
+=	=	=
+16ggLL	8eL	8b/
+16ee	.	.
+16dd#X	8f#X	8ryy
+16eeJJ	.	.
+8bbL	8g	8ee/
+8aaJ	8a	8ryy
+16aaLL	8b	4ryy
+16gg	.	.
+16aa	8bJ	.
+16ff#XJJ	.	.
+*	*v	*v
+=	=
+(8ff#XL	8eeL
+8eeJ)	8eeJ
+8r	8ddnL
+16eeLL	8dd
+16ffnJJ	.
+16ggLL	8dd
+16aaJ	.
+[8bb-XJ	8ddJ
+=	=
+8bb-L]	8cc#XL
+8aaJ	8cc#
+8r	8a
+8gg	8a
+16ggLL	8a
+16ff	.
+16gg	8aJ
+16eeJJ	.
+=	=
+*	*^
+8eeL	8ddL	4ryy
+8ffJ	8ddJ	.
+8r	8dL	4ryy
+16ddLL	8d	.
+16eeJJ	.	.
+16ffLL	8d	8a/L
+16ggJ	.	.
+8aaJ	8dJ	8b/J
+*	*v	*v
+=	=
+8bL	8eL
+8ccJ	8e
+8r	8f#X
+8cc	8f#
+16eeLL	8f#
+16dd	.
+16ee	8f#J
+16ccJJ	.
+=	=
+4b	8gL
+.	8g
+16r	8g
+16bLL	.
+16cc	8gJ
+16bJJ	.
+16aLL	8GL
+16g	.
+16fn	8GJ
+16eJJ	.
+=	=
+*^	*^
+16fLL	16A-X	4ryy	4ryy
+(16ee-X	16ryy	.	.
+16dd	8ryy	.	.
+16ccJJ	.	.	.
+16bLL	4ryy	4ryy	4ryy
+16cc)	.	.	.
+16aa-X	.	.	.
+16ggJJ	.	.	.
+16ff#XLL	16An	16cc/	16d/
+(32ccL	16ryy	16ryy	16ryy
+32bJ	.	.	.
+16cc)	8ryy	8ryy	8ryy
+16ff#JJ	.	.	.
+=	=	=	=
+16.ggLL	8G	8cc/	8e/
+(32aanL	.	.	.
+32gg	8ryy	8ryy	8ryy
+32ffn	.	.	.
+64eeL	.	.	.
+64ffJ	.	.	.
+32ggJJJ)	.	.	.
+8.ccL	4G	4d/	4ryy
+48bLL	.	.	.
+48a	.	.	.
+48bJJJ	.	.	.
+8.btL	4ryy	4ryy	4ryy
+32aLL	.	.	.
+32bJJJ	.	.	.
+*	*	*v	*v
+=	=	=
+*>B1	*>B1	*>B1
+4cc	8cL	8e/L
+.	8c	8e/
+4r	8B	8e/
+.	8B	8e/
+4r	8A	8f#X/
+.	8AJ	8f#/J
+=	=	=
+16bLL	8GL	8g\L
+16ccJ	.	.
+8ddJ	8GJ	8g\J
+8r	8gL	4ryy
+8dd	8g	.
+16eeLL	8g	4ryy
+16dd	.	.
+16cc	8gJ	.
+16bJJ	.	.
+=:|!	=:|!	=:|!
+*>B2	*>B2	*>B2
+2.cc	2.c	2.e/
+*v	*v	*v
+==
+*-

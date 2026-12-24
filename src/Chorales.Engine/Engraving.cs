@@ -29,7 +29,7 @@ public readonly record struct Spacing(double Linear, double NonLinear)
 }
 
 /// <summary>A note as engraved: when it sounds, and the left edge of its head in any unit.</summary>
-public sealed record EngravedNote(string Id, double Start, double End, int Midi, double X);
+public sealed record EngravedNote(string Id, double Start, double End, int Midi, double X, string? Tied = null);
 
 public static class Onsets
 {

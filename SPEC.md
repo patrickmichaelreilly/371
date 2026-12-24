@@ -152,6 +152,19 @@ monetizing. Clone sparsely (see script docstring); the full repo is large.
    overlaps or crossed lines. Only where notes are under about 10 px apart
    can it fail.
 
+15. **Verovio's timemap strikes every note of a tie.** Each tied note has
+   its own `on`. `Performance.Of` joins them: the first sounds to the end of
+   the last, the others are only highlighted. `check_solo.py` counts the
+   timemap's notes against the kern's attacks, so it wrongly fails
+   movements where ties are more than 1.5% of the notes.
+
+16. **`env(safe-area-inset-*)` is zero without `viewport-fit=cover`** in the
+   viewport meta tag, so padding for the iPhone's round corners did nothing.
+
+17. **The browser build has no Unicode tables**, so `Normalize` leaves
+   accents alone there although it works in unit tests.
+
+
 ## Milestone 1 — full corpus build
 
 Loop `build_chorale.py` over 1..371 and emit a verification report (per
@@ -252,9 +265,8 @@ Milestones 1-3 are built; see git history for details.
 - **Solo library (2026-11-02; spec in docs/solo/HANDOFF.md)**: a
   listen-and-read library of the violin Sonatas & Partitas and cello
   Suites — engraved score, playback with a moving highlight, no analysis
-  game (`events` is always `[]`; the analysis UI is hidden). Partial set:
-  28 of ~75 movements, KernScores was unreachable at build time
-  (docs/solo/INVENTORY.md). `pipeline/build_solo.py` builds
+  game (`events` is always `[]`; the analysis UI is hidden). Violin
+  complete since 2026-12-23, cello partial (docs/solo/INVENTORY.md). `pipeline/build_solo.py` builds
   `solo/<id>.json.gz` with MEI straight from the pinned Python Verovio's
   Humdrum import — music21 is NOT used for solo (its kern→MusicXML route
   drops slurs and truncates at mid-file spine splits); `parts[].notes`
@@ -266,6 +278,9 @@ Milestones 1-3 are built; see git history for details.
   check, repeat-expansion ban); chorale behaviour is pinned byte-identical
   by docs/solo/chorales.sha256. Offline: `solo/index.json` precached,
   `solo/*.json.gz` cache-first in sw.js.
+- **Contents drawer, ties, safe area (2026-12-23)**: the title opens a
+  drawer (`Contents.razor`) in place of the select; each chorale's rule is
+  its score, green for named and red for given away. See pitfalls 15–17.
 
 ## Manifest
 
