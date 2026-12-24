@@ -66,6 +66,9 @@ PYTHONPATH=pipeline .venv/bin/python pipeline/build_corpus.py --jobs 8
 
 ## Attribution
 
+Sixteen chorales are built by `pipeline/build_repaired.py`, which mends scores laid out differently from their analyses. The score of
+170 is from the [DCML chorales](https://github.com/DCMLab/bach_chorales) (Ulrich Kaiser), CC0.
+
 Analyses from [When in Rome](https://github.com/MarkGotham/When-in-Rome)
 (Gotham et al.), CC BY-SA 4.0. Chorale scores from the music21 corpus.
 Solo works (violin Sonatas & Partitas, cello Suites): scores from

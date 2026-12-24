@@ -13,7 +13,7 @@ public readonly record struct Spacing(double Linear, double NonLinear)
         return t <= 1 ? Between(new(0.25, 0.55), new(0.40, 0.58), t) : Between(new(0.40, 0.58), new(0.90, 0.55), t - 1);
     }
 
-    /// <summary>About how wide the slider makes a chorale, as a multiple of its width at medium: the middle of all 355, which differ little.</summary>
+    /// <summary>About how wide the slider makes a chorale, as a multiple of its width at medium: the middle of them all, which differ little.</summary>
     public static double WidthAt(double slider)
     {
         (double At, double Width)[] known = [(0, 0.624), (25, 0.773), (50, 1), (100, 1.891)];

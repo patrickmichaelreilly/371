@@ -120,7 +120,7 @@ async def drawer(b):
     ok('palette clears the home bar and round corners',34<=low<=60,low); await p.screenshot(path=f'{O}/home.png')
     ok('drawer starts empty and shut',await p.locator('.piece').count()==0 and await p.evaluate("document.querySelector('#contents').inert"))
     await p.tap('#pick'); await p.wait_for_timeout(500); await p.screenshot(path=f'{O}/drawer.png')
-    ok('drawer lists all',await p.locator('.piece').count()==355,await p.inner_text('#sought p'))
+    ok('drawer lists all',await p.locator('.piece').count()==371,await p.inner_text('#sought p'))
     ok('open piece is marked and in view',await p.evaluate("(()=>{const r=document.querySelector('.piece.here').getBoundingClientRect();return r.top>60&&r.bottom<innerHeight})()") and (await p.inner_text('.piece.here .no'))=='4')
     ok('scores',[await p.locator(f'.piece[data-piece="{n}"] .score').inner_text() for n in (1,2,3)]==['✓ 53/60','✓ 56/57','18/46'],[await p.locator(f'.piece[data-piece="{n}"] .score').inner_text() for n in (1,2,3)])
     await p.fill('#sought input','uber'); await p.wait_for_timeout(250); ok('search ignores accents',await p.locator('.piece').count()>0,await p.locator('.piece').all_inner_texts()); await p.screenshot(path=f'{O}/search.png')

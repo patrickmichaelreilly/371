@@ -12,7 +12,7 @@ public class CorpusTests
     [Fact]
     public void Every_chorale_can_be_finished_and_played()
     {
-        Assert.Equal(355, List.Count);
+        Assert.Equal(371, List.Count);
         Parallel.ForEach(List, entry =>
         {
             var chorale = Library.Read<Chorale>(File.ReadAllBytes(Path.Combine(Folder, $"{entry.Riem:000}.json.gz")));

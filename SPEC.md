@@ -81,12 +81,15 @@ monetizing. Clone sparsely (see script docstring); the full repo is large.
    events are unmatched, the build fails loudly: that means a systematic
    analysis/score desync, not a droppable edge case.
 
-8. **A few When-in-Rome analyses follow a different HARMONIZATION of the
-   tune than music21's Riemenschneider numbering** (e.g. riem 170: 8-measure
-   analysis in a, 10-measure score in g — no transposition/offset shift
-   rescues it). These are upstream data mismatches: riem 43, 179, 333 fail
-   the build, and 13 more sit below 60% pitch-verified. All 16 are excluded
-   from v1 pending reconciliation; see reports/milestone1.md Triage.
+8. **An analysis and its score may count bars differently.** Sixteen
+   chorales (11, 43, 46, 55, 107, 121, 170, 179, 184, 261, 272, 279, 327,
+   333, 344, 368) looked as if the analysis followed another harmonization
+   and were left out of v1. It does not: with a constant shift in time they
+   fit 84-98%, and moved by one beat from there they fall to 5-50%. The
+   scores write repeats out, have an orchestra between the phrases, or are
+   the wrong file for the number. `pipeline/build_repaired.py` mends each and
+   says how (2026-12-24). All 371 are in. When a new pair does not match, try
+   shifts bar by bar before blaming the harmony.
 
 9. **iOS WebAudio needs two separate unlocks** (found on-device 2026-07-04,
    Safari- and Chrome-saved PWAs). (a) The AudioContext must be created and
